@@ -20,7 +20,7 @@ nav details summary{font-weight:bold;cursor:pointer;padding:4px 0}
 section.grupo>h2{padding:10px 16px;margin:22px 0 10px;background:var(--marca);color:#fff}
 article{padding:12px 16px;margin-bottom:14px}
 article h3{margin:4px 0 2px;font-size:1.25rem}
-article,.vista,section.grupo{scroll-margin-top:110px}
+article,.vista,section.grupo{scroll-margin-top:var(--cabecera,110px)}
 article .resumen{color:var(--suave);margin-top:0}
 article h4{margin:18px 0 6px;color:var(--marca);border-bottom:1px solid var(--borde);padding-bottom:3px}
 article h5,article h6{margin:14px 0 4px;font-size:1rem}
@@ -8733,8 +8733,19 @@ Desde la ayuda de cualquier pantalla, menú ⋮ → <strong>Índice de la ayuda<
     vacio.textContent=hay===0?'No hay ninguna pantalla con esas palabras.':(hay===1?'1 pantalla con esas palabras.':hay+' pantallas con esas palabras.');
     window.scrollTo(0,0);
   });
-  // Al abrir con #PageX desde la app, la pantalla queda arriba aunque el índice esté abierto.
-  if(location.hash){var d=document.getElementById(location.hash.slice(1)); if(d){setTimeout(function(){d.scrollIntoView();},50);}}
+  // El encabezado fijo es más alto en el celular (botón y buscador en dos renglones): el salto a una pantalla deja
+  // su título debajo del encabezado, con el alto que tenga en cada equipo.
+  var cabecera=document.querySelector('header');
+  function medir(){document.documentElement.style.setProperty('--cabecera',(cabecera.offsetHeight+8)+'px');}
+  medir(); window.addEventListener('resize',medir);
+  // Al abrir con #PageX desde la app, la pantalla queda arriba aunque el índice esté abierto; se repite al terminar
+  // de cargar, porque las capturas que cargan arriba corren la página.
+  function irAlAncla(){
+    if(!location.hash) return;
+    var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if(d){medir(); d.scrollIntoView();}
+  }
+  if(location.hash){setTimeout(irAlAncla,50); window.addEventListener('load',irAlAncla);}
 })();
 </script>
 </body></html>
