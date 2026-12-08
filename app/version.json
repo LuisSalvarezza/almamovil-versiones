@@ -1,12 +1,16 @@
 {
-  "versionCode": 419,
-  "versionName": "4.19",
-  "fecha": "2026-11-24",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.19/AlmaMovil-4.19.apk",
-  "sha256": "f69c5d1b370bf646a99b24c9081ea7bb0d41021fc8792a251d4555b2d106e8b7",
+  "versionCode": 420,
+  "versionName": "4.20",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.20/AlmaMovil-4.20.apk",
+  "sha256": "5e0f13227fa62b0dd4a7c805bf0107b2bbf5eef9929a57ea9f7e07af0a122fb8",
   "novedades": [
-    "Pedidos API: el pedido que quedaba trabado al reenviarlo ahora se comprueba en el servidor y sale sin duplicarse",
-    "Licencia del dispositivo: se lee bien en las empresas con equipos web"
+    "Ayuda en el teléfono para cada pantalla, sin conexión y con capturas; los avisos de error suman ¿Qué hago?",
+    "Manual completo en el navegador, con descarga en PDF",
+    "Combos: varios productos juntos a un precio propio",
+    "Pedidos pendientes de envío a la vista y botón Enviar en cada pedido",
+    "Los avisos de envío dicen qué pasó y qué hacer",
+    "Sincronización en segundo plano y Publicidad por WhatsApp"
   ],
   "minimaVersionCode": 410
 }
