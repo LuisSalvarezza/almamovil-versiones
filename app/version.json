@@ -1,16 +1,16 @@
 {
-  "versionCode": 420,
-  "versionName": "4.20",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.20/AlmaMovil-4.20.apk",
-  "sha256": "5e0f13227fa62b0dd4a7c805bf0107b2bbf5eef9929a57ea9f7e07af0a122fb8",
+  "versionCode": 421,
+  "versionName": "4.21",
+  "fecha": "2026-12-11",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.21/AlmaMovil-4.21.apk",
+  "sha256": "817556bb80e75648dfe23e43e1d223efc4a425c06534a73cc3dbadf0fe3c47c5",
   "novedades": [
-    "Ayuda en el teléfono para cada pantalla, sin conexión y con capturas; los avisos de error suman ¿Qué hago?",
-    "Manual completo en el navegador, con descarga en PDF",
-    "Combos: varios productos juntos a un precio propio",
-    "Pedidos pendientes de envío a la vista y botón Enviar en cada pedido",
-    "Los avisos de envío dicen qué pasó y qué hacer",
-    "Sincronización en segundo plano y Publicidad por WhatsApp"
+    "Consultas para la gerencia y los dueños, ordenadas por sección",
+    "Resumen de gerencia: hoy y el mes en curso de un vistazo",
+    "Pedido contra facturado, pedidos trabados y productos que se cortan",
+    "Deuda y cobranza, clientes sin compra y evolución mensual",
+    "Margen sobre el costo de hoy (sólo Dueño)",
+    "Entregas no realizadas desde Ver repartos"
   ],
   "minimaVersionCode": 410
 }

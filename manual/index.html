@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual de Alma Móvil 4.20</title>
+<title>Manual de Alma Móvil 4.21</title>
 <style>
 :root{--fondo:#f4f5f8;--tarjeta:#fff;--texto:#1f2430;--suave:#5b6275;--marca:#4a506b;--borde:#dde0e8;--acento:#c62828}
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:20px}
   a{color:inherit;text-decoration:none}
 }
 </style></head><body>
-<header><h1>Manual de Alma Móvil <span class="version">versión 4.20 · 07/12/2026</span></h1>
+<header><h1>Manual de Alma Móvil <span class="version">versión 4.21 · 11/12/2026</span></h1>
 <a class="pdf" href="Manual_AlmaMovil.pdf" download>Descargar PDF</a>
 <input id="buscar" type="search" placeholder="Buscar en todo el manual" aria-label="Buscar en todo el manual"></header>
 <main>
@@ -79,7 +79,7 @@ Lo que vale sólo para una de las dos lo dice en el texto (por ejemplo <em>sólo
 <tr><td><strong>Token Developers</strong> (alta de la empresa)</td><td>Sí</td><td>No</td></tr>
 </tbody></table></div>
 </div>
-<nav><h2>Índice</h2><details><summary>Tablero y módulos (3)</summary><ul><li><a href="#PageSistema">Inicio del sistema</a></li><li><a href="#PageRepartoCobranzaModulos">Módulos</a></li><li><a href="#PageRepartoCobranza">Tablero</a></li></ul></details><details><summary>Clientes (11)</summary><ul><li><a href="#PageClientes">Clientes</a></li><li><a href="#PageGeolocalizacion">Clientes en mapa</a></li><li><a href="#PageClienteVoz">Clientes por voz</a></li><li><a href="#PageSaldoCliente">Estado de cuenta</a></li><li><a href="#PageDetalleCliente">Ficha del cliente</a></li><li><a href="#PageClientesFiltros">Filtrar clientes</a></li><li><a href="#PageReporteHistoricoPedidos">Histórico de pedidos</a></li><li><a href="#PageHistoricoCliente">Histórico del cliente</a></li><li><a href="#PageValidarCliente">Validar cliente</a></li><li><a href="#PageRegistrarVisita">Visita sin venta</a></li><li><a href="#PageVisitas">Visitas sin venta</a></li></ul></details><details><summary>Productos (8)</summary><ul><li><a href="#PageCombo">Combo</a></li><li><a href="#PageCatalogoConfiguracion">Configurar catálogo</a></li><li><a href="#PageProductosFiltros">Filtrar productos</a></li><li><a href="#PageDetalleListasPrecios">Listas de precios del producto</a></li><li><a href="#PageProductos">Productos</a></li><li><a href="#PageProductosColector">Productos del Colector</a></li><li><a href="#PageProductoVoz">Productos por voz</a></li><li><a href="#PageDetalleProductoUbicacion">Stock por ubicaciones</a></li></ul></details><details><summary>Carrito y pedidos (13)</summary><ul><li><a href="#PageAgregarMultiple">Agregar múltiples</a></li><li><a href="#PagePedidoCambios">Cambios del pedido</a></li><li><a href="#PageCarrito">Carrito</a></li><li><a href="#PageDetallePedido">Detalle del Pedido</a></li><li><a href="#PageSeleccionarFechaReparto">Fecha de reparto</a></li><li><a href="#PagePedidosFiltros">Filtrar pedidos</a></li><li><a href="#PageModificarItemConfRte">Imprimir producto</a></li><li><a href="#PageModificarItem">Ítem del pedido</a></li><li><a href="#PagePedidoIA">Pedido asistido</a></li><li><a href="#PagePedidos">Pedidos</a></li><li><a href="#PageVerPedidosPlanillas">Pedidos de planilla</a></li><li><a href="#PageGeolocalizacionPedidos">Pedidos en mapa</a></li><li><a href="#PagePedidosEnServidor">Sólo en el servidor</a></li></ul></details><details><summary>Cobranza y gastos (8)</summary><ul><li><a href="#PageCobranzaIA">Cobranza asistida</a></li><li><a href="#PageCobrar">Cobrar</a></li><li><a href="#PageCobranzas">Cobros</a></li><li><a href="#PageDetalleCobro">Detalle del cobro</a></li><li><a href="#PageFinalizarCobro">Finalizar cobro</a></li><li><a href="#PageFormaDePago">Formas de pago</a></li><li><a href="#PageDetalleGasto">Gasto</a></li><li><a href="#PageGastos">Gastos</a></li></ul></details><details><summary>Reparto (7)</summary><ul><li><a href="#PageSeleccionarProductoEntrega">Agregar producto</a></li><li><a href="#PageDetalleVenta">Detalle de la venta</a></li><li><a href="#PageTransporteCarga">Listado Repartos</a></li><li><a href="#PageRepartoGeolocalizacion">Mapa del reparto</a></li><li><a href="#PageMarcarPedidoEntregado">Marcar entrega</a></li><li><a href="#PageReparto">Reparto</a></li><li><a href="#PageRepartoIA">Reparto asistido</a></li></ul></details><details><summary>Colector (4)</summary><ul><li><a href="#PageColector">Colector</a></li><li><a href="#PageColectorConfiguraciones">Configuración del colector</a></li><li><a href="#PageColectorDatos">Datos del colector</a></li><li><a href="#PageModificarColector">Modificar colector</a></li></ul></details><details><summary>Consultas (16)</summary><ul><li><a href="#PageComparativoVentas">Comparativo de Pedidos</a></li><li><a href="#PageConsultaCobros">Consulta de cobranzas</a></li><li><a href="#PageConsultaPedidos">Consulta de pedidos</a></li><li><a href="#PageConsultaRepartos">Consulta de repartos</a></li><li><a href="#PageConsultas">Consultas</a></li><li><a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a></li><li><a href="#PageComparativoVentasDetalle">Detalle comparativo</a></li><li><a href="#PageConsultaDetalleCobros">Detalle de cobranzas</a></li><li><a href="#PageConsultaDetallePedidos">Detalle de pedidos</a></li><li><a href="#PageLicenciaEliminarDispositivo">Detalle del dispositivo</a></li><li><a href="#PageLogGenerales">Logs generales</a></li><li><a href="#PageVerPedido">Pedido</a></li><li><a href="#PageMapaControlGeolocalizacion">Pedido en el mapa</a></li><li><a href="#PageProductosMasPedidos">Productos mas pedidos</a></li><li><a href="#PageConsultaRepartoDetalle">Reparto (consulta)</a></li><li><a href="#PageVerLicencia">Ver licencia</a></li></ul></details><details><summary>Consultor, báscula y publicidad (12)</summary><ul><li><a href="#PageCompartirPublicidad">Compartir por WhatsApp</a></li><li><a href="#PageConsultor">Consultor</a></li><li><a href="#PageConsultorPrecios">Consultor de Precios</a></li><li><a href="#PageEnvioPublicidad">Envío a clientes</a></li><li><a href="#PageDestinatariosPublicidadFiltros">Filtrar destinatarios</a></li><li><a href="#PageDestinatariosPublicidad">Mandar a clientes</a></li><li><a href="#PageDetallePublicidad">Producto de la publicidad</a></li><li><a href="#PageSeleccionarProductosOferta">Productos en oferta</a></li><li><a href="#PagePublicidad">Publicidad</a></li><li><a href="#PageDetallePublicidadGrupo">Publicidad (armado)</a></li><li><a href="#PageAbmPublicidad">Publicidades</a></li><li><a href="#PageResultadosPublicidad">Resultados</a></li></ul></details><details><summary>Usuario, login y licencia (5)</summary><ul><li><a href="#PageConfiguracionUsuario">Configuraciones de Usuario</a></li><li><a href="#PageLicencia">Licencia del dispositivo</a></li><li><a href="#PageConfigurarModalidad">Modalidad</a></li><li><a href="#PageTokenDeveloper">Token Developers</a></li><li><a href="#PageDatos">Validar Datos del Usuario</a></li></ul></details><details><summary>Configuraciones (60)</summary><ul><li><a href="#PageActivarNumeroReparto">Activar N° de Reparto</a></li><li><a href="#PageActualizarApp">Actualizar</a></li><li><a href="#PageDescargaActualizacion">Actualizar (descarga)</a></li><li><a href="#PageApariencia">Apariencia</a></li><li><a href="#PageQwen">Asistente</a></li><li><a href="#PageAuditoria">Auditoría</a></li><li><a href="#PageBloquearClientes">Bloquear Clientes</a></li><li><a href="#PageBloquearOpciones">Bloquear Opciones</a></li><li><a href="#PageCamaraScanner">Cámara como Scanner</a></li><li><a href="#PageConfiguracionCargaDatos">Carga de datos</a></li><li><a href="#PageSeleccionarOpcionesColector">Comportamiento del colector</a></li><li><a href="#PageConfProductos">Configuración de Productos</a></li><li><a href="#PageConfiguraciones">Configuraciones</a></li><li><a href="#PageConfigurarCarrito">Configurar Carrito</a></li><li><a href="#PageConfigurarGrillaCliente">Configurar Grilla (clientes)</a></li><li><a href="#PageConfiguracionGrillaProducto">Configurar Grilla (productos)</a></li><li><a href="#PageActivarCotizacionesMonedas">Cotizaciones de Monedas</a></li><li><a href="#PageVisualizarDatosBasicos">Datos básicos</a></li><li><a href="#PageDescuentoGeneral">Descuento General</a></li><li><a href="#PageEliminar">Eliminar Datos</a></li><li><a href="#PageEsquemaCantidadTotales">Esquema Cantidad/Totales</a></li><li><a href="#PageEsquemaNombreProducto">Esquema de Nombres</a></li><li><a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a></li><li><a href="#PageAgregarGastosReporteCobranzas">Gastos en cobranzas</a></li><li><a href="#PageGastosReporteReparto">Gastos en el reparto</a></li><li><a href="#PageConfiguracionGeolocalizacion">Geolocalización</a></li><li><a href="#PageConfigurarGrupo">Grupo</a></li><li><a href="#PageVerImagenProducto">Imágenes de productos</a></li><li><a href="#PageImportarExportarConfiguracion">Importar / Exportar configuración</a></li><li><a href="#PageSeleccionarListaPrecio">Lista de Precios</a></li><li><a href="#PageManejoStock">Manejo de stock</a></li><li><a href="#PageMisDatosEmpresa">Mis datos y empresa</a></li><li><a href="#PageModoInicio">Modo de Inicio</a></li><li><a href="#PageConfigurarNotificaciones">Notificaciones</a></li><li><a href="#PageAsignarNumeroReparto">Número de Reparto</a></li><li><a href="#PageConfiguracionOpciones">Opciones</a></li><li><a href="#PageOpcionesApi">Opciones (API)</a></li><li><a href="#PageOpcionesConsultorPrecios">Opciones - Consultor de Precios</a></li><li><a href="#PageConfiguracionCliente">Opciones Clientes</a></li><li><a href="#PageConfiguracionOpcionesCliente">Opciones de Cliente</a></li><li><a href="#PageConfiguracionOpcionesProducto">Opciones de Producto</a></li><li><a href="#PageConfiguracionOpcionesSistema">Opciones de Sistema</a></li><li><a href="#PageConfiguracionOpcionesUsuario">Opciones de Usuario</a></li><li><a href="#PageSeleccionarOperacionColector">Operación del colector</a></li><li><a href="#PageConfiguracionPedidoWhatsApp">Pedido WhatsApp</a></li><li><a href="#PagePermisosVendedoresApi">Permisos y accesos</a></li><li><a href="#PagePresentacionDefecto">Presentación por Defecto</a></li><li><a href="#PagePresentacionesProductos">Presentaciones de Productos</a></li><li><a href="#PageConfigReglasListasPrecios">Reglas listas de precios</a></li><li><a href="#PageSeleccionarSector">Sectores</a></li><li><a href="#PageSeleccionarDeposito">Seleccionar Depósito</a></li><li><a href="#PageSeleccionarSistema">Sistema</a></li><li><a href="#PageSeleccionarSucursal">Sucursales</a></li><li><a href="#PageModalidadEnvio">Tipo de Envío</a></li><li><a href="#PageSeleccionarUbicacion">Ubicación del colector</a></li><li><a href="#PageValidar">Validar Ingreso</a></li><li><a href="#PageVisualizarCostosProductos">Ver Costos de Productos</a></li><li><a href="#PageVisualizarTodosLosProductos">Ver Todos los Productos</a></li><li><a href="#PageSeleccionarTemaColector">Vista del colector</a></li><li><a href="#PageVisualizacionProductosColector">Visualización de Productos</a></li></ul></details><details><summary>Sincronización (4)</summary><ul><li><a href="#PageOpcionesSincronizacion">Opciones de sincronización</a></li><li><a href="#PageSincronizarTresPasos">Sincronización 3 Pasos</a></li><li><a href="#PageConfiguracionSincronizacion">Sincronización de Datos</a></li><li><a href="#PageSincronizarPaso_a_Paso">Sincronización Paso a Paso</a></li></ul></details><details><summary>ABM de datos básicos (4)</summary><ul><li><a href="#PageDetalleCiudad">Ciudad</a></li><li><a href="#PageCiudad">Lista de Ciudades</a></li><li><a href="#PageZona">Listar Zonas</a></li><li><a href="#PageDetalleZona">Zona</a></li></ul></details><details><summary>Restaurante (10)</summary><ul><li><a href="#PageComanda">Comandas</a></li><li><a href="#PageConfiguracion">Configuración del restaurante</a></li><li><a href="#PageRegistro">Ingreso</a></li><li><a href="#PageModificarItemMenu">Ítem del menú</a></li><li><a href="#PageRproducto">Menú y comanda</a></li><li><a href="#PageMesa">Mesas</a></li><li><a href="#PageMozo">Mozos</a></li><li><a href="#PageOpciones">Opciones del restaurante</a></li><li><a href="#PageRestaurante">Restaurante</a></li><li><a href="#PageSincronizar">Sincronizar restaurante</a></li></ul></details><details><summary>Ayuda (2)</summary><ul><li><a href="#PageAyudaPantalla">Ayuda de una pantalla</a></li><li><a href="#PageAyudaIndice">Índice de la ayuda</a></li></ul></details></nav>
+<nav><h2>Índice</h2><details><summary>Tablero y módulos (3)</summary><ul><li><a href="#PageSistema">Inicio del sistema</a></li><li><a href="#PageRepartoCobranzaModulos">Módulos</a></li><li><a href="#PageRepartoCobranza">Tablero</a></li></ul></details><details><summary>Clientes (11)</summary><ul><li><a href="#PageClientes">Clientes</a></li><li><a href="#PageGeolocalizacion">Clientes en mapa</a></li><li><a href="#PageClienteVoz">Clientes por voz</a></li><li><a href="#PageSaldoCliente">Estado de cuenta</a></li><li><a href="#PageDetalleCliente">Ficha del cliente</a></li><li><a href="#PageClientesFiltros">Filtrar clientes</a></li><li><a href="#PageReporteHistoricoPedidos">Histórico de pedidos</a></li><li><a href="#PageHistoricoCliente">Histórico del cliente</a></li><li><a href="#PageValidarCliente">Validar cliente</a></li><li><a href="#PageRegistrarVisita">Visita sin venta</a></li><li><a href="#PageVisitas">Visitas sin venta</a></li></ul></details><details><summary>Productos (8)</summary><ul><li><a href="#PageCombo">Combo</a></li><li><a href="#PageCatalogoConfiguracion">Configurar catálogo</a></li><li><a href="#PageProductosFiltros">Filtrar productos</a></li><li><a href="#PageDetalleListasPrecios">Listas de precios del producto</a></li><li><a href="#PageProductos">Productos</a></li><li><a href="#PageProductosColector">Productos del Colector</a></li><li><a href="#PageProductoVoz">Productos por voz</a></li><li><a href="#PageDetalleProductoUbicacion">Stock por ubicaciones</a></li></ul></details><details><summary>Carrito y pedidos (13)</summary><ul><li><a href="#PageAgregarMultiple">Agregar múltiples</a></li><li><a href="#PagePedidoCambios">Cambios del pedido</a></li><li><a href="#PageCarrito">Carrito</a></li><li><a href="#PageDetallePedido">Detalle del Pedido</a></li><li><a href="#PageSeleccionarFechaReparto">Fecha de reparto</a></li><li><a href="#PagePedidosFiltros">Filtrar pedidos</a></li><li><a href="#PageModificarItemConfRte">Imprimir producto</a></li><li><a href="#PageModificarItem">Ítem del pedido</a></li><li><a href="#PagePedidoIA">Pedido asistido</a></li><li><a href="#PagePedidos">Pedidos</a></li><li><a href="#PageVerPedidosPlanillas">Pedidos de planilla</a></li><li><a href="#PageGeolocalizacionPedidos">Pedidos en mapa</a></li><li><a href="#PagePedidosEnServidor">Sólo en el servidor</a></li></ul></details><details><summary>Cobranza y gastos (8)</summary><ul><li><a href="#PageCobranzaIA">Cobranza asistida</a></li><li><a href="#PageCobrar">Cobrar</a></li><li><a href="#PageCobranzas">Cobros</a></li><li><a href="#PageDetalleCobro">Detalle del cobro</a></li><li><a href="#PageFinalizarCobro">Finalizar cobro</a></li><li><a href="#PageFormaDePago">Formas de pago</a></li><li><a href="#PageDetalleGasto">Gasto</a></li><li><a href="#PageGastos">Gastos</a></li></ul></details><details><summary>Reparto (7)</summary><ul><li><a href="#PageSeleccionarProductoEntrega">Agregar producto</a></li><li><a href="#PageDetalleVenta">Detalle de la venta</a></li><li><a href="#PageTransporteCarga">Listado Repartos</a></li><li><a href="#PageRepartoGeolocalizacion">Mapa del reparto</a></li><li><a href="#PageMarcarPedidoEntregado">Marcar entrega</a></li><li><a href="#PageReparto">Reparto</a></li><li><a href="#PageRepartoIA">Reparto asistido</a></li></ul></details><details><summary>Colector (4)</summary><ul><li><a href="#PageColector">Colector</a></li><li><a href="#PageColectorConfiguraciones">Configuración del colector</a></li><li><a href="#PageColectorDatos">Datos del colector</a></li><li><a href="#PageModificarColector">Modificar colector</a></li></ul></details><details><summary>Consultas (31)</summary><ul><li><a href="#PageConsultaActividad">Actividad de los vendedores</a></li><li><a href="#PageConsultaClientesSinCompra">Clientes sin compra</a></li><li><a href="#PageComparativoVentas">Comparativo de Pedidos</a></li><li><a href="#PageConsultaCobros">Consulta de cobranzas</a></li><li><a href="#PageConsultaPedidos">Consulta de pedidos</a></li><li><a href="#PageConsultaRepartos">Consulta de repartos</a></li><li><a href="#PageConsultas">Consultas</a></li><li><a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a></li><li><a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a></li><li><a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a></li><li><a href="#PageComparativoVentasDetalle">Detalle comparativo</a></li><li><a href="#PageConsultaDetalleCobros">Detalle de cobranzas</a></li><li><a href="#PageConsultaDetallePedidos">Detalle de pedidos</a></li><li><a href="#PageLicenciaEliminarDispositivo">Detalle del dispositivo</a></li><li><a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a></li><li><a href="#PageConsultaEntregasNoRealizadas">Entregas no realizadas</a></li><li><a href="#PageConsultaEvolucionMensual">Evolución mensual</a></li><li><a href="#PageLogGenerales">Logs generales</a></li><li><a href="#PageConsultaMargen">Margen</a></li><li><a href="#PageConsultaPromociones">Ofertas y combos</a></li><li><a href="#PageVerPedido">Pedido</a></li><li><a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a></li><li><a href="#PageConsultaPedidoFacturadoDetalle">Pedido contra facturado (un pedido)</a></li><li><a href="#PageMapaControlGeolocalizacion">Pedido en el mapa</a></li><li><a href="#PageConsultaPedidosTrabados">Pedidos trabados</a></li><li><a href="#PageProductosMasPedidos">Productos mas pedidos</a></li><li><a href="#PageConsultaProductosCortados">Productos que se cortan</a></li><li><a href="#PageConsultaRepartoDetalle">Reparto (consulta)</a></li><li><a href="#PageConsultaResumenGerencia">Resumen de gerencia</a></li><li><a href="#PageVerLicencia">Ver licencia</a></li><li><a href="#PageConsultaVisitas">Visitas sin venta</a></li></ul></details><details><summary>Consultor, báscula y publicidad (12)</summary><ul><li><a href="#PageCompartirPublicidad">Compartir por WhatsApp</a></li><li><a href="#PageConsultor">Consultor</a></li><li><a href="#PageConsultorPrecios">Consultor de Precios</a></li><li><a href="#PageEnvioPublicidad">Envío a clientes</a></li><li><a href="#PageDestinatariosPublicidadFiltros">Filtrar destinatarios</a></li><li><a href="#PageDestinatariosPublicidad">Mandar a clientes</a></li><li><a href="#PageDetallePublicidad">Producto de la publicidad</a></li><li><a href="#PageSeleccionarProductosOferta">Productos en oferta</a></li><li><a href="#PagePublicidad">Publicidad</a></li><li><a href="#PageDetallePublicidadGrupo">Publicidad (armado)</a></li><li><a href="#PageAbmPublicidad">Publicidades</a></li><li><a href="#PageResultadosPublicidad">Resultados</a></li></ul></details><details><summary>Usuario, login y licencia (5)</summary><ul><li><a href="#PageConfiguracionUsuario">Configuraciones de Usuario</a></li><li><a href="#PageLicencia">Licencia del dispositivo</a></li><li><a href="#PageConfigurarModalidad">Modalidad</a></li><li><a href="#PageTokenDeveloper">Token Developers</a></li><li><a href="#PageDatos">Validar Datos del Usuario</a></li></ul></details><details><summary>Configuraciones (60)</summary><ul><li><a href="#PageActivarNumeroReparto">Activar N° de Reparto</a></li><li><a href="#PageActualizarApp">Actualizar</a></li><li><a href="#PageDescargaActualizacion">Actualizar (descarga)</a></li><li><a href="#PageApariencia">Apariencia</a></li><li><a href="#PageQwen">Asistente</a></li><li><a href="#PageAuditoria">Auditoría</a></li><li><a href="#PageBloquearClientes">Bloquear Clientes</a></li><li><a href="#PageBloquearOpciones">Bloquear Opciones</a></li><li><a href="#PageCamaraScanner">Cámara como Scanner</a></li><li><a href="#PageConfiguracionCargaDatos">Carga de datos</a></li><li><a href="#PageSeleccionarOpcionesColector">Comportamiento del colector</a></li><li><a href="#PageConfProductos">Configuración de Productos</a></li><li><a href="#PageConfiguraciones">Configuraciones</a></li><li><a href="#PageConfigurarCarrito">Configurar Carrito</a></li><li><a href="#PageConfigurarGrillaCliente">Configurar Grilla (clientes)</a></li><li><a href="#PageConfiguracionGrillaProducto">Configurar Grilla (productos)</a></li><li><a href="#PageActivarCotizacionesMonedas">Cotizaciones de Monedas</a></li><li><a href="#PageVisualizarDatosBasicos">Datos básicos</a></li><li><a href="#PageDescuentoGeneral">Descuento General</a></li><li><a href="#PageEliminar">Eliminar Datos</a></li><li><a href="#PageEsquemaCantidadTotales">Esquema Cantidad/Totales</a></li><li><a href="#PageEsquemaNombreProducto">Esquema de Nombres</a></li><li><a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a></li><li><a href="#PageAgregarGastosReporteCobranzas">Gastos en cobranzas</a></li><li><a href="#PageGastosReporteReparto">Gastos en el reparto</a></li><li><a href="#PageConfiguracionGeolocalizacion">Geolocalización</a></li><li><a href="#PageConfigurarGrupo">Grupo</a></li><li><a href="#PageVerImagenProducto">Imágenes de productos</a></li><li><a href="#PageImportarExportarConfiguracion">Importar / Exportar configuración</a></li><li><a href="#PageSeleccionarListaPrecio">Lista de Precios</a></li><li><a href="#PageManejoStock">Manejo de stock</a></li><li><a href="#PageMisDatosEmpresa">Mis datos y empresa</a></li><li><a href="#PageModoInicio">Modo de Inicio</a></li><li><a href="#PageConfigurarNotificaciones">Notificaciones</a></li><li><a href="#PageAsignarNumeroReparto">Número de Reparto</a></li><li><a href="#PageConfiguracionOpciones">Opciones</a></li><li><a href="#PageOpcionesApi">Opciones (API)</a></li><li><a href="#PageOpcionesConsultorPrecios">Opciones - Consultor de Precios</a></li><li><a href="#PageConfiguracionCliente">Opciones Clientes</a></li><li><a href="#PageConfiguracionOpcionesCliente">Opciones de Cliente</a></li><li><a href="#PageConfiguracionOpcionesProducto">Opciones de Producto</a></li><li><a href="#PageConfiguracionOpcionesSistema">Opciones de Sistema</a></li><li><a href="#PageConfiguracionOpcionesUsuario">Opciones de Usuario</a></li><li><a href="#PageSeleccionarOperacionColector">Operación del colector</a></li><li><a href="#PageConfiguracionPedidoWhatsApp">Pedido WhatsApp</a></li><li><a href="#PagePermisosVendedoresApi">Permisos y accesos</a></li><li><a href="#PagePresentacionDefecto">Presentación por Defecto</a></li><li><a href="#PagePresentacionesProductos">Presentaciones de Productos</a></li><li><a href="#PageConfigReglasListasPrecios">Reglas listas de precios</a></li><li><a href="#PageSeleccionarSector">Sectores</a></li><li><a href="#PageSeleccionarDeposito">Seleccionar Depósito</a></li><li><a href="#PageSeleccionarSistema">Sistema</a></li><li><a href="#PageSeleccionarSucursal">Sucursales</a></li><li><a href="#PageModalidadEnvio">Tipo de Envío</a></li><li><a href="#PageSeleccionarUbicacion">Ubicación del colector</a></li><li><a href="#PageValidar">Validar Ingreso</a></li><li><a href="#PageVisualizarCostosProductos">Ver Costos de Productos</a></li><li><a href="#PageVisualizarTodosLosProductos">Ver Todos los Productos</a></li><li><a href="#PageSeleccionarTemaColector">Vista del colector</a></li><li><a href="#PageVisualizacionProductosColector">Visualización de Productos</a></li></ul></details><details><summary>Sincronización (4)</summary><ul><li><a href="#PageOpcionesSincronizacion">Opciones de sincronización</a></li><li><a href="#PageSincronizarTresPasos">Sincronización 3 Pasos</a></li><li><a href="#PageConfiguracionSincronizacion">Sincronización de Datos</a></li><li><a href="#PageSincronizarPaso_a_Paso">Sincronización Paso a Paso</a></li></ul></details><details><summary>ABM de datos básicos (4)</summary><ul><li><a href="#PageDetalleCiudad">Ciudad</a></li><li><a href="#PageCiudad">Lista de Ciudades</a></li><li><a href="#PageZona">Listar Zonas</a></li><li><a href="#PageDetalleZona">Zona</a></li></ul></details><details><summary>Restaurante (10)</summary><ul><li><a href="#PageComanda">Comandas</a></li><li><a href="#PageConfiguracion">Configuración del restaurante</a></li><li><a href="#PageRegistro">Ingreso</a></li><li><a href="#PageModificarItemMenu">Ítem del menú</a></li><li><a href="#PageRproducto">Menú y comanda</a></li><li><a href="#PageMesa">Mesas</a></li><li><a href="#PageMozo">Mozos</a></li><li><a href="#PageOpciones">Opciones del restaurante</a></li><li><a href="#PageRestaurante">Restaurante</a></li><li><a href="#PageSincronizar">Sincronizar restaurante</a></li></ul></details><details><summary>Ayuda (2)</summary><ul><li><a href="#PageAyudaPantalla">Ayuda de una pantalla</a></li><li><a href="#PageAyudaIndice">Índice de la ayuda</a></li></ul></details></nav>
 <div id="sin-resultados" class="oculto">No hay ninguna pantalla con esas palabras.</div>
 <section class="grupo" id="grupo-tablero-y-modulos"><h2>Tablero y módulos</h2>
 <article id="PageSistema"><h3>Inicio del sistema</h3>
@@ -134,7 +134,7 @@ Tocá <strong>Recuperar</strong> para volver a tenerlo en el carrito, o <strong>
 <article id="PageRepartoCobranzaModulos"><h3>Módulos</h3>
 <p class="resumen">Elegís el módulo con el que vas a trabajar: Pedidos, Cobranzas, Reparto, Gastos, Colector, Consultor, Publicidad o Gerencia.</p>
 <h4>Para qué sirve</h4>
-<p>Cambia el módulo del tablero. Al tocar una tarjeta volvés al tablero, que muestra los mosaicos de ese módulo. <strong>Gastos</strong> es distinto: no cambia el módulo, abre la pantalla de gastos encima del tablero, que sigue en el módulo en que estaba.</p>
+<p>Cambia el módulo del tablero. Al tocar una tarjeta volvés al tablero, que muestra los mosaicos de ese módulo.</p>
 <h4>Cómo llegás</h4>
 <ul><li>
 En el tablero, menú ⋮ → <strong>Módulos</strong>.
@@ -175,19 +175,17 @@ Volvés al tablero con los mosaicos de ese módulo. Si entraste desde <strong>Co
 <ol><li>
 Tocá Atrás: volvés a la pantalla desde la que entraste y el módulo sigue como estaba.
 </li></ol>
-<h6>Abrir Gastos desde Módulos</h6>
+<h6>Trabajar con los gastos</h6>
 <ol><li>
 Tocá <strong>Gastos</strong>.
 </li><li>
-Se abre <strong>Gastos</strong> encima del tablero; al volver, el tablero sigue en el mismo módulo.
+Volvés al tablero con los mosaicos <strong>Gastos</strong> y <strong>Asistente</strong>; <strong>Gastos</strong> abre la lista de gastos.
 </li></ol>
 <h4>Botones y menú ⋮</h4>
-<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Pedidos</td><td>Pasa el tablero al módulo Pedidos.</td><td>Siempre</td></tr><tr><td>Cobranzas</td><td>Pasa el tablero al módulo Cobranzas.</td><td>Siempre</td></tr><tr><td>Reparto</td><td>Pasa el tablero al módulo Reparto.</td><td>Siempre</td></tr><tr><td>Gastos</td><td>Abre la pantalla Gastos sin cambiar de módulo.</td><td>Siempre</td></tr><tr><td>Colector</td><td>Pasa el tablero al Colector.</td><td>Siempre</td></tr><tr><td>Consultor</td><td>Pasa el tablero al consultor de precios.</td><td>Siempre</td></tr><tr><td>Publicidad</td><td>Pasa el tablero a Publicidad.</td><td>Siempre</td></tr><tr><td>Gerencia</td><td>Pasa el tablero a las consultas y reportes.</td><td>Siempre</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Pedidos</td><td>Pasa el tablero al módulo Pedidos.</td><td>Siempre</td></tr><tr><td>Cobranzas</td><td>Pasa el tablero al módulo Cobranzas.</td><td>Siempre</td></tr><tr><td>Reparto</td><td>Pasa el tablero al módulo Reparto.</td><td>Siempre</td></tr><tr><td>Gastos</td><td>Pasa el tablero al módulo Gastos.</td><td>Siempre</td></tr><tr><td>Colector</td><td>Pasa el tablero al Colector.</td><td>Siempre</td></tr><tr><td>Consultor</td><td>Pasa el tablero al consultor de precios.</td><td>Siempre</td></tr><tr><td>Publicidad</td><td>Pasa el tablero a Publicidad.</td><td>Siempre</td></tr><tr><td>Gerencia</td><td>Pasa el tablero a las consultas y reportes.</td><td>Siempre</td></tr></tbody></table></div>
 <h4>Problemas y cómo resolverlos</h4>
 <h6>Elegí un módulo y el tablero no cambió</h6>
 <p><strong>Por qué pasa:</strong> volviste con Atrás en lugar de tocar una tarjeta: Atrás no elige nada.<br><strong>Cómo se resuelve:</strong> abrí de nuevo <strong>Módulos</strong> y tocá la tarjeta del módulo.</p>
-<h6>Toqué Gastos y el tablero sigue en el mismo módulo</h6>
-<p><strong>Por qué pasa:</strong> Gastos no es un módulo del tablero: es una pantalla que se abre encima.<br><strong>Cómo se resuelve:</strong> es lo esperado. Para trabajar con otro módulo, elegí su tarjeta.</p>
 <h4>Ver también</h4>
 <ul><li>
 <a href="#PageConfiguraciones">Configuraciones</a>, con <strong>Módulos del aplicativo</strong>.
@@ -210,7 +208,7 @@ Desde cualquier pantalla, volviendo con Atrás.
 <ol><li>
 <strong>Arriba:</strong> <strong>Cliente actual</strong> (en Pedidos y Cobranzas) o <strong>Reparto activo</strong> (en Reparto). Tocar el cliente abre <strong>Clientes</strong> con ese cliente.
 </li><li>
-<strong>Mosaicos del módulo:</strong> los accesos de Pedidos, Cobranzas, Reparto, Colector, Consultor, Gerencia o Publicidad (ver cada vista abajo).
+<strong>Mosaicos del módulo:</strong> los accesos de Pedidos, Cobranzas, Reparto, Gastos, Colector, Consultor, Gerencia o Publicidad (ver cada vista abajo). En todos está el mosaico <strong>Asistente</strong>, junto a los demás.
 </li><li>
 <strong>Avisos:</strong> en Pedidos, el cartel <strong>Pedidos pendientes de envío</strong> si hay pedidos sin enviar o con error.
 </li><li>
@@ -369,7 +367,7 @@ Abajo, <strong>Resumen de cobranzas</strong>.
 <div class="vista" id="PageRepartoCobranza-Colector"><h4>Módulo Colector</h4>
 <figure><a href="capturas/PageRepartoCobranza-04.png"><img src="capturas/PageRepartoCobranza-04.png" alt="Tablero del módulo Colector" loading="lazy"></a><figcaption>Tablero del módulo Colector</figcaption></figure>
 <ol><li>
-Mosaicos <strong>Opciones</strong> (la configuración del colector), <strong>Colector</strong> (cargar lecturas), <strong>Datos colectados</strong> (el <a href="#PageColectorDatos">listado de lecturas</a>), <strong>Vista Productos</strong> (con <strong>Ver Todos</strong> o <strong>Ver Filtro</strong>) y <strong>Asistente</strong>.
+Mosaicos <strong>Opciones</strong> (la configuración del colector), <strong>Colector</strong> (cargar lecturas), <strong>Datos colectados</strong> (el <a href="#PageColectorDatos">listado de lecturas</a>), <strong>Vista Productos</strong> (con <strong>Ver Todos</strong> o <strong>Ver Filtro</strong>) y <strong>Asistente</strong>, a lo ancho debajo de <strong>Ver Todos</strong> y <strong>Ver Filtro</strong>.
 </li><li>
 Abajo, <strong>Colector de Datos</strong> con el sector, la sucursal, el depósito, las ubicaciones, la lista de precios y la operación.
 </li></ol>
@@ -393,7 +391,7 @@ Para mandarlo: menú <strong>⋮</strong> → <strong>Enviar Datos</strong> o el
 <div class="vista" id="PageRepartoCobranza-ConsultorPrecios"><h4>Módulo Consultor</h4>
 <figure><a href="capturas/PageRepartoCobranza-05.png"><img src="capturas/PageRepartoCobranza-05.png" alt="Tablero del módulo Consultor" loading="lazy"></a><figcaption>Tablero del módulo Consultor</figcaption></figure>
 <ol><li>
-Mosaicos <strong>Consultor</strong> (abre el consultor de precios), <strong>Opciones</strong> (sus opciones) y <strong>Asistente</strong>.
+Mosaicos <strong>Consultor</strong> (abre el consultor de precios), <strong>Opciones</strong> (sus opciones) y, debajo de <strong>Consultor</strong>, <strong>Asistente</strong>.
 </li><li>
 Abajo, <strong>Consultor de Precios</strong> con la <strong>Lista de precios</strong>, si se ve el <strong>Botón escanear</strong> y si muestra <strong>Precio en reales</strong> y <strong>Precio en dólares</strong> (Sí en verde, No en rojo).
 <br>En un equipo que arranca en el Consultor, el consultor se abre solo una vez al iniciar.
@@ -408,24 +406,23 @@ Abajo, <strong>Consultor de Precios</strong> con la <strong>Lista de precios</st
 <ol><li>
 El mosaico <strong>Consultas</strong> (<em>Informes y búsquedas</em>) abre las consultas de pedidos, cobranzas, repartos y comparativos, con la llave de consultas.
 </li><li>
-El mosaico <strong>Asistente</strong>.
+Al lado, el mosaico <strong>Asistente</strong>.
 </li></ol>
 <h6>Consultas</h6>
-<p><code>PageConsultas</code> (Módulos → <strong>Gerencia</strong>) solicita una llave de consultas válida. Desde allí se abren:</p>
+<p><code>PageConsultas</code> (Módulos → <strong>Gerencia</strong>) solicita una llave de consultas válida. Desde allí se abren, por sección:</p>
 <ul><li>
-<strong>Ver pedidos.</strong>
+<strong>Resumen de gerencia</strong> (API y Google Sheets - Librería).
 </li><li>
-<strong>Ver cobranzas.</strong>
+<strong>Ventas y pedidos:</strong> <strong>Ver pedidos</strong>, <strong>Pedido contra facturado</strong>, <strong>Pedidos trabados</strong>, <strong>Comparativo de pedidos</strong> y su detalle, <strong>Productos mas pedidos</strong>, <strong>Evolución mensual</strong>, <strong>Productos que se cortan</strong> y <strong>Margen (sólo Dueño)</strong>.
 </li><li>
-<strong>Ver repartos</strong> (ver <em>Ver repartos y reporte de avance</em>).
+<strong>Vendedores:</strong> <strong>Cumplimiento por vendedor</strong>, <strong>Descuentos y precios cambiados</strong>, <strong>Ofertas y combos</strong>, <strong>Actividad de los vendedores</strong>, <strong>Visitas sin venta</strong> (sólo Google Sheets - Librería) y <strong>Control de geolocalización</strong> (ver <em>Control de geolocalización de pedidos</em>).
 </li><li>
-<strong>Control de geolocalización</strong> (ver <em>Control de geolocalización de pedidos</em>).
+<strong>Clientes y cobranza:</strong> <strong>Ver cobranzas</strong>, <strong>Deuda y cobranza</strong> y <strong>Clientes sin compra</strong>.
 </li><li>
-<strong>Comparativo de pedidos</strong> y su detalle.
+<strong>Logística:</strong> <strong>Ver repartos</strong> (ver <em>Ver repartos y reporte de avance</em>).
 </li><li>
-<strong>Productos mas pedidos.</strong>
-</li><li>
-<strong>Ver licencia.</strong>
+<strong>Sistema:</strong> <strong>Logs generales</strong> y <strong>Ver licencia</strong>.
+<br>Las consultas nuevas de la 4.21 se explican en <em>Consultas para la gerencia y los dueños</em>.
 <br>En modalidad <strong>API</strong> las consultas leen del servicio, no de la base del teléfono. La <strong>consulta de pedidos</strong> trae los pedidos de toda la empresa; el <strong>comparativo de ventas</strong> y <strong>productos más pedidos</strong> suman un combo <strong>Vendedor</strong> —<strong>Todos los vendedores</strong> por defecto— que se llena con los vendedores que informa el servicio; la <strong>consulta de cobros</strong> no tiene selector de vendedor. Los pedidos que se consultan de esta manera no se guardan en la base local; la consulta de cobros sí deja en los cobros que ya están en el teléfono la marca de reproceso que informa el servicio.
 <br>También existen <code>VerPedido</code> y consulta de detalle de pedidos. Estas pantallas se orientan a consulta y reporte; no se debe confundir su uso con la edición de un pedido o cobro.
 <br><code>PageQwen</code> ofrece además un grupo cerrado de consultas sobre la base SQLite del teléfono: precio y stock de un producto, datos de un cliente, ofertas vigentes y disponibles, productos con poco stock o sin stock, cantidad de productos con desglose, productos más vendidos por período, clientes que más compran o que tienen más pedidos, mejores pedidos, clientes que deben con su total, cantidades de clientes/productos/pedidos, total de pedidos, pendientes o errores de envío, cliente con mayor saldo, clientes que no compraron, <strong>pedidos y cobros de un cliente</strong> y <strong>pedidos y cobros de un período</strong>. Estas respuestas se calculan exclusivamente con datos locales ya guardados; pueden diferir del servidor hasta sincronizar. El asistente no recibe ni ejecuta SQL escrito o generado, y este recorrido sólo llama operaciones de lectura.
@@ -445,7 +442,7 @@ La respuesta informa la cantidad, el total, cuántos están enviados, pendientes
 <div class="vista" id="PageRepartoCobranza-Publicidad"><h4>Módulo Publicidad</h4>
 <figure><a href="capturas/PageRepartoCobranza-07.png"><img src="capturas/PageRepartoCobranza-07.png" alt="Tablero del módulo Publicidad" loading="lazy"></a><figcaption>Tablero del módulo Publicidad</figcaption></figure>
 <ol><li>
-Mosaicos <strong>Publicidad</strong> (la visualización en pantalla), <strong>Administrar</strong> (las publicidades) y <strong>Asistente</strong>.
+Mosaicos <strong>Publicidad</strong> (la visualización en pantalla), <strong>Administrar</strong> (las publicidades) y, debajo de <strong>Publicidad</strong>, <strong>Asistente</strong>.
 </li><li>
 Abajo, <strong>Publicidades cargadas</strong> y <strong>En rotación</strong>.
 </li></ol>
@@ -460,6 +457,17 @@ Poné el nombre, agregá sus productos con <strong>Agregar producto</strong> y g
 </li><li>
 Volvé al panel, tocá <strong>Publicidad</strong> y la rotación arranca sola.
 <br>El tablero del sistema Consultor de Precios tiene el mosaico <strong>Publicidad</strong> con la misma pantalla de visualización.
+</li></ol>
+</div>
+<div class="vista" id="PageRepartoCobranza-Gastos"><h4>Módulo Gastos</h4>
+<p>Aparece eligiendo <strong>Gastos</strong> en <strong>Módulos</strong>.</p>
+<ol><li>
+El mosaico <strong>Gastos</strong> abre la <a href="#PageGastos">lista de gastos</a> por día o por N° de reparto, con su total.
+</li><li>
+Al lado, el mosaico <strong>Asistente</strong>.
+</li><li>
+Arriba no se muestra cliente ni reparto, y abajo no hay resumen.
+<br>Los gastos también se abren desde el mosaico <strong>Gastos</strong> de Cobranzas y de Reparto.
 </li></ol>
 </div>
 <h4>Ver también</h4>
@@ -3522,7 +3530,7 @@ Tocá <strong>Agregar</strong> (o <strong>Guardar</strong>): volvés a <strong>G
 <ul><li>
 En el tablero, con el mosaico <strong>Gastos</strong> de los módulos Cobranzas o Reparto.
 </li><li>
-En <a href="#PageRepartoCobranzaModulos">Módulos</a>, con la tarjeta <strong>Gastos</strong>.
+En <a href="#PageRepartoCobranzaModulos">Módulos</a>, con la tarjeta <strong>Gastos</strong>: el tablero pasa al módulo Gastos y su mosaico <strong>Gastos</strong> abre esta pantalla.
 </li></ul>
 <h4>Qué ves en la pantalla</h4>
 <figure><a href="capturas/PageGastos-01.png"><img src="capturas/PageGastos-01.png" alt="Gastos del día con un gasto" loading="lazy"></a><figcaption>Gastos del día con un gasto</figcaption></figure>
@@ -4287,6 +4295,106 @@ En <a href="#PageColector">Colector</a>, al encontrar un producto (si está pren
 </article>
 </section>
 <section class="grupo" id="grupo-consultas"><h2>Consultas</h2>
+<article id="PageConsultaActividad"><h3>Actividad de los vendedores</h3>
+<p class="resumen">Por vendedor, el último pedido de la app y cuántos tomó hoy, en 7 y en 30 días, y en Api los teléfonos que tiene registrados en la licencia con su versión.</p>
+<h4>Para qué sirve</h4>
+<p>Para ver de un vistazo quién está trabajando con la app y quién no, y qué teléfonos tienen una versión vieja. Tocás <strong>Consultar</strong>: mira los pedidos de los últimos 30 días. Funciona en las modalidades Api y Google Sheets - Librería (los teléfonos de la licencia, sólo en Api).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Vendedores</strong>, con <strong>Actividad de los vendedores</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong>.
+</li><li>
+<strong>Ver</strong> (todos, sin pedidos hoy, sin pedidos hace 7 días o más o, si la licencia informa las versiones, con una versión vieja de la app): cambia la lista sin volver a consultar.
+</li><li>
+El recuadro: cuántos vendedores, cuántos tomaron pedidos hoy, cuántos llevan 7 días o más sin pedidos y la versión más nueva.
+</li><li>
+Cada vendedor, primero los que hace más que no toman pedidos: el último pedido, los pedidos en 7 y 30 días con el importe y los clientes y, en Api, sus teléfonos con la fecha de registro (y el modelo y la versión, cuando el servidor los informa).
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Vendedores:</strong> los del servidor, aunque no hayan tomado pedidos (salen «Sin pedidos en los últimos 30 días»).
+</li><li>
+<strong>Teléfonos:</strong> los de la licencia registrados para el vendedor (por su número o por el nombre con que se registró). <strong>Versión:</strong> la de la app con la que se registró, cuando el servidor la informa; <strong>vieja</strong> es más vieja que la más nueva de la licencia.
+</li><li>
+Los errores de cada teléfono no están: se ven en <a href="#PageLogGenerales">Log generales</a>.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos de los últimos 30 días, los vendedores y la licencia.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con los vendedores que se ven.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (vendedores, teléfonos y notas) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «No se pudo leer la licencia»</h6>
+<p><strong>Por qué pasa:</strong> el servidor no contestó o tu usuario no puede ver la licencia.<br><strong>Cómo se resuelve:</strong> la consulta sigue sin los teléfonos; probá de nuevo más tarde o mirá <a href="#PageVerLicencia">Ver licencia</a>.</p>
+<h6>Un vendedor no muestra su teléfono</h6>
+<p><strong>Por qué pasa:</strong> el teléfono se registró antes del 30/09/2026 (sin el vendedor) o no validó la licencia.<br><strong>Cómo se resuelve:</strong> en ese teléfono, validá la licencia de nuevo.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos y comprobantes los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaClientesSinCompra"><h3>Clientes sin compra</h3>
+<p class="resumen">Los clientes de la cartera que no compraron en los últimos días, los que dejaron de comprar y los que pidieron menos que antes, por vendedor y zona.</p>
+<h4>Para qué sirve</h4>
+<p>Para recuperar clientes antes de perderlos. Elegís el <strong>Período</strong> (los últimos 15, 30, 45, 60 o 90 días; de fábrica, 30) y desde qué baja se cuenta un cliente como que <strong>bajó</strong> (20, 30 o 50 %), y tocás <strong>Consultar</strong>. Cada cliente de la cartera del teléfono se compara con lo que pidió en los mismos días justo antes. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Clientes y cobranza</strong>, con <strong>Clientes sin compra</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong>, <strong>Clientes que bajaron</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+Las fechas del período y del período anterior con el que se compara.
+</li><li>
+<strong>Ver</strong> (sin compra, bajaron, compraron sin pedido de la app o todos), el vendedor y la zona: cambian la lista sin volver a consultar.
+</li><li>
+El recuadro del vendedor elegido (o el total): clientes de la cartera, cuántos compraron y cuántos no, los que dejaron de comprar, los que bajaron, lo pedido contra el período anterior y lo que se pidió de menos.
+</li><li>
+Cada cliente: su vendedor y su zona, el estado, el último pedido, lo pedido en los dos períodos y lo que pidió de menos.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Cartera:</strong> los clientes habilitados del teléfono, con su vendedor principal y su zona. Los pedidos de clientes que el teléfono no tiene no cuentan.
+</li><li>
+<strong>Sin compra:</strong> sin pedidos de la app ni facturas en el período. <strong>Dejó de comprar:</strong> además, pidió en el período anterior.
+</li><li>
+<strong>Bajó:</strong> pidió menos que en el período anterior por más del porcentaje elegido.
+</li><li>
+<strong>Compró sin pedido de la app:</strong> no tiene pedidos de la app pero sí facturas del período (venta directa); no se cuenta como perdido.
+</li><li>
+<strong>De menos:</strong> lo que pidió en el período anterior si no compró, o la diferencia si bajó.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos de los dos períodos y las facturas del período, y los compara con la cartera.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con los totales por vendedor y los clientes que se ven.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores y todos los clientes) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El teléfono no tiene clientes…»</h6>
+<p><strong>Por qué pasa:</strong> la consulta compara contra los clientes descargados en el teléfono y no hay ninguno.<br><strong>Cómo se resuelve:</strong> sincronizá los clientes de todos los vendedores y volvé a consultar.</p>
+<h6>Faltan clientes de un vendedor</h6>
+<p><strong>Por qué pasa:</strong> el teléfono sólo tiene los clientes que descargó.<br><strong>Cómo se resuelve:</strong> sincronizá los clientes de todos los vendedores y volvé a consultar.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos de los últimos tres meses completos; con 60 o 90 días, el período anterior empieza antes y lo de antes no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí 30 o 45 días.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos o las ventas</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb u Operaciones/Venta.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite esos permisos.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
 <article id="PageComparativoVentas"><h3>Comparativo de Pedidos</h3>
 <p class="resumen">Compara los pedidos de dos rangos de fechas (A y B): total, cantidad, promedio y clientes, en general y por vendedor.</p>
 <h4>Para qué sirve</h4>
@@ -4403,10 +4511,10 @@ En <a href="#PageConsultas">Consultas</a>, con <strong>Ver repartos</strong>.
 </li><li>
 <strong>Consultar repartos:</strong> trae los repartos del período; después aparece <strong>Conductor</strong> para filtrar y cada reparto con <strong>Ver detalle</strong>.
 </li><li>
-<strong>Menú ⋮:</strong> <strong>Reporte de avance</strong>.
+<strong>Menú ⋮:</strong> <strong>Reporte de avance</strong> y <strong>Entregas no realizadas</strong>.
 </li></ol>
 <h4>Botones y menú ⋮</h4>
-<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar repartos</td><td>Trae los repartos del período.</td><td>Siempre</td></tr><tr><td>Conductor</td><td>Muestra sólo los repartos de un conductor.</td><td>Con repartos consultados</td></tr><tr><td>Ver detalle</td><td>Abre <a href="#PageConsultaRepartoDetalle">Reparto</a> con sus ventas.</td><td>En cada reparto</td></tr><tr><td>Reporte de avance</td><td>Arma el reporte del avance de los repartos.</td><td>Siempre</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar repartos</td><td>Trae los repartos del período.</td><td>Siempre</td></tr><tr><td>Conductor</td><td>Muestra sólo los repartos de un conductor.</td><td>Con repartos consultados</td></tr><tr><td>Ver detalle</td><td>Abre <a href="#PageConsultaRepartoDetalle">Reparto</a> con sus ventas.</td><td>En cada reparto</td></tr><tr><td>Reporte de avance</td><td>Arma el reporte del avance de los repartos.</td><td>Siempre</td></tr><tr><td>Entregas no realizadas</td><td>Abre <a href="#PageConsultaEntregasNoRealizadas">Entregas no realizadas</a> con las ventas no entregadas o entregadas con diferencias de los repartos que se ven.</td><td>Con repartos consultados</td></tr></tbody></table></div>
 <h4>Problemas y cómo resolverlos</h4>
 <h6>Dice «No tenés permiso para consultar repartos (Logistica/Reparto).»</h6>
 <p><strong>Por qué pasa:</strong> tu usuario de la API no tiene el permiso de Logística.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te lo habilite.</p>
@@ -4418,9 +4526,9 @@ En <a href="#PageConsultas">Consultas</a>, con <strong>Ver repartos</strong>.
 </li></ul>
 </article>
 <article id="PageConsultas"><h3>Consultas</h3>
-<p class="resumen">El menú de consultas de gerencia: pedidos, cobranzas, repartos, control de geolocalización, comparativo, productos más pedidos, logs y licencia. Se habilita con la llave de consultas.</p>
+<p class="resumen">Las consultas de gerencia: resumen del día y del mes, pedido contra facturado, trabados, cumplimiento por vendedor, productos, geolocalización, cobranza, deuda, repartos, logs y licencia.</p>
 <h4>Para qué sirve</h4>
-<p>Reúne las consultas sobre lo que cargaron todos los vendedores en el sistema. La primera vez pide la <strong>Llave de consultas</strong>; validada, muestra <strong>¿Qué desea consultar?</strong> con cada consulta.</p>
+<p>Reúne las consultas sobre lo que cargaron todos los vendedores en el sistema. La primera vez pide la <strong>Llave de consultas</strong>; validada, muestra <strong>¿Qué desea consultar?</strong> con las consultas agrupadas por sección y, debajo del título, el <strong>Nivel</strong>: <strong>Gerencia</strong> con la llave, o <strong>Dueño</strong> si además el usuario tiene el permiso de dueño (en Api, el permiso de compras; en Google Sheets - Librería, lo marca el central en la hoja usuario). El nivel Dueño va a habilitar las consultas de costos y margen.</p>
 <h4>Cómo llegás</h4>
 <ul><li>
 En el tablero del módulo <strong>Gerencia</strong>, con el mosaico <strong>Consultas</strong>.
@@ -4428,24 +4536,22 @@ En el tablero del módulo <strong>Gerencia</strong>, con el mosaico <strong>Cons
 <h4>Qué ves en la pantalla</h4>
 <figure><a href="capturas/PageConsultas-01.png"><img src="capturas/PageConsultas-01.png" alt="Consultas con la llave validada" loading="lazy"></a><figcaption>Consultas con la llave validada</figcaption></figure>
 <ol><li>
-<strong>Ver pedidos:</strong> consulta de pedidos.
+<strong>Nivel:</strong> Gerencia o Dueño.
 </li><li>
-<strong>Ver cobranzas:</strong> consulta de cobranzas.
+<strong>Resumen de gerencia</strong> (Api y Google Sheets - Librería): hoy y el mes en curso de un vistazo.
 </li><li>
-<strong>Ver repartos:</strong> consulta de repartos.
+<strong>Ventas y pedidos:</strong> <strong>Ver pedidos</strong> (consulta de pedidos), <strong>Pedido contra facturado</strong>, <strong>Pedidos trabados</strong> (Api y Google Sheets - Librería), <strong>Comparativo de pedidos</strong> entre vendedores, <strong>Productos mas pedidos</strong>, <strong>Evolución mensual</strong> y <strong>Productos que se cortan</strong> (Api y Google Sheets - Librería), y <strong>Margen (sólo Dueño)</strong>, sólo con el nivel Dueño.
 </li><li>
-<strong>Control de geolocalización:</strong> distancia de cada pedido al cliente.
+<strong>Vendedores:</strong> <strong>Cumplimiento por vendedor</strong>, <strong>Descuentos y precios cambiados</strong>, <strong>Ofertas y combos</strong> y <strong>Actividad de los vendedores</strong> (Api y Google Sheets - Librería), <strong>Visitas sin venta</strong> (sólo Google Sheets - Librería) y <strong>Control de geolocalización</strong>, la distancia de cada pedido al cliente.
 </li><li>
-<strong>Comparativo de pedidos</strong> entre vendedores.
+<strong>Clientes y cobranza:</strong> <strong>Ver cobranzas</strong>, <strong>Deuda y cobranza</strong> y <strong>Clientes sin compra</strong> (Api y Google Sheets - Librería).
 </li><li>
-<strong>Productos mas pedidos</strong>.
+<strong>Logística:</strong> <strong>Ver repartos</strong>.
 </li><li>
-<strong>Logs generales</strong> del servidor.
-</li><li>
-<strong>Ver licencia:</strong> los dispositivos de la licencia.
+<strong>Sistema:</strong> <strong>Logs generales</strong> del servidor y <strong>Ver licencia</strong> (los dispositivos de la licencia).
 </li></ol>
 <h4>Botones y menú ⋮</h4>
-<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Validar llave</td><td>Comprueba la llave y habilita las consultas.</td><td>Sin la llave validada</td></tr><tr><td>Ver pedidos</td><td>Abre <a href="#PageConsultaPedidos">Consulta de pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Ver cobranzas</td><td>Abre <a href="#PageConsultaCobros">Consulta de cobranzas</a>.</td><td>Con la llave validada</td></tr><tr><td>Ver repartos</td><td>Abre <a href="#PageConsultaRepartos">Consulta de repartos</a>.</td><td>Con la llave validada</td></tr><tr><td>Control de geolocalización</td><td>Abre <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>.</td><td>Con la llave validada</td></tr><tr><td>Comparativo de pedidos</td><td>Abre <a href="#PageComparativoVentas">Comparativo de Pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Productos mas pedidos</td><td>Abre <a href="#PageProductosMasPedidos">Productos mas pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Logs generales</td><td>Abre <a href="#PageLogGenerales">Logs generales</a>.</td><td>Con la llave validada</td></tr><tr><td>Ver licencia</td><td>Abre <a href="#PageVerLicencia">Ver licencia</a>.</td><td>Con la llave validada</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Validar llave</td><td>Comprueba la llave y habilita las consultas.</td><td>Sin la llave validada</td></tr><tr><td>Resumen de gerencia</td><td>Abre <a href="#PageConsultaResumenGerencia">Resumen de gerencia</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Ver pedidos</td><td>Abre <a href="#PageConsultaPedidos">Consulta de pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Ver cobranzas</td><td>Abre <a href="#PageConsultaCobros">Consulta de cobranzas</a>.</td><td>Con la llave validada</td></tr><tr><td>Deuda y cobranza</td><td>Abre <a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Clientes sin compra</td><td>Abre <a href="#PageConsultaClientesSinCompra">Clientes sin compra</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Ver repartos</td><td>Abre <a href="#PageConsultaRepartos">Consulta de repartos</a>.</td><td>Con la llave validada</td></tr><tr><td>Cumplimiento por vendedor</td><td>Abre <a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Descuentos y precios cambiados</td><td>Abre <a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Ofertas y combos</td><td>Abre <a href="#PageConsultaPromociones">Ofertas y combos</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Actividad de los vendedores</td><td>Abre <a href="#PageConsultaActividad">Actividad de los vendedores</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Visitas sin venta</td><td>Abre <a href="#PageConsultaVisitas">Visitas sin venta</a>.</td><td>Con la llave validada, en la modalidad Google Sheets - Librería</td></tr><tr><td>Evolución mensual</td><td>Abre <a href="#PageConsultaEvolucionMensual">Evolución mensual</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Control de geolocalización</td><td>Abre <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>.</td><td>Con la llave validada</td></tr><tr><td>Pedido contra facturado</td><td>Abre <a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Pedidos trabados</td><td>Abre <a href="#PageConsultaPedidosTrabados">Pedidos trabados</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Comparativo de pedidos</td><td>Abre <a href="#PageComparativoVentas">Comparativo de Pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Productos mas pedidos</td><td>Abre <a href="#PageProductosMasPedidos">Productos mas pedidos</a>.</td><td>Con la llave validada</td></tr><tr><td>Productos que se cortan</td><td>Abre <a href="#PageConsultaProductosCortados">Productos que se cortan</a>.</td><td>Con la llave validada, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Margen (sólo Dueño)</td><td>Abre <a href="#PageConsultaMargen">Margen</a>.</td><td>Con el nivel Dueño, en las modalidades Api y Google Sheets - Librería</td></tr><tr><td>Logs generales</td><td>Abre <a href="#PageLogGenerales">Logs generales</a>.</td><td>Con la llave validada</td></tr><tr><td>Ver licencia</td><td>Abre <a href="#PageVerLicencia">Ver licencia</a>.</td><td>Con la llave validada</td></tr></tbody></table></div>
 <h4>Problemas y cómo resolverlos</h4>
 <h6>Dice «La llave ingresada es incorrecta.»</h6>
 <p><strong>Por qué pasa:</strong> la llave no corresponde a esta empresa.<br><strong>Cómo se resuelve:</strong> pedí la llave de consultas a DRR Systemas y escribila tal cual.</p>
@@ -4499,6 +4605,110 @@ Tocá un pedido para verlo en el mapa: pin verde el cliente, azul el pedido, y l
 </li></ol>
 <h4>Ver también</h4>
 <ul><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaCumplimientoVendedores"><h3>Cumplimiento por vendedor</h3>
+<p class="resumen">Un tablero por vendedor: pedidos, ticket promedio, clientes de su cartera atendidos, cumplimiento, lo facturado y cobrado, y los pedidos tomados en el cliente.</p>
+<h4>Para qué sirve</h4>
+<p>Para comparar a los vendedores con los mismos números. Elegís el <strong>Período</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Cada vendedor muestra sus pedidos y su ticket promedio, cuántos clientes atendió contra los de su cartera, cuánto de lo pedido se facturó, lo facturado y cobrado en el período y cuántos pedidos tomó en el cliente. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Vendedores</strong>, con <strong>Cumplimiento por vendedor</strong>.
+</li><li>
+Desde el <a href="#PageConsultaResumenGerencia">Resumen de gerencia</a>, tocando <strong>Vendedores</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Ordenar por</strong> cambia el orden sin volver a consultar: más pedido, mayor cumplimiento, más clientes de su cartera, más pedidos en el cliente o mayor porcentaje cobrado.
+</li><li>
+El recuadro del total de todos los vendedores.
+</li><li>
+Cada vendedor: pedidos y ticket promedio; clientes atendidos y cuántos de su cartera; la barra y el porcentaje de cumplimiento con el faltante y lo que falta facturar; los comprobantes del período con lo cobrado; y los pedidos tomados en el cliente.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Cartera:</strong> los clientes habilitados del teléfono que tienen a ese vendedor como principal.
+</li><li>
+<strong>Cumplimiento:</strong> lo facturado de lo pedido, en los pedidos del período que ya se facturaron (igual que <a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>). No hay metas cargadas por vendedor.
+</li><li>
+<strong>Comprobantes del período:</strong> las ventas de sus pedidos de la app, aunque el pedido sea de días antes, más la <strong>venta directa</strong>: las ventas sin pedido de la app, que van al vendedor principal del cliente. <strong>Cobrado</strong> es lo que ya no tiene saldo; las notas de crédito restan.
+</li><li>
+<strong>En el cliente:</strong> pedidos tomados a menos de 200 m de la ubicación del cliente en el teléfono, sobre los que se pudieron comparar. Los pedidos WP no cuentan.
+</li><li>
+<strong>Sin vendedor:</strong> venta directa a clientes sin vendedor asignado o que el teléfono no tiene. <strong>Mostrador:</strong> ventas sin cliente.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos y los comprobantes del período.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con el total, cada vendedor y el origen de los comprobantes.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores y cada pedido) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos o las ventas</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb u Operaciones/Venta.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite esos permisos.</p>
+<h6>Un vendedor dice «sin cartera en el teléfono»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono no tiene descargados los clientes de ese vendedor.<br><strong>Cómo se resuelve:</strong> sincronizá los clientes de todos los vendedores y volvé a consultar.</p>
+<h6>El porcentaje en el cliente da bajo o sin pedidos para comparar</h6>
+<p><strong>Por qué pasa:</strong> muchos clientes no tienen la ubicación cargada, o el teléfono no pudo registrar la ubicación al tomar el pedido.<br><strong>Cómo se resuelve:</strong> geolocalizá a los clientes y mirá el detalle en el <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaDescuentos"><h3>Descuentos y precios cambiados</h3>
+<p class="resumen">Por vendedor, la bonificación promedio, los renglones con bonificación alta, los precios distintos de la lista y lo que se dejó de cobrar.</p>
+<h4>Para qué sirve</h4>
+<p>Para controlar que los descuentos no se vayan de las manos. Elegís el <strong>Período</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Cada renglón de los pedidos de la app se mira con su bonificación y con el precio de la misma lista y presentación que tiene hoy el teléfono; si el precio del renglón no corresponde a esa presentación (por ejemplo, una unidad anotada como bulto), se compara con la presentación de esa lista de precio más parecido. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Vendedores</strong>, con <strong>Descuentos y precios cambiados</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+Desde qué bonificación un renglón es <strong>alta</strong> (5 a 30 %; de fábrica, 10 %) y desde qué diferencia con la lista el precio está <strong>cambiado</strong> (1 a 10 %; de fábrica, 2 %). Se recalcula sin volver a consultar.
+</li><li>
+<strong>Ver</strong> (a controlar, bonificación alta, precio cambiado o todos con descuento) y el vendedor: cambian la lista sin volver a consultar.
+</li><li>
+El recuadro del vendedor elegido (o el total): pedidos, renglones y lo vendido; la bonificación promedio; los precios debajo y arriba de la lista; y lo resignado.
+</li><li>
+Cada renglón: pedido, fecha y cliente; el producto y el vendedor; cantidad, precio, bonificación y total; el precio de lista de hoy con la diferencia; y por qué se marca.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Bonificación promedio:</strong> lo bonificado sobre lo que valían los renglones sin bonificar, ponderado por importe (incluye ofertas y combos).
+</li><li>
+<strong>Precio cambiado:</strong> el precio del renglón difiere del de la misma lista y presentación que tiene <strong>hoy</strong> el teléfono; si el precio cambió después del pedido, también aparece.
+</li><li>
+<strong>Resignado por el vendedor:</strong> lo bonificado más lo que faltó para el precio de lista. Las <strong>ofertas</strong> y los <strong>combos</strong> son descuentos autorizados: se muestran aparte y no se marcan. Los recambios no cuentan.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos del período con sus renglones y los compara con las listas del teléfono.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con los totales por vendedor y los renglones que se ven.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores y todos los renglones con descuento) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Un renglón dice «El teléfono no tiene el precio de esa lista para comparar.»</h6>
+<p><strong>Por qué pasa:</strong> el producto no está en el teléfono o no tiene descargada esa lista de precios.<br><strong>Cómo se resuelve:</strong> sincronizá los productos con todas las listas y volvé a consultar.</p>
+<h6>Aparecen precios cambiados que el vendedor no tocó</h6>
+<p><strong>Por qué pasa:</strong> la comparación es con el precio de hoy; si la lista se actualizó después del pedido, la diferencia es el aumento.<br><strong>Cómo se resuelve:</strong> consultá un período más corto o subí el porcentaje de <strong>Precio cambiado</strong>.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a>.
+</li><li>
 <a href="#PageConsultas">Consultas</a>.
 </li></ul>
 </article>
@@ -4576,6 +4786,160 @@ En <a href="#PageVerLicencia">Ver licencia</a>, con <strong>Ver detalle</strong>
 <a href="#PageVerLicencia">Ver licencia</a>.
 </li></ul>
 </article>
+<article id="PageConsultaDeudaCobranza"><h3>Deuda y cobranza</h3>
+<p class="resumen">Lo vendido en el período contra lo cobrado, la deuda de hoy por antigüedad por vendedor y por cliente, y quién con deuda vencida sigue comprando.</p>
+<h4>Para qué sirve</h4>
+<p>Para ver cómo viene la cobranza. Elegís el <strong>Período de las ventas</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Ves, por vendedor, cuánto se vendió y cuánto de eso ya se cobró, y la deuda de hoy separada por antigüedad: a vencer, vencida de 1 a 30 días, de 31 a 60, de 61 a 90 y de más de 90. También los clientes que más deben y los que tienen deuda vencida y siguen comprando. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Clientes y cobranza</strong>, con <strong>Deuda y cobranza</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período de las ventas</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Vendedor</strong> y <strong>Ver</strong> (<strong>Por vendedor</strong>, <strong>Mayores deudores</strong> o <strong>Con deuda vencida que siguen comprando</strong>) cambian lo que se ve sin volver a consultar.
+</li><li>
+El recuadro de totales: lo vendido y lo cobrado con su porcentaje, las ventas de mostrador, la deuda con lo vencido y lo que está a favor de los clientes, cuántos clientes deben y los cobros cargados en la app.
+</li><li>
+Cada vendedor: lo vendido y cobrado, su deuda por antigüedad, sus clientes con deuda y sus cobros en la app. Cada cliente: lo que debe, lo vencido, hace cuánto venció lo más viejo y lo que compró en el período.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Cobrado:</strong> lo vendido en el período que ya no tiene saldo. Las notas de crédito restan.
+</li><li>
+<strong>Deuda:</strong> todas las ventas con saldo de hoy, de cualquier fecha. La antigüedad se cuenta desde el vencimiento (sin vencimiento, desde la fecha del comprobante).
+</li><li>
+<strong>A favor:</strong> notas de crédito que todavía no se aplicaron.
+</li><li>
+<strong>Vendedor:</strong> el vendedor principal del cliente en el teléfono. Si el cliente no tiene vendedor asignado en el sistema, o el teléfono no lo tiene, va como <strong>Sin vendedor</strong>. Las ventas sin cliente van como <strong>Mostrador</strong>.
+</li><li>
+<strong>Cobros en la app:</strong> los que cargaron los vendedores desde Alma Móvil en el período.
+</li><li>
+La deuda total de la empresa la ve el nivel <strong>Dueño</strong>; con el nivel Gerencia se ve la de cada vendedor y cada cliente.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae la deuda de hoy, las ventas y los cobros del período.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF de lo que se ve: resumen, antigüedad, vendedores, mayores deudores y quiénes siguen comprando.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores, clientes, siguen comprando y cada comprobante con saldo) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Dice «No tenés permiso para consultar las ventas (Operaciones/Venta).»</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver las ventas.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite Operaciones/Venta.</p>
+<h6>Los cobros en la app dicen que no se pudieron leer</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver los cobros (Operaciones/CobroWeb) o no hubo señal; lo demás se ve igual.<br><strong>Cómo se resuelve:</strong> pedile al administrador ese permiso, o volvé a consultar con señal.</p>
+<h6>Hay deuda en «Sin vendedor»</h6>
+<p><strong>Por qué pasa:</strong> son clientes sin vendedor asignado en el sistema, o que el teléfono no tiene descargados.<br><strong>Cómo se resuelve:</strong> asignales el vendedor en el sistema, sincronizá los clientes y volvé a consultar.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaCobros">Consulta de cobranzas</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaEntregasNoRealizadas"><h3>Entregas no realizadas</h3>
+<p class="resumen">De los repartos consultados, las ventas que no se entregaron y las que se entregaron con diferencias, con el motivo, por conductor y por cliente.</p>
+<h4>Para qué sirve</h4>
+<p>Para ver devoluciones y problemas de logística sin abrir reparto por reparto. Usa los repartos que ya consultaste en <a href="#PageConsultaRepartos">Consulta de repartos</a> (los del conductor elegido), sin volver a consultar.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultaRepartos">Consulta de repartos</a>, después de <strong>Consultar repartos</strong>, en el menú ⋮ con <strong>Entregas no realizadas</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+El período y cuántos repartos entran.
+</li><li>
+<strong>Ver</strong> (todas con problemas, no entregadas, no entregadas con motivo o entregadas con diferencias), el conductor y el cliente: cambian la lista sin volver a consultar. Los clientes aparecen del que más problemas tiene al que menos.
+</li><li>
+El recuadro del conductor o cliente elegido (o el total): cuántas ventas tuvieron problemas, de qué tipo y lo que quedó sin entregar.
+</li><li>
+Cada venta: el cliente, el reparto con su fecha y conductor, la venta con su total, qué pasó, el motivo y las diferencias que informó el repartidor y lo que quedó sin entregar.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>No entregada:</strong> el repartidor envió la visita sin entregar y dejó el motivo («cerrado», «no tenía plata»).
+</li><li>
+<strong>Sin entrega informada:</strong> no hay entrega ni observación; puede estar pendiente o el repartidor no envió los cambios del reparto.
+</li><li>
+<strong>Entregada con diferencias:</strong> con renglones entregados de menos, rechazados o cambiados, o con lo cobrado distinto del total.
+</li><li>
+<strong>Sin entregar:</strong> el total de las no entregadas más lo que se dejó de cobrar en las entregadas con diferencias, cuando se sabe.
+</li><li>
+En Api las entregas son las que confirmó el servidor; en Google Sheets - Librería, el último envío del repartidor.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Reporte PDF</td><td>Arma el PDF con los totales por conductor y por cliente y las ventas que se ven.</td><td>Siempre</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, conductores, clientes y todas las ventas con problemas) y la comparte.</td><td>Siempre</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Casi todas dicen «Sin entrega informada»</h6>
+<p><strong>Por qué pasa:</strong> los repartidores no tocaron <em>Enviar cambios del reparto</em>, o los repartos todavía están en curso.<br><strong>Cómo se resuelve:</strong> pedí a los repartidores que envíen los cambios del reparto y volvé a consultar en <a href="#PageConsultaRepartos">Consulta de repartos</a>.</p>
+<h6>No aparece un reparto que esperaba</h6>
+<p><strong>Por qué pasa:</strong> la pantalla usa sólo los repartos que se ven en Consulta de repartos (el período y el conductor elegidos).<br><strong>Cómo se resuelve:</strong> volvé, cambiá el período o el conductor, consultá y abrí de nuevo <strong>Entregas no realizadas</strong>.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaRepartoDetalle">Reparto</a>, con el filtro <strong>Con problemas en la entrega</strong>.
+</li><li>
+<a href="#PageConsultaRepartos">Consulta de repartos</a>.
+</li></ul>
+</article>
+<article id="PageConsultaEvolucionMensual"><h3>Evolución mensual</h3>
+<p class="resumen">Mes por mes: los pedidos de la app, lo facturado, lo cobrado de eso y los cobros de la app, con la variación contra el mes anterior.</p>
+<h4>Para qué sirve</h4>
+<p>Para ver la tendencia del negocio sin armar planillas. Elegís cuántos meses (3, 6 o 12; de fábrica, 3) y tocás <strong>Consultar</strong>. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, hasta donde llegan los pedidos y comprobantes que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Ventas y pedidos</strong>, con <strong>Evolución mensual</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> (los últimos 3, 6 o 12 meses, contando el actual) y <strong>Consultar</strong>; con 6 o 12 meses primero avisa que puede tardar varios minutos. Mientras consulta podés tocar <strong>Cancelar</strong>.
+</li><li>
+El vendedor: cambia los números sin volver a consultar.
+</li><li>
+El recuadro del total: meses, lo facturado, el promedio por mes completo, los pedidos y lo cobrado.
+</li><li>
+Cada mes, del más nuevo al más viejo: dos barras (pedidos y facturado) comparadas con el mes más alto; los pedidos con el ticket promedio y los clientes; lo facturado con los clientes; y lo cobrado. Entre paréntesis, la variación contra el mes anterior.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Pedidos:</strong> los de la app por su fecha. <strong>Ticket:</strong> importe sobre cantidad de pedidos.
+</li><li>
+<strong>Facturado:</strong> los comprobantes por su fecha; las notas de crédito restan. <strong>Cobrado:</strong> lo ya cancelado de esos comprobantes (total menos saldo), al día de hoy.
+</li><li>
+<strong>Cobros de la app:</strong> los recibos que cargaron los vendedores en el mes.
+</li><li>
+<strong>Con un vendedor elegido:</strong> sus pedidos; los comprobantes y los cobros, de los clientes que tiene asignados en el teléfono.
+</li><li>
+El mes en curso dice <strong>(en curso)</strong>: todavía no terminó y no entra en el promedio.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos, los comprobantes y los cobros de los meses elegidos.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con la tabla de los meses y el total.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (los meses y las notas) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Tarda varios minutos</h6>
+<p><strong>Por qué pasa:</strong> baja todos los pedidos y comprobantes de los meses elegidos; con mucho movimiento, 3 meses ya llevan unos 4 o 5 minutos, y 6 o 12 bastante más.<br><strong>Cómo se resuelve:</strong> dejá el teléfono en la pantalla hasta que termine (o tocá <strong>Cancelar</strong>) y elegí menos meses si no necesitás tanto.</p>
+<h6>En Google Sheets - Librería los meses viejos salen en cero</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube a la planilla sólo los últimos meses de pedidos y comprobantes.<br><strong>Cómo se resuelve:</strong> mirá el aviso que aparece al consultar: dice desde cuándo hay datos. Elegí menos meses.</p>
+<h6>Dice que los cobros de la app no se pudieron leer</h6>
+<p><strong>Por qué pasa:</strong> tu usuario no puede ver Operaciones/CobroWeb o el servidor no contestó.<br><strong>Cómo se resuelve:</strong> los cobros de la app van en cero; el resto de la consulta sirve. Pedí el permiso si lo necesitás.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos y comprobantes los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageComparativoVentas">Comparativo de pedidos</a>.
+</li><li>
+<a href="#PageConsultaResumenGerencia">Resumen de gerencia</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
 <article id="PageLogGenerales"><h3>Logs generales</h3>
 <p class="resumen">Las peticiones y las excepciones que registró el servidor de la API, de todos los usuarios, con filtros por período, usuario y código HTTP.</p>
 <h4>Para qué sirve</h4>
@@ -4626,6 +4990,101 @@ Tocá <strong>Aplicar filtro</strong>, <strong>Limpiar filtros</strong> o <stron
 <a href="#PageAuditoria">Auditoría</a>.
 </li></ul>
 </article>
+<article id="PageConsultaMargen"><h3>Margen</h3>
+<p class="resumen">Lo facturado contra el costo de hoy: el margen por producto, rubro, vendedor y cliente, y lo vendido bajo costo. Es aproximado y lo ve sólo el nivel Dueño.</p>
+<h4>Para qué sirve</h4>
+<p>Para saber qué productos, rubros, vendedores y clientes dejan más ganancia, y qué se vendió por debajo del costo. Elegís el <strong>Período</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Usa lo facturado de los pedidos de la app. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos y los costos que sube el sistema central).</p>
+<p><strong>Es aproximado:</strong> el costo es el de <strong>hoy</strong> del producto, no el de cuando se vendió. Si un costo cambió en el período, el margen de lo vendido antes queda corrido.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Ventas y pedidos</strong>, con <strong>Margen (sólo Dueño)</strong>. El botón aparece sólo con el nivel Dueño.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias). En Api primero baja los pedidos y después los costos de todos los productos: puede tardar.
+</li><li>
+<strong>Ver</strong> y el vendedor: cambian la lista sin volver a consultar. <strong>Ver</strong> puede ser: productos con el menor margen primero, productos con más ganancia primero, por rubro, por vendedor, por cliente o los renglones vendidos bajo costo.
+</li><li>
+El recuadro del vendedor elegido (o de todos): la venta neta, el costo de hoy, el margen en pesos y en porcentaje, las bonificaciones y el margen que habría quedado sin ellas. Abajo, cuántos pedidos todavía no tienen venta y cuántos productos no tienen costo (no entran).
+</li><li>
+La lista: cada producto, rubro, vendedor o cliente con lo mismo. En rojo, los que tienen algún renglón bajo costo. En <strong>Renglones vendidos bajo costo</strong>, cada renglón con el pedido, el cliente, el vendedor, la bonificación y lo que se perdió.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Venta neta:</strong> el total de cada renglón de la venta, ya bonificado y sin IVA. Las ventas a consumidor final vienen con IVA: se lo saca con el precio final y el precio sin IVA del producto.
+</li><li>
+<strong>Costo de hoy:</strong> el costo cargado del producto pasado a unidades. Cuando el costo está cargado por bulto se divide por las unidades del bulto; cuando está por unidad, queda igual. Se toma la presentación cuyo precio está más cerca del costo.
+</li><li>
+<strong>Margen:</strong> venta neta menos costo, sobre la venta neta.
+</li><li>
+No entran las ventas hechas sin pedido de la app, las notas de crédito, los pedidos que todavía no se facturaron ni los productos sin costo cargado.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae lo facturado de los pedidos del período y los costos de hoy, y calcula el margen.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF de la vista y el vendedor elegidos, con el total por vendedor.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, productos, rubros, vendedores, clientes y bajo costo) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «El margen y los costos los ve sólo el nivel Dueño.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono tiene la llave de consultas, pero tu usuario no tiene el permiso de dueño.<br><strong>Cómo se resuelve:</strong> en Api, pedile al administrador que tu usuario pueda ver las compras (Operaciones/Compra). En Google Sheets - Librería, el sistema central tiene que marcarte como dueño en la hoja usuario.</p>
+<h6>Un margen da muy alto o muy bajo</h6>
+<p><strong>Por qué pasa:</strong> el costo de hoy está mal cargado o cambió mucho desde la venta.<br><strong>Cómo se resuelve:</strong> revisá el costo del producto en el sistema central. Recordá que el margen es aproximado.</p>
+<h6>Muchos productos dicen «sin costo cargado»</h6>
+<p><strong>Por qué pasa:</strong> esos productos no tienen costo en el sistema central o, en Google Sheets - Librería, el central todavía no subió los costos a la hoja producto.<br><strong>Cómo se resuelve:</strong> cargá los costos en el sistema central; en Librería, pedí que corran <strong>Sincronizar todos</strong> y sincronizá los productos en el teléfono.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos y comprobantes los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos o los productos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb o Producto.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a>.
+</li><li>
+<a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaPromociones"><h3>Ofertas y combos</h3>
+<p class="resumen">Cada oferta y cada combo vendido en el período, con en cuántos pedidos, clientes y vendedores entró, y por vendedor cuánto de lo que vendió fue en promociones.</p>
+<h4>Para qué sirve</h4>
+<p>Para saber si las ofertas y los combos se venden y quién los empuja. Elegís el <strong>Período</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Usa los renglones de los pedidos de la app. Las campañas por WhatsApp no están. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Vendedores</strong>, con <strong>Ofertas y combos</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Ver</strong> (ofertas y combos, sólo ofertas o sólo combos) y el vendedor: cambian la lista sin volver a consultar.
+</li><li>
+El recuadro del vendedor elegido (o el total): cuántos pedidos llevaron alguna oferta o combo, lo vendido en ofertas y en combos, qué parte de lo vendido es, y lo descontado.
+</li><li>
+Cada oferta o combo, de la que más vendió a la que menos: la cantidad y el importe; en cuántos pedidos, clientes y vendedores entró; el primer y el último pedido y lo descontado.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Ofertas:</strong> los renglones con la oferta del producto; la cantidad son unidades o kilos. El nombre sale del producto del teléfono; si el teléfono ya no la tiene, dice «Oferta» y su número.
+</li><li>
+<strong>Combos:</strong> los renglones de un combo; la cantidad son combos completos, si el teléfono tiene el combo con lo que lleva de cada producto (si no, va sólo el importe).
+</li><li>
+<strong>Descontado:</strong> la bonificación de la oferta o del combo sobre lo que valían los renglones sin bonificar.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos del período con sus renglones y junta los de ofertas y combos.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con los totales por vendedor y las ofertas y combos que se ven.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores y todas las promociones) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Un combo dice «Combo (renglón …)» o no muestra cuántos combos</h6>
+<p><strong>Por qué pasa:</strong> el teléfono no tiene ese combo (se dio de baja o no se sincronizaron los combos).<br><strong>Cómo se resuelve:</strong> sincronizá con <strong>Incluir Sincronizacion de Combos</strong> prendida y volvé a consultar.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos y comprobantes los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
 <article id="PageVerPedido"><h3>Pedido</h3>
 <p class="resumen">Un pedido de la consulta, sólo para leer: cliente, fecha, productos con cantidad y precio, y el total.</p>
 <h4>Para qué sirve</h4>
@@ -4646,6 +5105,88 @@ En <a href="#PageComparativoVentasDetalle">Detalle comparativo</a>, tocando un p
 <a href="#PageConsultaPedidos">Consulta de pedidos</a>.
 </li></ul>
 </article>
+<article id="PageConsultaPedidoFacturado"><h3>Pedido contra facturado</h3>
+<p class="resumen">Lo que pidieron los vendedores contra lo que se facturó, producto por producto: faltantes, de más, cambios de precio y ajustes de peso, por pedido, por vendedor y por producto.</p>
+<h4>Para qué sirve</h4>
+<p>Elegís el <strong>Período (fecha del pedido, hasta 3 meses)</strong> y tocás <strong>Consultar</strong>. Cada pedido se compara con las ventas que salieron de él: qué faltó facturar, qué se facturó de más, qué cambió de precio y, en los productos por kilo, cuánto cambió por el peso. Arriba ves cuánto de lo pedido se facturó. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Ventas y pedidos</strong>, con <strong>Pedido contra facturado</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Marcar cambio de precio desde (%)</strong>: un precio facturado que se aparta más que ese porcentaje del pedido se marca (1 % de fábrica; queda guardado).
+</li><li>
+<strong>Consultar</strong> baja los pedidos de a páginas; mientras tanto podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Vendedor</strong> y <strong>Pedidos</strong> (todos, con faltantes, de más, con diferencia de precio, sin facturar todavía, completos) filtran sin volver a consultar.
+</li><li>
+<strong>Ver:</strong> <strong>Pedidos</strong>, <strong>Por vendedor</strong> (tocar uno muestra sus pedidos) o <strong>Productos con faltante</strong> (del que más se perdió al que menos).
+</li><li>
+El recuadro de totales: cantidad de pedidos por estado, <strong>Se facturó el … de lo pedido</strong>, importes y diferencias.
+</li></ol>
+<h6>Cómo se compara</h6>
+<ul><li>
+<strong>Faltó:</strong> lo pedido que no se facturó, al precio del pedido. <strong>No se facturó:</strong> el producto no salió en la venta (por ejemplo, se cortó al procesar el pedido).
+</li><li>
+<strong>De más:</strong> lo facturado por encima de lo pedido, o un producto que no estaba en el pedido.
+</li><li>
+<strong>Precio:</strong> lo que cambió el importe porque se facturó a otro precio.
+</li><li>
+<strong>Productos por kilo:</strong> la venta trae los kilos pesados y no las piezas. Las piezas se estiman por los kilos; si son las mismas, la diferencia es <strong>ajuste de peso</strong> y no faltante.
+</li><li>
+<strong>Bulto contra unidad:</strong> si se pidió en bultos y se facturó en unidades (o al revés) se pasa todo a unidades.
+</li><li>
+<strong>Sin facturar todavía:</strong> los pedidos sin procesar o procesados sin venta no cuentan en el cumplimiento.
+</li><li>
+Las notas de crédito todavía no se restan.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae y compara los pedidos del período.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Ver productos</td><td>Abre <a href="#PageConsultaPedidoFacturadoDetalle">el pedido</a> producto por producto.</td><td>En cada pedido</td></tr><tr><td>Ver sus pedidos</td><td>Muestra los pedidos de ese vendedor.</td><td>En cada vendedor</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF de lo que se ve.</td><td>Con pedidos consultados</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, vendedores, pedidos, detalle y productos) y la comparte.</td><td>Con pedidos consultados</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Dice «No tenés permiso para consultar los pedidos (Operaciones/PedidoVentaWeb).»</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver los pedidos de los vendedores.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite Operaciones/PedidoVentaWeb.</p>
+<h6>Dice «El período no puede pasar de 3 meses.»</h6>
+<p><strong>Por qué pasa:</strong> la consulta compara renglón por renglón y con períodos largos tardaría mucho.<br><strong>Cómo se resuelve:</strong> elegí un período más corto.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultas">Consultas</a>.
+</li></ul>
+</article>
+<article id="PageConsultaPedidoFacturadoDetalle"><h3>Pedido contra facturado (un pedido)</h3>
+<p class="resumen">Un pedido producto por producto: lo pedido, lo facturado y las diferencias de cada uno.</p>
+<h4>Para qué sirve</h4>
+<p>Arriba muestra el pedido: estado, cliente, vendedor, importes, diferencias y la factura. Abajo cada producto con su resultado (<strong>Facturado</strong>, <strong>Faltó</strong>, <strong>No se facturó</strong>, <strong>De más</strong>, <strong>No estaba en el pedido</strong> o <strong>Pendiente</strong>), las cantidades pedidas y facturadas, los importes y las diferencias.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>, tocando <strong>Ver productos</strong> en un pedido.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Cantidades:</strong> en los productos por kilo, las piezas y los kilos; las piezas facturadas llevan ≈ porque se estiman por los kilos.
+</li><li>
+<strong>Diferencias:</strong> faltó, de más, precio y ajuste de peso, sólo las que hay.
+</li><li>
+<strong>Marcas:</strong> el cambio de precio (precio pedido → facturado), bulto contra unidad, piezas estimadas, combo u oferta.
+</li></ol>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Ayuda</td><td>Abre esta ayuda.</td><td>Siempre</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Un producto por kilo dice «Ajuste de peso» y no «Faltó»</h6>
+<p><strong>Por qué pasa:</strong> se facturaron las mismas piezas con otro peso: no faltó mercadería.<br><strong>Cómo se resuelve:</strong> no hace falta nada; si las piezas estimadas no coinciden con las pedidas, sí aparece como faltante o de más.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li></ul>
+</article>
 <article id="PageMapaControlGeolocalizacion"><h3>Pedido en el mapa</h3>
 <p class="resumen">Muestra en el mapa dónde está el cliente y dónde se tomó el pedido, con la distancia entre los dos.</p>
 <h4>Para qué sirve</h4>
@@ -4662,6 +5203,58 @@ En <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>
 <h4>Ver también</h4>
 <ul><li>
 <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>.
+</li></ul>
+</article>
+<article id="PageConsultaPedidosTrabados"><h3>Pedidos trabados</h3>
+<p class="resumen">Los pedidos de los vendedores que todavía no se facturaron, del más viejo al más nuevo, y los pedidos que el servidor rechazó ayer y hoy.</p>
+<h4>Para qué sirve</h4>
+<p>Para que ningún pedido quede sin facturar. Elegís el <strong>Período (fecha del pedido, hasta 3 meses)</strong> (de fábrica, los últimos 30 días) y tocás <strong>Consultar</strong>. Ves cada pedido que todavía no tiene venta: cuánto hace que se tomó, de qué cliente y vendedor, el importe y la fecha de entrega. Con <strong>Ver</strong> pasás a los pedidos que el servidor rechazó ayer y hoy, con el motivo. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Ventas y pedidos</strong>, con <strong>Pedidos trabados</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Vendedor</strong> y <strong>Pedidos</strong> (todos los trabados, sin procesar o procesados sin facturar) filtran sin volver a consultar.
+</li><li>
+<strong>Ver:</strong> <strong>Pedidos trabados</strong> o <strong>Rechazos del servidor (ayer y hoy)</strong>.
+</li><li>
+El recuadro de totales: cuántos pedidos trabados hay y su importe, cuántos sin procesar y sin facturar, el más viejo, cuántos con más de un día y con la entrega vencida, y los rechazos.
+</li></ol>
+<h6>Qué es cada estado</h6>
+<ul><li>
+<strong>Sin procesar:</strong> el servidor todavía no lo pasó a pedido de venta.
+</li><li>
+<strong>Procesado sin facturar:</strong> ya tiene pedido de venta (se ve su número) pero todavía no tiene venta.
+</li><li>
+<strong>Procesado sin pedido de venta:</strong> figura procesado pero no generó pedido de venta; conviene revisarlo en el sistema.
+</li><li>
+<strong>Rechazos:</strong> altas y modificaciones de pedidos que el servidor no aceptó, por ejemplo por falta de stock. El vendedor puede haberlo corregido y reenviado después.
+</li><li>
+Los pedidos eliminados no aparecen: el servidor no los devuelve.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos del período y los rechazos de ayer y hoy.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF de lo que se ve, con los rechazos.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, pedidos trabados y rechazos) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Dice «No tenés permiso para consultar los pedidos (Operaciones/PedidoVentaWeb).»</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver los pedidos de los vendedores.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite Operaciones/PedidoVentaWeb.</p>
+<h6>En los rechazos dice que no se pudieron leer</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede leer el registro de la API (Log) o no hubo señal; los pedidos trabados se ven igual.<br><strong>Cómo se resuelve:</strong> pedile al administrador el permiso del registro de la API, o volvé a consultar con señal.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
 </li></ul>
 </article>
 <article id="PageProductosMasPedidos"><h3>Productos mas pedidos</h3>
@@ -4695,10 +5288,58 @@ En <a href="#PageConsultas">Consultas</a>, con <strong>Productos mas pedidos</st
 <a href="#PageConsultas">Consultas</a>.
 </li></ul>
 </article>
+<article id="PageConsultaProductosCortados"><h3>Productos que se cortan</h3>
+<p class="resumen">Lo que se pidió y no se facturó, sumado por producto, familia o marca: en cuántos pedidos y clientes, cuánto se perdió, el stock y los rechazos por falta de stock.</p>
+<h4>Para qué sirve</h4>
+<p>Para compras y reposición: qué productos faltan y cuánto se pierde por eso. Elegís el <strong>Período (fecha del pedido, hasta 3 meses)</strong> (de fábrica, el mes actual) y tocás <strong>Consultar</strong>. Cada producto muestra en cuántos pedidos se cortó, en cuántos no salió nada, cuánto se dejó de facturar y qué parte de lo pedido es. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Ventas y pedidos</strong>, con <strong>Productos que se cortan</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias).
+</li><li>
+<strong>Vendedor</strong> muestra los cortes de los pedidos de uno; <strong>Ver</strong> suma <strong>Por producto</strong>, <strong>Por familia</strong> o <strong>Por marca</strong>.
+</li><li>
+El recuadro de totales: cuántos pedidos facturados tuvieron algún corte, cuántos productos, el importe cortado sobre lo pedido y los rechazos por falta de stock de ayer y hoy.
+</li><li>
+En cada producto, el stock que tiene el teléfono y, si el servidor rechazó pedidos por falta de ese producto, cuántas veces.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+Se usa la misma comparación de <a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>: sólo los pedidos ya facturados.
+</li><li>
+<strong>Corte:</strong> el producto se facturó de menos o no se facturó, valorado al precio del pedido. Los productos por kilo se cuentan en piezas estimadas por el peso; si se facturaron las mismas piezas con otro peso no es corte.
+</li><li>
+<strong>Stock:</strong> el del teléfono en la última sincronización.
+</li><li>
+<strong>Rechazos:</strong> los pedidos que el servidor rechazó por falta de stock ayer y hoy, de todos los vendedores (el servidor guarda sólo dos días).
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae y compara los pedidos del período.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF de lo que se ve (con la agrupación elegida).</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (resumen, productos, por familia, por marca y cada corte) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Un producto no tiene familia, marca ni stock</h6>
+<p><strong>Por qué pasa:</strong> el teléfono no tiene ese producto (por ejemplo, no se sincronizó).<br><strong>Cómo se resuelve:</strong> sincronizá los productos y volvé a consultar.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li><li>
+<a href="#PageConsultaPedidosTrabados">Pedidos trabados</a>.
+</li></ul>
+</article>
 <article id="PageConsultaRepartoDetalle"><h3>Reparto (consulta)</h3>
 <p class="resumen">Las ventas de un reparto consultado: cliente, comprobante, entrega, cobro y lo que falta cobrar, con filtro y buscador.</p>
 <h4>Para qué sirve</h4>
-<p>Arriba muestra el avance del reparto (entregas, cobros, importes, saldo y lo que quedó sin facturar). Abajo cada venta con su cliente, comprobante, si se entregó y si se cobró. <strong>Mostrar</strong> filtra (<strong>Todas</strong>, <strong>Entrega pendiente</strong>, <strong>Entregadas</strong>, <strong>Sin cobrar</strong>, <strong>Con cobro</strong>) y el buscador busca por cliente, N° de venta o comprobante.</p>
+<p>Arriba muestra el avance del reparto (entregas, cobros, importes, saldo y lo que quedó sin facturar). Abajo cada venta con su cliente, comprobante, si se entregó y si se cobró. <strong>Mostrar</strong> filtra (<strong>Todas</strong>, <strong>Entrega pendiente</strong>, <strong>Entregadas</strong>, <strong>Sin cobrar</strong>, <strong>Con cobro</strong> y <strong>Con problemas en la entrega</strong>: las no entregadas y las entregadas con diferencias) y el buscador busca por cliente, N° de venta o comprobante.</p>
 <h4>Cómo llegás</h4>
 <ul><li>
 En <a href="#PageConsultaRepartos">Consulta de repartos</a>, tocando un reparto.
@@ -4713,6 +5354,56 @@ En <a href="#PageConsultaRepartos">Consulta de repartos</a>, tocando un reparto.
 <h4>Ver también</h4>
 <ul><li>
 <a href="#PageConsultaRepartos">Consulta de repartos</a>.
+</li></ul>
+</article>
+<article id="PageConsultaResumenGerencia"><h3>Resumen de gerencia</h3>
+<p class="resumen">Hoy y el mes en curso de un vistazo: pedidos, facturado y cumplimiento, cobranza, deuda, pedidos trabados y pedidos en el cliente. Cada recuadro abre su consulta.</p>
+<h4>Para qué sirve</h4>
+<p>Para ver el día y el mes de un vistazo. Tocás <strong>Consultar</strong> y ves, de hoy y del mes en curso, lo que se pidió, lo que se facturó y lo que se cobró, cuánto de lo pedido se facturó, la deuda, los pedidos trabados y cuántos pedidos se tomaron en el cliente. Tocando cada recuadro se abre la consulta con el detalle. Funciona en las modalidades Api y Google Sheets - Librería (en la planilla, con los pedidos facturados y las ventas que sube el sistema central).</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, arriba de todo, con <strong>Resumen de gerencia</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong> (no se muestra nada a medias). Arriba de los recuadros, la fecha y hora de la consulta.
+</li><li>
+<strong>Pedidos:</strong> los pedidos tomados hoy y en el mes, con su importe. Abre <a href="#PageConsultaPedidos">Consulta de pedidos</a>.
+</li><li>
+<strong>Facturado y cumplimiento:</strong> lo facturado hoy y en el mes (con lo de mostrador) y cuánto de lo pedido en el mes se facturó, con el faltante y lo que falta facturar. Abre <a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a>.
+</li><li>
+<strong>Cobranza:</strong> lo cobrado de lo facturado y los cobros cargados en la app. Abre <a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a>.
+</li><li>
+<strong>Deuda de hoy:</strong> con el nivel <strong>Dueño</strong>, la deuda de la empresa con lo vencido y lo de más de 90 días; con el nivel Gerencia, cuántos clientes tienen deuda vencida y cuántos de ellos compraron en el mes.
+</li><li>
+<strong>Pedidos trabados:</strong> los pedidos sin facturar de los últimos 30 días, el más viejo y los rechazos del servidor de ayer y hoy. Abre <a href="#PageConsultaPedidosTrabados">Pedidos trabados</a>.
+</li><li>
+<strong>Pedidos tomados en el cliente:</strong> hoy y en el mes, a menos de 200 m del cliente; los WP no cuentan. Abre el <a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a>.
+</li><li>
+<strong>Vendedores:</strong> cuántos tomaron pedidos en el mes. Abre <a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a>.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<p>Con las mismas reglas de cada consulta de detalle. Los pedidos van por su fecha y lo facturado por la fecha del comprobante; las notas de crédito restan. Al abrir una consulta de detalle, se consulta ahí con su propio período.</p>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Trae los pedidos, los comprobantes, la deuda y los cobros de la app.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con hoy y el mes, el cumplimiento, los trabados y la deuda.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla con los mismos números y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «Esta consulta funciona en las modalidades Api y Google Sheets - Librería.»</h6>
+<p><strong>Por qué pasa:</strong> el teléfono trabaja en otra modalidad.<br><strong>Cómo se resuelve:</strong> usala en un teléfono con la modalidad Api o Google Sheets - Librería.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería las ventas las sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice «El sistema central no actualiza la hoja… hace más de un día.»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los números son los de la última vez que el sistema central subió las ventas.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> en el sistema central. Mientras tanto, la consulta muestra los datos que hay.</p>
+<h6>Dice «La hoja… tiene datos desde el…»</h6>
+<p><strong>Por qué pasa:</strong> el sistema central sube los pedidos y las ventas de los últimos tres meses completos; lo anterior no está en la planilla.<br><strong>Cómo se resuelve:</strong> elegí un período dentro de esas fechas.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos o las ventas</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb u Operaciones/Venta.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite esos permisos.</p>
+<h6>Los cobros o los rechazos dicen que no se pudieron leer</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no tiene ese permiso o no hubo señal; lo demás se ve igual.<br><strong>Cómo se resuelve:</strong> pedile al administrador el permiso, o volvé a consultar con señal.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultas">Consultas</a>.
+</li><li>
+<a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a>.
 </li></ul>
 </article>
 <article id="PageVerLicencia"><h3>Ver licencia</h3>
@@ -4744,6 +5435,48 @@ En <a href="#PageConsultas">Consultas</a>, con <strong>Ver licencia</strong>.
 <h4>Ver también</h4>
 <ul><li>
 <a href="#PageLicencia">Licencia</a>.
+</li></ul>
+</article>
+<article id="PageConsultaVisitas"><h3>Visitas sin venta</h3>
+<p class="resumen">Las visitas sin venta que cargaron los vendedores, por vendedor y por motivo, y los clientes visitados varias veces que no volvieron a comprar.</p>
+<h4>Para qué sirve</h4>
+<p>Para saber por qué no se vende y a qué clientes conviene volver a mirar. Elegís el <strong>Período</strong> (de fábrica, el mes actual; hasta 3 meses) y tocás <strong>Consultar</strong>. Lee la hoja visita de la planilla y los pedidos de la app del período. Sólo en la modalidad Google Sheets - Librería.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En <a href="#PageConsultas">Consultas</a>, en <strong>Vendedores</strong>, con <strong>Visitas sin venta</strong> (sólo en Google Sheets - Librería).
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Período</strong> y <strong>Consultar</strong>; mientras consulta podés tocar <strong>Cancelar</strong>.
+</li><li>
+<strong>Ver</strong> (los clientes con 2 visitas o más sin pedido después, todos los visitados o los que compraron después de la visita) y el vendedor: cambian la lista sin volver a consultar.
+</li><li>
+El recuadro del vendedor elegido (o el total): visitas sin venta, clientes y pedidos; qué parte de las visitas fue sin venta; y cuántas visitas hubo por cada motivo.
+</li><li>
+Cada cliente: cuántas visitas sin venta y cuándo, los motivos, el vendedor y sus pedidos de la app en el período.
+</li></ol>
+<h6>Cómo se calcula</h6>
+<ul><li>
+<strong>Sin venta:</strong> visitas sin venta sobre visitas sin venta más pedidos de la app del vendedor.
+</li><li>
+<strong>Para mirar:</strong> clientes con 2 visitas o más sin venta y ningún pedido de la app después de la última.
+</li></ul>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Consultar</td><td>Lee la hoja visita y trae los pedidos del período.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Corta la consulta en curso.</td><td>Mientras consulta</td></tr><tr><td>Reporte PDF</td><td>Arma el PDF con los totales por vendedor y los clientes que se ven.</td><td>Con la consulta hecha</td></tr><tr><td>Exportar a Excel</td><td>Arma la planilla (motivos, vendedores, clientes y cada visita) y la comparte.</td><td>Con la consulta hecha</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice que funciona en la modalidad Google Sheets - Librería</h6>
+<p><strong>Por qué pasa:</strong> en Api el servidor todavía no tiene las visitas sin venta.<br><strong>Cómo se resuelve:</strong> por ahora usala en un teléfono con Google Sheets - Librería.</p>
+<h6>Dice que la planilla no tiene la hoja visita</h6>
+<p><strong>Por qué pasa:</strong> ningún vendedor cargó todavía una visita sin venta.<br><strong>Cómo se resuelve:</strong> los vendedores las cargan en <a href="#PageRegistrarVisita">Visita sin venta</a>; cuando haya alguna, volvé a consultar.</p>
+<h6>Dice «El sistema central todavía no escribió la hoja…» o «no terminó de escribir la hoja…»</h6>
+<p><strong>Por qué pasa:</strong> en Google Sheets - Librería los pedidos y comprobantes los sube a la planilla el sistema central; todavía no lo hizo o se cortó a mitad de camino.<br><strong>Cómo se resuelve:</strong> pedí en la oficina que corran <strong>Sincronizar todos</strong> (o <strong>Subir Datos → Consultas de gerencia</strong>) en el sistema central y volvé a consultar.</p>
+<h6>Dice que no tenés permiso para consultar los pedidos</h6>
+<p><strong>Por qué pasa:</strong> tu usuario de la API no puede ver Operaciones/PedidoVentaWeb.<br><strong>Cómo se resuelve:</strong> pedile al administrador que te habilite ese permiso.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageConsultaClientesSinCompra">Clientes sin compra</a>.
+</li><li>
+<a href="#PageConsultas">Consultas</a>.
 </li></ul>
 </article>
 </section>
@@ -8710,7 +9443,7 @@ Desde la ayuda de cualquier pantalla, menú ⋮ → <strong>Índice de la ayuda<
 </article>
 </section>
 </main>
-<footer>Generado de la ayuda del teléfono de Alma Móvil 4.20 el 07/12/2026.</footer>
+<footer>Generado de la ayuda del teléfono de Alma Móvil 4.21 el 11/12/2026.</footer>
 <script>
 (function(){
   var caja=document.getElementById('buscar');
