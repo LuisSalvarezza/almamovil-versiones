@@ -1,16 +1,16 @@
 {
-  "versionCode": 421,
-  "versionName": "4.21",
-  "fecha": "2026-12-11",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.21/AlmaMovil-4.21.apk",
-  "sha256": "817556bb80e75648dfe23e43e1d223efc4a425c06534a73cc3dbadf0fe3c47c5",
+  "versionCode": 422,
+  "versionName": "4.22",
+  "fecha": "2026-12-15",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.22/AlmaMovil-4.22.apk",
+  "sha256": "2703dec359cbfd83ad30654c85df2e67718a5e28962b76dbb7a631df7a9df3e1",
   "novedades": [
-    "Consultas para la gerencia y los dueños, ordenadas por sección",
-    "Resumen de gerencia: hoy y el mes en curso de un vistazo",
-    "Pedido contra facturado, pedidos trabados y productos que se cortan",
-    "Deuda y cobranza, clientes sin compra y evolución mensual",
-    "Margen sobre el costo de hoy (sólo Dueño)",
-    "Entregas no realizadas desde Ver repartos"
+    "Combos: se ofrecen aunque no tengan períodos de venta",
+    "Combos: una sola tarjeta en el carrito y el combo no se quita al enviar",
+    "Stock con punto de miles en la grilla de Productos",
+    "Gastos como módulo propio en el tablero",
+    "Asistente a mano en la botonera de cada módulo",
+    "El Asistente contesta preguntas de ventas y cobranzas del vendedor"
   ],
   "minimaVersionCode": 410
 }
