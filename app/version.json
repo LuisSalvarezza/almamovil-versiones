@@ -1,16 +1,15 @@
 {
-  "versionCode": 422,
-  "versionName": "4.22",
-  "fecha": "2026-12-15",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.22/AlmaMovil-4.22.apk",
-  "sha256": "2703dec359cbfd83ad30654c85df2e67718a5e28962b76dbb7a631df7a9df3e1",
+  "versionCode": 423,
+  "versionName": "4.23",
+  "fecha": "2026-12-16",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.23/AlmaMovil-4.23.apk",
+  "sha256": "beb11ddf7d66794600d88b28cbf03c7d2cee20c2764bb41e1a5d7c196e3c904d",
   "novedades": [
-    "Combos: se ofrecen aunque no tengan períodos de venta",
-    "Combos: una sola tarjeta en el carrito y el combo no se quita al enviar",
-    "Stock con punto de miles en la grilla de Productos",
-    "Gastos como módulo propio en el tablero",
-    "Asistente a mano en la botonera de cada módulo",
-    "El Asistente contesta preguntas de ventas y cobranzas del vendedor"
+    "Mis números: el vendedor y el cobrador ven sus ventas y cobranzas del mes",
+    "El Asistente contesta más preguntas de cartera, deuda y cobros, con reportes",
+    "Aviso de vencimiento del abono de la licencia",
+    "El teléfono se bloquea si deja de estar habilitado en la licencia",
+    "La descarga de la actualización se recupera si se vacía la caché"
   ],
   "minimaVersionCode": 410
 }
