@@ -1,15 +1,13 @@
 {
-  "versionCode": 423,
-  "versionName": "4.23",
-  "fecha": "2026-12-16",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.23/AlmaMovil-4.23.apk",
-  "sha256": "beb11ddf7d66794600d88b28cbf03c7d2cee20c2764bb41e1a5d7c196e3c904d",
+  "versionCode": 424,
+  "versionName": "4.24",
+  "fecha": "2026-12-17",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.24/AlmaMovil-4.24.apk",
+  "sha256": "0642592076a0c79e69a492d32deca8d4e593c29d85c62aba4f85e7b9c8655175",
   "novedades": [
-    "Mis números: el vendedor y el cobrador ven sus ventas y cobranzas del mes",
-    "El Asistente contesta más preguntas de cartera, deuda y cobros, con reportes",
-    "Aviso de vencimiento del abono de la licencia",
-    "El teléfono se bloquea si deja de estar habilitado en la licencia",
-    "La descarga de la actualización se recupera si se vacía la caché"
+    "El aviso de vencimiento del abono aparece una sola vez por día",
+    "Ayuda del asistente más precisa al buscar cómo hacer un pedido",
+    "Ayuda de la descarga de la actualización mejorada"
   ],
   "minimaVersionCode": 410
 }
