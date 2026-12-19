@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual de Alma Móvil 4.24</title>
+<title>Manual de Alma Móvil 4.25</title>
 <style>
 :root{--fondo:#f4f5f8;--tarjeta:#fff;--texto:#1f2430;--suave:#5b6275;--marca:#4a506b;--borde:#dde0e8;--acento:#c62828}
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:20px}
   a{color:inherit;text-decoration:none}
 }
 </style></head><body>
-<header><h1>Manual de Alma Móvil <span class="version">versión 4.24 · 17/12/2026</span></h1>
+<header><h1>Manual de Alma Móvil <span class="version">versión 4.25 · 19/12/2026</span></h1>
 <a class="pdf" href="Manual_AlmaMovil.pdf" download>Descargar PDF</a>
 <input id="buscar" type="search" placeholder="Buscar en todo el manual" aria-label="Buscar en todo el manual"></header>
 <main>
@@ -79,7 +79,7 @@ Lo que vale sólo para una de las dos lo dice en el texto (por ejemplo <em>sólo
 <tr><td><strong>Token Developers</strong> (alta de la empresa)</td><td>Sí</td><td>No</td></tr>
 </tbody></table></div>
 </div>
-<nav><h2>Índice</h2><details><summary>Tablero y módulos (4)</summary><ul><li><a href="#PageSistema">Inicio del sistema</a></li><li><a href="#PageMisNumeros">Mis números</a></li><li><a href="#PageRepartoCobranzaModulos">Módulos</a></li><li><a href="#PageRepartoCobranza">Tablero</a></li></ul></details><details><summary>Clientes (11)</summary><ul><li><a href="#PageClientes">Clientes</a></li><li><a href="#PageGeolocalizacion">Clientes en mapa</a></li><li><a href="#PageClienteVoz">Clientes por voz</a></li><li><a href="#PageSaldoCliente">Estado de cuenta</a></li><li><a href="#PageDetalleCliente">Ficha del cliente</a></li><li><a href="#PageClientesFiltros">Filtrar clientes</a></li><li><a href="#PageReporteHistoricoPedidos">Histórico de pedidos</a></li><li><a href="#PageHistoricoCliente">Histórico del cliente</a></li><li><a href="#PageValidarCliente">Validar cliente</a></li><li><a href="#PageRegistrarVisita">Visita sin venta</a></li><li><a href="#PageVisitas">Visitas sin venta</a></li></ul></details><details><summary>Productos (8)</summary><ul><li><a href="#PageCombo">Combo</a></li><li><a href="#PageCatalogoConfiguracion">Configurar catálogo</a></li><li><a href="#PageProductosFiltros">Filtrar productos</a></li><li><a href="#PageDetalleListasPrecios">Listas de precios del producto</a></li><li><a href="#PageProductos">Productos</a></li><li><a href="#PageProductosColector">Productos del Colector</a></li><li><a href="#PageProductoVoz">Productos por voz</a></li><li><a href="#PageDetalleProductoUbicacion">Stock por ubicaciones</a></li></ul></details><details><summary>Carrito y pedidos (13)</summary><ul><li><a href="#PageAgregarMultiple">Agregar múltiples</a></li><li><a href="#PagePedidoCambios">Cambios del pedido</a></li><li><a href="#PageCarrito">Carrito</a></li><li><a href="#PageDetallePedido">Detalle del Pedido</a></li><li><a href="#PageSeleccionarFechaReparto">Fecha de reparto</a></li><li><a href="#PagePedidosFiltros">Filtrar pedidos</a></li><li><a href="#PageModificarItemConfRte">Imprimir producto</a></li><li><a href="#PageModificarItem">Ítem del pedido</a></li><li><a href="#PagePedidoIA">Pedido asistido</a></li><li><a href="#PagePedidos">Pedidos</a></li><li><a href="#PageVerPedidosPlanillas">Pedidos de planilla</a></li><li><a href="#PageGeolocalizacionPedidos">Pedidos en mapa</a></li><li><a href="#PagePedidosEnServidor">Sólo en el servidor</a></li></ul></details><details><summary>Cobranza y gastos (8)</summary><ul><li><a href="#PageCobranzaIA">Cobranza asistida</a></li><li><a href="#PageCobrar">Cobrar</a></li><li><a href="#PageCobranzas">Cobros</a></li><li><a href="#PageDetalleCobro">Detalle del cobro</a></li><li><a href="#PageFinalizarCobro">Finalizar cobro</a></li><li><a href="#PageFormaDePago">Formas de pago</a></li><li><a href="#PageDetalleGasto">Gasto</a></li><li><a href="#PageGastos">Gastos</a></li></ul></details><details><summary>Reparto (7)</summary><ul><li><a href="#PageSeleccionarProductoEntrega">Agregar producto</a></li><li><a href="#PageDetalleVenta">Detalle de la venta</a></li><li><a href="#PageTransporteCarga">Listado Repartos</a></li><li><a href="#PageRepartoGeolocalizacion">Mapa del reparto</a></li><li><a href="#PageMarcarPedidoEntregado">Marcar entrega</a></li><li><a href="#PageReparto">Reparto</a></li><li><a href="#PageRepartoIA">Reparto asistido</a></li></ul></details><details><summary>Colector (4)</summary><ul><li><a href="#PageColector">Colector</a></li><li><a href="#PageColectorConfiguraciones">Configuración del colector</a></li><li><a href="#PageColectorDatos">Datos del colector</a></li><li><a href="#PageModificarColector">Modificar colector</a></li></ul></details><details><summary>Consultas (31)</summary><ul><li><a href="#PageConsultaActividad">Actividad de los vendedores</a></li><li><a href="#PageConsultaClientesSinCompra">Clientes sin compra</a></li><li><a href="#PageComparativoVentas">Comparativo de Pedidos</a></li><li><a href="#PageConsultaCobros">Consulta de cobranzas</a></li><li><a href="#PageConsultaPedidos">Consulta de pedidos</a></li><li><a href="#PageConsultaRepartos">Consulta de repartos</a></li><li><a href="#PageConsultas">Consultas</a></li><li><a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a></li><li><a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a></li><li><a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a></li><li><a href="#PageComparativoVentasDetalle">Detalle comparativo</a></li><li><a href="#PageConsultaDetalleCobros">Detalle de cobranzas</a></li><li><a href="#PageConsultaDetallePedidos">Detalle de pedidos</a></li><li><a href="#PageLicenciaEliminarDispositivo">Detalle del dispositivo</a></li><li><a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a></li><li><a href="#PageConsultaEntregasNoRealizadas">Entregas no realizadas</a></li><li><a href="#PageConsultaEvolucionMensual">Evolución mensual</a></li><li><a href="#PageLogGenerales">Logs generales</a></li><li><a href="#PageConsultaMargen">Margen</a></li><li><a href="#PageConsultaPromociones">Ofertas y combos</a></li><li><a href="#PageVerPedido">Pedido</a></li><li><a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a></li><li><a href="#PageConsultaPedidoFacturadoDetalle">Pedido contra facturado (un pedido)</a></li><li><a href="#PageMapaControlGeolocalizacion">Pedido en el mapa</a></li><li><a href="#PageConsultaPedidosTrabados">Pedidos trabados</a></li><li><a href="#PageProductosMasPedidos">Productos mas pedidos</a></li><li><a href="#PageConsultaProductosCortados">Productos que se cortan</a></li><li><a href="#PageConsultaRepartoDetalle">Reparto (consulta)</a></li><li><a href="#PageConsultaResumenGerencia">Resumen de gerencia</a></li><li><a href="#PageVerLicencia">Ver licencia</a></li><li><a href="#PageConsultaVisitas">Visitas sin venta</a></li></ul></details><details><summary>Consultor, báscula y publicidad (12)</summary><ul><li><a href="#PageCompartirPublicidad">Compartir por WhatsApp</a></li><li><a href="#PageConsultor">Consultor</a></li><li><a href="#PageConsultorPrecios">Consultor de Precios</a></li><li><a href="#PageEnvioPublicidad">Envío a clientes</a></li><li><a href="#PageDestinatariosPublicidadFiltros">Filtrar destinatarios</a></li><li><a href="#PageDestinatariosPublicidad">Mandar a clientes</a></li><li><a href="#PageDetallePublicidad">Producto de la publicidad</a></li><li><a href="#PageSeleccionarProductosOferta">Productos en oferta</a></li><li><a href="#PagePublicidad">Publicidad</a></li><li><a href="#PageDetallePublicidadGrupo">Publicidad (armado)</a></li><li><a href="#PageAbmPublicidad">Publicidades</a></li><li><a href="#PageResultadosPublicidad">Resultados</a></li></ul></details><details><summary>Usuario, login y licencia (6)</summary><ul><li><a href="#PageAvisoDeuda">Aviso de vencimiento</a></li><li><a href="#PageConfiguracionUsuario">Configuraciones de Usuario</a></li><li><a href="#PageLicencia">Licencia del dispositivo</a></li><li><a href="#PageConfigurarModalidad">Modalidad</a></li><li><a href="#PageTokenDeveloper">Token Developers</a></li><li><a href="#PageDatos">Validar Datos del Usuario</a></li></ul></details><details><summary>Configuraciones (60)</summary><ul><li><a href="#PageActivarNumeroReparto">Activar N° de Reparto</a></li><li><a href="#PageActualizarApp">Actualizar</a></li><li><a href="#PageDescargaActualizacion">Actualizar (descarga)</a></li><li><a href="#PageApariencia">Apariencia</a></li><li><a href="#PageQwen">Asistente</a></li><li><a href="#PageAuditoria">Auditoría</a></li><li><a href="#PageBloquearClientes">Bloquear Clientes</a></li><li><a href="#PageBloquearOpciones">Bloquear Opciones</a></li><li><a href="#PageCamaraScanner">Cámara como Scanner</a></li><li><a href="#PageConfiguracionCargaDatos">Carga de datos</a></li><li><a href="#PageSeleccionarOpcionesColector">Comportamiento del colector</a></li><li><a href="#PageConfProductos">Configuración de Productos</a></li><li><a href="#PageConfiguraciones">Configuraciones</a></li><li><a href="#PageConfigurarCarrito">Configurar Carrito</a></li><li><a href="#PageConfigurarGrillaCliente">Configurar Grilla (clientes)</a></li><li><a href="#PageConfiguracionGrillaProducto">Configurar Grilla (productos)</a></li><li><a href="#PageActivarCotizacionesMonedas">Cotizaciones de Monedas</a></li><li><a href="#PageVisualizarDatosBasicos">Datos básicos</a></li><li><a href="#PageDescuentoGeneral">Descuento General</a></li><li><a href="#PageEliminar">Eliminar Datos</a></li><li><a href="#PageEsquemaCantidadTotales">Esquema Cantidad/Totales</a></li><li><a href="#PageEsquemaNombreProducto">Esquema de Nombres</a></li><li><a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a></li><li><a href="#PageAgregarGastosReporteCobranzas">Gastos en cobranzas</a></li><li><a href="#PageGastosReporteReparto">Gastos en el reparto</a></li><li><a href="#PageConfiguracionGeolocalizacion">Geolocalización</a></li><li><a href="#PageConfigurarGrupo">Grupo</a></li><li><a href="#PageVerImagenProducto">Imágenes de productos</a></li><li><a href="#PageImportarExportarConfiguracion">Importar / Exportar configuración</a></li><li><a href="#PageSeleccionarListaPrecio">Lista de Precios</a></li><li><a href="#PageManejoStock">Manejo de stock</a></li><li><a href="#PageMisDatosEmpresa">Mis datos y empresa</a></li><li><a href="#PageModoInicio">Modo de Inicio</a></li><li><a href="#PageConfigurarNotificaciones">Notificaciones</a></li><li><a href="#PageAsignarNumeroReparto">Número de Reparto</a></li><li><a href="#PageConfiguracionOpciones">Opciones</a></li><li><a href="#PageOpcionesApi">Opciones (API)</a></li><li><a href="#PageOpcionesConsultorPrecios">Opciones - Consultor de Precios</a></li><li><a href="#PageConfiguracionCliente">Opciones Clientes</a></li><li><a href="#PageConfiguracionOpcionesCliente">Opciones de Cliente</a></li><li><a href="#PageConfiguracionOpcionesProducto">Opciones de Producto</a></li><li><a href="#PageConfiguracionOpcionesSistema">Opciones de Sistema</a></li><li><a href="#PageConfiguracionOpcionesUsuario">Opciones de Usuario</a></li><li><a href="#PageSeleccionarOperacionColector">Operación del colector</a></li><li><a href="#PageConfiguracionPedidoWhatsApp">Pedido WhatsApp</a></li><li><a href="#PagePermisosVendedoresApi">Permisos y accesos</a></li><li><a href="#PagePresentacionDefecto">Presentación por Defecto</a></li><li><a href="#PagePresentacionesProductos">Presentaciones de Productos</a></li><li><a href="#PageConfigReglasListasPrecios">Reglas listas de precios</a></li><li><a href="#PageSeleccionarSector">Sectores</a></li><li><a href="#PageSeleccionarDeposito">Seleccionar Depósito</a></li><li><a href="#PageSeleccionarSistema">Sistema</a></li><li><a href="#PageSeleccionarSucursal">Sucursales</a></li><li><a href="#PageModalidadEnvio">Tipo de Envío</a></li><li><a href="#PageSeleccionarUbicacion">Ubicación del colector</a></li><li><a href="#PageValidar">Validar Ingreso</a></li><li><a href="#PageVisualizarCostosProductos">Ver Costos de Productos</a></li><li><a href="#PageVisualizarTodosLosProductos">Ver Todos los Productos</a></li><li><a href="#PageSeleccionarTemaColector">Vista del colector</a></li><li><a href="#PageVisualizacionProductosColector">Visualización de Productos</a></li></ul></details><details><summary>Sincronización (4)</summary><ul><li><a href="#PageOpcionesSincronizacion">Opciones de sincronización</a></li><li><a href="#PageSincronizarTresPasos">Sincronización 3 Pasos</a></li><li><a href="#PageConfiguracionSincronizacion">Sincronización de Datos</a></li><li><a href="#PageSincronizarPaso_a_Paso">Sincronización Paso a Paso</a></li></ul></details><details><summary>ABM de datos básicos (4)</summary><ul><li><a href="#PageDetalleCiudad">Ciudad</a></li><li><a href="#PageCiudad">Lista de Ciudades</a></li><li><a href="#PageZona">Listar Zonas</a></li><li><a href="#PageDetalleZona">Zona</a></li></ul></details><details><summary>Restaurante (10)</summary><ul><li><a href="#PageComanda">Comandas</a></li><li><a href="#PageConfiguracion">Configuración del restaurante</a></li><li><a href="#PageRegistro">Ingreso</a></li><li><a href="#PageModificarItemMenu">Ítem del menú</a></li><li><a href="#PageRproducto">Menú y comanda</a></li><li><a href="#PageMesa">Mesas</a></li><li><a href="#PageMozo">Mozos</a></li><li><a href="#PageOpciones">Opciones del restaurante</a></li><li><a href="#PageRestaurante">Restaurante</a></li><li><a href="#PageSincronizar">Sincronizar restaurante</a></li></ul></details><details><summary>Ayuda (2)</summary><ul><li><a href="#PageAyudaPantalla">Ayuda de una pantalla</a></li><li><a href="#PageAyudaIndice">Índice de la ayuda</a></li></ul></details></nav>
+<nav><h2>Índice</h2><details><summary>Tablero y módulos (4)</summary><ul><li><a href="#PageSistema">Inicio del sistema</a></li><li><a href="#PageMisNumeros">Mis números</a></li><li><a href="#PageRepartoCobranzaModulos">Módulos</a></li><li><a href="#PageRepartoCobranza">Tablero</a></li></ul></details><details><summary>Clientes (11)</summary><ul><li><a href="#PageClientes">Clientes</a></li><li><a href="#PageGeolocalizacion">Clientes en mapa</a></li><li><a href="#PageClienteVoz">Clientes por voz</a></li><li><a href="#PageSaldoCliente">Estado de cuenta</a></li><li><a href="#PageDetalleCliente">Ficha del cliente</a></li><li><a href="#PageClientesFiltros">Filtrar clientes</a></li><li><a href="#PageReporteHistoricoPedidos">Histórico de pedidos</a></li><li><a href="#PageHistoricoCliente">Histórico del cliente</a></li><li><a href="#PageValidarCliente">Validar cliente</a></li><li><a href="#PageRegistrarVisita">Visita sin venta</a></li><li><a href="#PageVisitas">Visitas sin venta</a></li></ul></details><details><summary>Productos (8)</summary><ul><li><a href="#PageCombo">Combo</a></li><li><a href="#PageCatalogoConfiguracion">Configurar catálogo</a></li><li><a href="#PageProductosFiltros">Filtrar productos</a></li><li><a href="#PageDetalleListasPrecios">Listas de precios del producto</a></li><li><a href="#PageProductos">Productos</a></li><li><a href="#PageProductosColector">Productos del Colector</a></li><li><a href="#PageProductoVoz">Productos por voz</a></li><li><a href="#PageDetalleProductoUbicacion">Stock por ubicaciones</a></li></ul></details><details><summary>Carrito y pedidos (13)</summary><ul><li><a href="#PageAgregarMultiple">Agregar múltiples</a></li><li><a href="#PagePedidoCambios">Cambios del pedido</a></li><li><a href="#PageCarrito">Carrito</a></li><li><a href="#PageDetallePedido">Detalle del Pedido</a></li><li><a href="#PageSeleccionarFechaReparto">Fecha de reparto</a></li><li><a href="#PagePedidosFiltros">Filtrar pedidos</a></li><li><a href="#PageModificarItemConfRte">Imprimir producto</a></li><li><a href="#PageModificarItem">Ítem del pedido</a></li><li><a href="#PagePedidoIA">Pedido asistido</a></li><li><a href="#PagePedidos">Pedidos</a></li><li><a href="#PageVerPedidosPlanillas">Pedidos de planilla</a></li><li><a href="#PageGeolocalizacionPedidos">Pedidos en mapa</a></li><li><a href="#PagePedidosEnServidor">Sólo en el servidor</a></li></ul></details><details><summary>Cobranza y gastos (8)</summary><ul><li><a href="#PageCobranzaIA">Cobranza asistida</a></li><li><a href="#PageCobrar">Cobrar</a></li><li><a href="#PageCobranzas">Cobros</a></li><li><a href="#PageDetalleCobro">Detalle del cobro</a></li><li><a href="#PageFinalizarCobro">Finalizar cobro</a></li><li><a href="#PageFormaDePago">Formas de pago</a></li><li><a href="#PageDetalleGasto">Gasto</a></li><li><a href="#PageGastos">Gastos</a></li></ul></details><details><summary>Reparto (7)</summary><ul><li><a href="#PageSeleccionarProductoEntrega">Agregar producto</a></li><li><a href="#PageDetalleVenta">Detalle de la venta</a></li><li><a href="#PageTransporteCarga">Listado Repartos</a></li><li><a href="#PageRepartoGeolocalizacion">Mapa del reparto</a></li><li><a href="#PageMarcarPedidoEntregado">Marcar entrega</a></li><li><a href="#PageReparto">Reparto</a></li><li><a href="#PageRepartoIA">Reparto asistido</a></li></ul></details><details><summary>Colector (4)</summary><ul><li><a href="#PageColector">Colector</a></li><li><a href="#PageColectorConfiguraciones">Configuración del colector</a></li><li><a href="#PageColectorDatos">Datos del colector</a></li><li><a href="#PageModificarColector">Modificar colector</a></li></ul></details><details><summary>Consultas (31)</summary><ul><li><a href="#PageConsultaActividad">Actividad de los vendedores</a></li><li><a href="#PageConsultaClientesSinCompra">Clientes sin compra</a></li><li><a href="#PageComparativoVentas">Comparativo de Pedidos</a></li><li><a href="#PageConsultaCobros">Consulta de cobranzas</a></li><li><a href="#PageConsultaPedidos">Consulta de pedidos</a></li><li><a href="#PageConsultaRepartos">Consulta de repartos</a></li><li><a href="#PageConsultas">Consultas</a></li><li><a href="#PageConsultaGeolocalizacionPedidos">Control de geolocalización</a></li><li><a href="#PageConsultaCumplimientoVendedores">Cumplimiento por vendedor</a></li><li><a href="#PageConsultaDescuentos">Descuentos y precios cambiados</a></li><li><a href="#PageComparativoVentasDetalle">Detalle comparativo</a></li><li><a href="#PageConsultaDetalleCobros">Detalle de cobranzas</a></li><li><a href="#PageConsultaDetallePedidos">Detalle de pedidos</a></li><li><a href="#PageLicenciaEliminarDispositivo">Detalle del dispositivo</a></li><li><a href="#PageConsultaDeudaCobranza">Deuda y cobranza</a></li><li><a href="#PageConsultaEntregasNoRealizadas">Entregas no realizadas</a></li><li><a href="#PageConsultaEvolucionMensual">Evolución mensual</a></li><li><a href="#PageLogGenerales">Logs generales</a></li><li><a href="#PageConsultaMargen">Margen</a></li><li><a href="#PageConsultaPromociones">Ofertas y combos</a></li><li><a href="#PageVerPedido">Pedido</a></li><li><a href="#PageConsultaPedidoFacturado">Pedido contra facturado</a></li><li><a href="#PageConsultaPedidoFacturadoDetalle">Pedido contra facturado (un pedido)</a></li><li><a href="#PageMapaControlGeolocalizacion">Pedido en el mapa</a></li><li><a href="#PageConsultaPedidosTrabados">Pedidos trabados</a></li><li><a href="#PageProductosMasPedidos">Productos mas pedidos</a></li><li><a href="#PageConsultaProductosCortados">Productos que se cortan</a></li><li><a href="#PageConsultaRepartoDetalle">Reparto (consulta)</a></li><li><a href="#PageConsultaResumenGerencia">Resumen de gerencia</a></li><li><a href="#PageVerLicencia">Ver licencia</a></li><li><a href="#PageConsultaVisitas">Visitas sin venta</a></li></ul></details><details><summary>Consultor, báscula y publicidad (14)</summary><ul><li><a href="#PageCompartirPublicidad">Compartir por WhatsApp</a></li><li><a href="#PageConfiguracionPublicidad">Configuraciones de Publicidad</a></li><li><a href="#PageConsultor">Consultor</a></li><li><a href="#PageConsultorPrecios">Consultor de Precios</a></li><li><a href="#PageEnvioPublicidad">Envío a clientes</a></li><li><a href="#PageDestinatariosPublicidadFiltros">Filtrar destinatarios</a></li><li><a href="#PageDestinatariosPublicidad">Mandar a clientes</a></li><li><a href="#PageDetallePublicidad">Producto de la publicidad</a></li><li><a href="#PageSeleccionarProductosOferta">Productos en oferta</a></li><li><a href="#PagePublicidad">Publicidad</a></li><li><a href="#PageDetallePublicidadGrupo">Publicidad (armado)</a></li><li><a href="#PagePublicidadIA">Publicidad asistida</a></li><li><a href="#PageAbmPublicidad">Publicidades</a></li><li><a href="#PageResultadosPublicidad">Resultados</a></li></ul></details><details><summary>Usuario, login y licencia (6)</summary><ul><li><a href="#PageAvisoDeuda">Aviso de vencimiento</a></li><li><a href="#PageConfiguracionUsuario">Configuraciones de Usuario</a></li><li><a href="#PageLicencia">Licencia del dispositivo</a></li><li><a href="#PageConfigurarModalidad">Modalidad</a></li><li><a href="#PageTokenDeveloper">Token Developers</a></li><li><a href="#PageDatos">Validar Datos del Usuario</a></li></ul></details><details><summary>Configuraciones (60)</summary><ul><li><a href="#PageActivarNumeroReparto">Activar N° de Reparto</a></li><li><a href="#PageActualizarApp">Actualizar</a></li><li><a href="#PageDescargaActualizacion">Actualizar (descarga)</a></li><li><a href="#PageApariencia">Apariencia</a></li><li><a href="#PageQwen">Asistente</a></li><li><a href="#PageAuditoria">Auditoría</a></li><li><a href="#PageBloquearClientes">Bloquear Clientes</a></li><li><a href="#PageBloquearOpciones">Bloquear Opciones</a></li><li><a href="#PageCamaraScanner">Cámara como Scanner</a></li><li><a href="#PageConfiguracionCargaDatos">Carga de datos</a></li><li><a href="#PageSeleccionarOpcionesColector">Comportamiento del colector</a></li><li><a href="#PageConfProductos">Configuración de Productos</a></li><li><a href="#PageConfiguraciones">Configuraciones</a></li><li><a href="#PageConfigurarCarrito">Configurar Carrito</a></li><li><a href="#PageConfigurarGrillaCliente">Configurar Grilla (clientes)</a></li><li><a href="#PageConfiguracionGrillaProducto">Configurar Grilla (productos)</a></li><li><a href="#PageActivarCotizacionesMonedas">Cotizaciones de Monedas</a></li><li><a href="#PageVisualizarDatosBasicos">Datos básicos</a></li><li><a href="#PageDescuentoGeneral">Descuento General</a></li><li><a href="#PageEliminar">Eliminar Datos</a></li><li><a href="#PageEsquemaCantidadTotales">Esquema Cantidad/Totales</a></li><li><a href="#PageEsquemaNombreProducto">Esquema de Nombres</a></li><li><a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a></li><li><a href="#PageAgregarGastosReporteCobranzas">Gastos en cobranzas</a></li><li><a href="#PageGastosReporteReparto">Gastos en el reparto</a></li><li><a href="#PageConfiguracionGeolocalizacion">Geolocalización</a></li><li><a href="#PageConfigurarGrupo">Grupo</a></li><li><a href="#PageVerImagenProducto">Imágenes de productos</a></li><li><a href="#PageImportarExportarConfiguracion">Importar / Exportar configuración</a></li><li><a href="#PageSeleccionarListaPrecio">Lista de Precios</a></li><li><a href="#PageManejoStock">Manejo de stock</a></li><li><a href="#PageMisDatosEmpresa">Mis datos y empresa</a></li><li><a href="#PageModoInicio">Modo de Inicio</a></li><li><a href="#PageConfigurarNotificaciones">Notificaciones</a></li><li><a href="#PageAsignarNumeroReparto">Número de Reparto</a></li><li><a href="#PageConfiguracionOpciones">Opciones</a></li><li><a href="#PageOpcionesApi">Opciones (API)</a></li><li><a href="#PageOpcionesConsultorPrecios">Opciones - Consultor de Precios</a></li><li><a href="#PageConfiguracionCliente">Opciones Clientes</a></li><li><a href="#PageConfiguracionOpcionesCliente">Opciones de Cliente</a></li><li><a href="#PageConfiguracionOpcionesProducto">Opciones de Producto</a></li><li><a href="#PageConfiguracionOpcionesSistema">Opciones de Sistema</a></li><li><a href="#PageConfiguracionOpcionesUsuario">Opciones de Usuario</a></li><li><a href="#PageSeleccionarOperacionColector">Operación del colector</a></li><li><a href="#PageConfiguracionPedidoWhatsApp">Pedido WhatsApp</a></li><li><a href="#PagePermisosVendedoresApi">Permisos y accesos</a></li><li><a href="#PagePresentacionDefecto">Presentación por Defecto</a></li><li><a href="#PagePresentacionesProductos">Presentaciones de Productos</a></li><li><a href="#PageConfigReglasListasPrecios">Reglas listas de precios</a></li><li><a href="#PageSeleccionarSector">Sectores</a></li><li><a href="#PageSeleccionarDeposito">Seleccionar Depósito</a></li><li><a href="#PageSeleccionarSistema">Sistema</a></li><li><a href="#PageSeleccionarSucursal">Sucursales</a></li><li><a href="#PageModalidadEnvio">Tipo de Envío</a></li><li><a href="#PageSeleccionarUbicacion">Ubicación del colector</a></li><li><a href="#PageValidar">Validar Ingreso</a></li><li><a href="#PageVisualizarCostosProductos">Ver Costos de Productos</a></li><li><a href="#PageVisualizarTodosLosProductos">Ver Todos los Productos</a></li><li><a href="#PageSeleccionarTemaColector">Vista del colector</a></li><li><a href="#PageVisualizacionProductosColector">Visualización de Productos</a></li></ul></details><details><summary>Sincronización (4)</summary><ul><li><a href="#PageOpcionesSincronizacion">Opciones de sincronización</a></li><li><a href="#PageSincronizarTresPasos">Sincronización 3 Pasos</a></li><li><a href="#PageConfiguracionSincronizacion">Sincronización de Datos</a></li><li><a href="#PageSincronizarPaso_a_Paso">Sincronización Paso a Paso</a></li></ul></details><details><summary>ABM de datos básicos (4)</summary><ul><li><a href="#PageDetalleCiudad">Ciudad</a></li><li><a href="#PageCiudad">Lista de Ciudades</a></li><li><a href="#PageZona">Listar Zonas</a></li><li><a href="#PageDetalleZona">Zona</a></li></ul></details><details><summary>Restaurante (10)</summary><ul><li><a href="#PageComanda">Comandas</a></li><li><a href="#PageConfiguracion">Configuración del restaurante</a></li><li><a href="#PageRegistro">Ingreso</a></li><li><a href="#PageModificarItemMenu">Ítem del menú</a></li><li><a href="#PageRproducto">Menú y comanda</a></li><li><a href="#PageMesa">Mesas</a></li><li><a href="#PageMozo">Mozos</a></li><li><a href="#PageOpciones">Opciones del restaurante</a></li><li><a href="#PageRestaurante">Restaurante</a></li><li><a href="#PageSincronizar">Sincronizar restaurante</a></li></ul></details><details><summary>Ayuda (2)</summary><ul><li><a href="#PageAyudaPantalla">Ayuda de una pantalla</a></li><li><a href="#PageAyudaIndice">Índice de la ayuda</a></li></ul></details></nav>
 <div id="sin-resultados" class="oculto">No hay ninguna pantalla con esas palabras.</div>
 <section class="grupo" id="grupo-tablero-y-modulos"><h2>Tablero y módulos</h2>
 <article id="PageSistema"><h3>Inicio del sistema</h3>
@@ -521,7 +521,7 @@ La respuesta informa la cantidad, el total, cuántos están enviados, pendientes
 <div class="vista" id="PageRepartoCobranza-Publicidad"><h4>Módulo Publicidad</h4>
 <figure><a href="capturas/PageRepartoCobranza-07.png"><img src="capturas/PageRepartoCobranza-07.png" alt="Tablero del módulo Publicidad" loading="lazy"></a><figcaption>Tablero del módulo Publicidad</figcaption></figure>
 <ol><li>
-Mosaicos <strong>Publicidad</strong> (la visualización en pantalla), <strong>Administrar</strong> (las publicidades) y, debajo de <strong>Publicidad</strong>, <strong>Asistente</strong>.
+Mosaicos <strong>Publicidad</strong> (la visualización en pantalla), <strong>Administrar</strong> (las publicidades) y, debajo, <strong>Publicidad asistida</strong> (armar una publicidad hablando o escribiendo), <strong>Asistente</strong> y <a href="#PageConfiguracionPublicidad">Configuraciones</a> (cómo se ven las publicidades).
 </li><li>
 Abajo, <strong>Publicidades cargadas</strong> y <strong>En rotación</strong>.
 </li></ol>
@@ -5614,6 +5614,54 @@ Queda registrada como compartida en los <strong>Resultados</strong>, aunque desp
 <a href="#PageDestinatariosPublicidad">Mandar a clientes</a>.
 </li></ul>
 </article>
+<article id="PageConfiguracionPublicidad"><h3>Configuraciones de Publicidad</h3>
+<p class="resumen">Elegís cómo se ven las publicidades: modelo, fondo, letra, tamaños, qué datos se muestran y si el precio va también en otras monedas. En API, además, bajás las imágenes de alta calidad.</p>
+<h4>Para qué sirve</h4>
+<p>Lo que elijas vale para todas las publicidades de este teléfono: en la pantalla, en la imagen y el video de WhatsApp y en los envíos a clientes. Nada cambia hasta que tocás <strong>Guardar</strong>.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En el tablero del módulo <strong>Publicidad</strong>, con el mosaico <strong>Configuraciones</strong>.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+<strong>Modelo:</strong> cómo se acomoda la información, con un dibujo de cada uno. <strong>Clásico</strong> lleva la foto arriba y todos los datos abajo; <strong>Foto completa</strong>, la foto de borde a borde; <strong>Precio grande</strong>, el precio arriba para leerlo de lejos; <strong>Oferta</strong>, una banda con la oferta, y <strong>Vidriera</strong>, sólo la foto, el nombre y el precio. Cada publicidad puede tener <a href="#PageDetallePublicidadGrupo">otro modelo</a>.
+</li><li>
+<strong>Fondo:</strong> color del tema, color liso, degradado de dos colores o una imagen de la galería. El color del texto se elige solo para que se lea.
+</li><li>
+<strong>Tipo de letra:</strong> cada opción está escrita con su letra. <strong>Cartel</strong>, <strong>Moderna</strong> y <strong>Manuscrita</strong> se ven igual en todos los teléfonos; <strong>Normal</strong>, <strong>Clásica</strong> y <strong>Angosta</strong> dependen de la marca.
+</li><li>
+<strong>Tamaños:</strong> del nombre, del precio y de los datos. Si un texto no entra, se achica hasta entrar.
+</li><li>
+<strong>Qué se muestra:</strong> código, marca, rubro, unidades por bulto, stock, precio de la otra presentación y observación. En <strong>Foto completa</strong> y <strong>Vidriera</strong> sólo sale la observación.
+</li><li>
+<strong>Monedas y cotizaciones:</strong> arriba prendés los precios en otras monedas y, en la lista, elegís cuáles una por una: salen sólo esas. Cada moneda dice su cotización, de dónde salió y de qué día es. Abajo, un ejemplo con un producto de tus publicidades.
+</li><li>
+<strong>Imágenes de alta calidad</strong> (sólo en API): cuántos productos la tienen y cuánto ocupan.
+</li><li>
+Abajo, <strong>Vista previa</strong>, <strong>Cancelar</strong> y <strong>Guardar</strong>.
+</li></ol>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Elegir imagen / Cambiar imagen</td><td>Abre la galería para elegir el fondo.</td><td>Con el fondo en imagen de la galería</td></tr><tr><td>Mostrar los precios también en otras monedas</td><td>Agrega debajo del precio el importe en las monedas que prendas.</td><td>Siempre</td></tr><tr><td>Actualizar cotizaciones → Servidor</td><td>Baja las monedas y cotizaciones del sistema y las guarda para toda la aplicación, sin esperar a <strong>Guardar</strong>.</td><td>Siempre</td></tr><tr><td>Actualizar cotizaciones → Banco Central</td><td>Baja las de referencia del último día hábil. Valen sólo en las publicidades, al tocar <strong>Guardar</strong>.</td><td>Con monedas en el teléfono</td></tr><tr><td>Actualizar cotizaciones → Editar manualmente</td><td>Escribís cuántos pesos vale cada moneda y tocás <strong>Terminar de editar</strong>. Valen sólo en las publicidades, al tocar <strong>Guardar</strong>.</td><td>Con monedas en el teléfono</td></tr><tr><td>Mostrar la cotización al lado</td><td>Agrega la cotización usada al lado de cada importe.</td><td>Con los precios en otras monedas prendidos</td></tr><tr><td>Actualizar todas las imágenes</td><td>Vuelve a bajar la imagen de alta calidad de todos los productos publicitados.</td><td>Sólo en API</td></tr><tr><td>Cancelar descarga</td><td>Corta la descarga; lo que ya bajó queda.</td><td>Mientras bajan las imágenes</td></tr><tr><td>Volver al diseño original</td><td>Pregunta y repone todo como venía. Queda al tocar <strong>Guardar</strong>.</td><td>Siempre</td></tr><tr><td>Vista previa</td><td>Muestra un producto de tus publicidades con lo que elegiste, sin guardar.</td><td>Siempre</td></tr><tr><td>Guardar</td><td>Guarda y vuelve.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Vuelve sin cambiar el diseño.</td><td>Siempre</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Elegí otro modelo y sigue el Clásico</h6>
+<p><strong>Por qué pasa:</strong> <strong>Foto completa</strong> y <strong>Vidriera</strong> necesitan la foto del producto, y <strong>Oferta</strong>, una oferta que valga hoy (en un combo, el ahorro o hasta cuándo se vende). Al que le falta eso se lo ve con el <strong>Clásico</strong>.<br><strong>Cómo se resuelve:</strong> cargá la foto en el sistema y tocá <strong>Actualizar todas las imágenes</strong>, o elegí <strong>Precio grande</strong>, que no necesita nada. Fijate también si esa publicidad tiene su propio modelo.</p>
+<h6>No hay monedas para elegir</h6>
+<p><strong>Por qué pasa:</strong> el teléfono todavía no las bajó, o en el sistema no tienen cotización.<br><strong>Cómo se resuelve:</strong> tocá <strong>Actualizar cotizaciones</strong>. Si una dice «Sin cotización cargada en el sistema», usá la del <strong>Banco Central</strong> o escribila con <strong>Editar manualmente</strong>.</p>
+<h6>El importe en la otra moneda no es el que esperaba</h6>
+<p><strong>Por qué pasa:</strong> se divide el precio por la cotización, que puede ser de otro día.<br><strong>Cómo se resuelve:</strong> mirá en la lista de dónde salió y su fecha, tocá <strong>Actualizar cotizaciones</strong> y revisá la cuenta en el ejemplo.</p>
+<h6>Una moneda no se actualizó con el Banco Central</h6>
+<p><strong>Por qué pasa:</strong> no la publica, como el dólar blue o el MEP, o en el sistema tiene un nombre que no se reconoce. El aviso dice cuáles fueron.<br><strong>Cómo se resuelve:</strong> tocá <strong>Actualizar cotizaciones</strong> → <strong>Editar manualmente</strong> y escribila.</p>
+<h6>Elegí Gigante y el texto no salió tan grande</h6>
+<p><strong>Por qué pasa:</strong> no entraba: se achica para que el texto no se corte y quede lugar para la foto.<br><strong>Cómo se resuelve:</strong> elegí un tamaño menor en los otros textos o apagá datos que no necesites.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PagePublicidad">Publicidad</a>.
+</li><li>
+<a href="#PageAbmPublicidad">Administrar publicidad</a>.
+</li><li>
+<a href="#PageCompartirPublicidad">Compartir por WhatsApp</a>.
+</li></ul>
+</article>
 <article id="PageConsultor"><h3>Consultor</h3>
 <p class="resumen">El cliente busca o escanea un producto y ve su foto, su nombre y su precio, y si está configurado, el precio en reales y en dólares.</p>
 <h4>Para qué sirve</h4>
@@ -5918,30 +5966,33 @@ En <a href="#PageConsultorPrecios">Consultor de Precios</a>, con <strong>Publici
 </li></ul>
 </article>
 <article id="PageDetallePublicidadGrupo"><h3>Publicidad (armado)</h3>
-<p class="resumen">Armás una publicidad: nombre, mensaje para WhatsApp, si está activa y sus productos, ofertas y combos.</p>
+<p class="resumen">Armás una publicidad: nombre, mensaje para WhatsApp, si está activa, con qué modelo se ve y sus productos, ofertas y combos.</p>
 <h4>Para qué sirve</h4>
-<p>Cargás el <strong>Nombre</strong> (por ejemplo <em>Ofertas de diciembre</em>), el <strong>Mensaje para WhatsApp</strong> (opcional, va primero en el texto de las imágenes) y <strong>Publicidad activa</strong> (apagada, el kiosco no muestra ninguno de sus productos). Abajo, la lista de <strong>Productos</strong>: cada uno con <strong>Activo</strong> o <strong>Inactivo</strong>, <strong>Ver</strong>, <strong>Modificar</strong> y <strong>Eliminar</strong>.</p>
+<p>Cargás el <strong>Nombre</strong> (por ejemplo <em>Ofertas de diciembre</em>), el <strong>Mensaje para WhatsApp</strong> (opcional, va primero en el texto de las imágenes) y <strong>Publicidad activa</strong> (apagada, el kiosco no muestra ninguno de sus productos). En <strong>Modelo</strong> queda el de <a href="#PageConfiguracionPublicidad">Configuraciones de Publicidad</a> o elegís otro sólo para esta. Abajo, la lista de <strong>Productos</strong>: cada uno con <strong>Activo</strong> o <strong>Inactivo</strong>, <strong>Ver</strong>, <strong>Modificar</strong> y <strong>Eliminar</strong>.</p>
+<p>En modalidad Api, al agregar un producto, una oferta o un combo se baja sola su <strong>imagen de alta calidad</strong>, la que se ve en el kiosco y en lo que mandás por WhatsApp. Cada producto dice cómo está su imagen: <em>alta calidad</em>, <em>foto chica</em> (conviene cargar una más grande en el sistema), <em>foto común</em> (el sistema no tiene la de alta calidad), <em>sin foto</em> o <em>pendiente de bajar</em>.</p>
 <h4>Cómo llegás</h4>
 <ul><li>
 En <a href="#PageAbmPublicidad">Publicidades</a>, con <strong>Agregar</strong> o <strong>Modificar</strong>.
 </li></ul>
 <h4>Qué ves en la pantalla</h4>
-<figure><a href="capturas/PageDetallePublicidadGrupo-01.png"><img src="capturas/PageDetallePublicidadGrupo-01.png" alt="Publicidad con un producto" loading="lazy"></a><figcaption>Publicidad con un producto</figcaption></figure>
+<figure><a href="capturas/PageDetallePublicidadGrupo-01.png"><img src="capturas/PageDetallePublicidadGrupo-01.png" alt="Publicidad con sus productos" loading="lazy"></a><figcaption>Publicidad con sus productos</figcaption></figure>
 <ol><li>
 <strong>Nombre</strong> de la publicidad.
 </li><li>
 <strong>Mensaje para WhatsApp:</strong> opcional, va primero en el texto de las imágenes.
 </li><li>
+<strong>Modelo:</strong> cómo se ve esta publicidad, con el de Configuraciones o con otro.
+</li><li>
 <strong>Publicidad activa:</strong> apagada, el kiosco no muestra sus productos.
 </li><li>
-<strong>Agregar producto</strong>, <strong>Agregar productos en oferta</strong> y <strong>Agregar combo</strong>.
+<strong>Agregar producto</strong>, <strong>Agregar productos en oferta</strong>, <strong>Agregar combo</strong> y, en Api y con productos cargados, <strong>Actualizar imágenes</strong>.
 </li><li>
-<strong>Cada producto</strong> con su duración y si está activo, y <strong>Modificar</strong>, <strong>Eliminar</strong> o <strong>Ver</strong>.
+<strong>Cada producto</strong>, más abajo, con su duración, cómo está su imagen y si está activo, y <strong>Modificar</strong>, <strong>Eliminar</strong> o <strong>Ver</strong>.
 </li><li>
 <strong>Cancelar</strong> o <strong>Guardar</strong>.
 </li></ol>
 <h4>Botones y menú ⋮</h4>
-<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Agregar producto</td><td>Abre <a href="#PageDetallePublicidad">Producto de la publicidad</a> para sumar un producto o un video.</td><td>Siempre</td></tr><tr><td>Agregar productos en oferta</td><td>Abre <a href="#PageSeleccionarProductosOferta">Productos en oferta</a>.</td><td>Siempre</td></tr><tr><td>Agregar combo</td><td>Pregunta qué combo (de los que se venden hoy) y lo suma a la publicidad.</td><td>Siempre</td></tr><tr><td>Ver / Modificar / Eliminar</td><td>Sobre cada producto de la lista.</td><td>En cada producto</td></tr><tr><td>Guardar</td><td>Guarda la publicidad en el teléfono.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Vuelve sin guardar.</td><td>Siempre</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Agregar producto</td><td>Abre <a href="#PageDetallePublicidad">Producto de la publicidad</a> para sumar un producto o un video.</td><td>Siempre</td></tr><tr><td>Agregar productos en oferta</td><td>Abre <a href="#PageSeleccionarProductosOferta">Productos en oferta</a>.</td><td>Siempre</td></tr><tr><td>Agregar combo</td><td>Pregunta qué combo (de los que se venden hoy) y lo suma a la publicidad.</td><td>Siempre</td></tr><tr><td>Actualizar imágenes</td><td>Vuelve a bajar la imagen de alta calidad de todos los productos de esta publicidad. Usalo si cambiaste una foto en el sistema o si alguna quedó pendiente.</td><td>En Api, con productos que se muestran</td></tr><tr><td>Ver / Modificar / Eliminar</td><td>Sobre cada producto de la lista.</td><td>En cada producto</td></tr><tr><td>Guardar</td><td>Guarda la publicidad en el teléfono.</td><td>Siempre</td></tr><tr><td>Cancelar</td><td>Vuelve sin guardar.</td><td>Siempre</td></tr></tbody></table></div>
 <h4>Problemas y cómo resolverlos</h4>
 <h6>Dice «Poné un nombre a la publicidad.»</h6>
 <p><strong>Por qué pasa:</strong> el <strong>Nombre</strong> está vacío.<br><strong>Cómo se resuelve:</strong> escribí un nombre y tocá <strong>Guardar</strong>.</p>
@@ -5949,9 +6000,101 @@ En <a href="#PageAbmPublicidad">Publicidades</a>, con <strong>Agregar</strong> o
 <p><strong>Por qué pasa:</strong> no se pudo escribir en el teléfono.<br><strong>Cómo se resuelve:</strong> volvé a tocar <strong>Guardar</strong>; si sigue, cerrá y abrí la aplicación.</p>
 <h6>Dice «No hay combos que se vendan hoy en el teléfono»</h6>
 <p><strong>Por qué pasa:</strong> no se bajaron combos o ninguno vale hoy.<br><strong>Cómo se resuelve:</strong> si la empresa tiene combos, sincronizalos y volvé a tocar <strong>Agregar combo</strong>.</p>
+<h6>Un producto dice «Imagen: pendiente de bajar»</h6>
+<p><strong>Por qué pasa:</strong> lo agregaste sin señal, la descarga falló, o estaba en la publicidad desde antes de que existiera la imagen de alta calidad. Mientras tanto se ve la foto común.<br><strong>Cómo se resuelve:</strong> con buena señal, tocá <strong>Actualizar imágenes</strong>.</p>
 <h4>Ver también</h4>
 <ul><li>
 <a href="#PageAbmPublicidad">Publicidades</a>.
+</li><li>
+<a href="#PageConfiguracionPublicidad">Configuraciones de Publicidad</a>.
+</li></ul>
+</article>
+<article id="PagePublicidadIA"><h3>Publicidad asistida</h3>
+<p class="resumen">Armás una publicidad hablando o escribiendo: el nombre, los productos, los segundos y el mensaje. No guarda nada hasta que tocás Guardar y nunca manda WhatsApp sola.</p>
+<h4>Para qué sirve</h4>
+<p>Hace una publicidad nueva conversando. La pantalla te pregunta un dato por vez y vos contestás hablando o escribiendo. Si lo decís todo junto, te pregunta sólo lo que falta.</p>
+<h4>Cómo llegás</h4>
+<ul><li>
+En el tablero del módulo <strong>Publicidad</strong>, con el mosaico <strong>Publicidad asistida</strong>.
+</li><li>
+Desde el asistente, diciendo que querés hacer una publicidad.
+</li></ul>
+<h4>Qué ves en la pantalla</h4>
+<ol><li>
+Arriba, la publicidad como va quedando: nombre, productos, segundos y mensaje.
+</li><li>
+<strong>Empezar de nuevo</strong> y, según el paso, <strong>Seguir</strong> o <strong>Guardar</strong>.
+</li><li>
+El mensaje de la pantalla: qué entendió y qué te pregunta.
+</li><li>
+Las opciones para tocar cuando hay varios productos parecidos.
+</li><li>
+<strong>En la publicidad:</strong> los productos y combos que lleva, cada uno con <strong>Quitar</strong>.
+</li><li>
+Abajo, el campo para escribir, <strong>Hablar</strong> y <strong>Enviar</strong>.
+</li></ol>
+<h4>Paso a paso</h4>
+<h6>Hacer una publicidad paso a paso</h6>
+<ol><li>
+Decí o escribí cómo se llama, por ejemplo <em>Ofertas de fin de año</em>.
+</li><li>
+Nombrá los productos, por ejemplo <em>aceite cocinero y yerba amanda</em>. También podés decir <em>los que están en oferta</em>, <em>los combos</em> o el nombre de un combo. Cuando termines decí <strong>listo</strong>.
+</li><li>
+Decí cuántos segundos se ve cada uno, por ejemplo <em>15 segundos</em>. Con <strong>seguir</strong> quedan 10.
+</li><li>
+Dictá el mensaje que va por WhatsApp, o decí <em>sin mensaje</em> o <em>proponé uno</em>.
+</li><li>
+Revisá el resumen y tocá <strong>Guardar</strong>.
+</li></ol>
+<h6>Decirlo todo en una frase</h6>
+<ol><li>
+Decí, por ejemplo, <em>haceme una publicidad Fin de Año con aceite cocinero y yerba amanda, 15 segundos</em>.
+</li><li>
+Contestá lo que falte y tocá <strong>Guardar</strong>.
+</li></ol>
+<h6>Elegir entre productos parecidos</h6>
+<ol><li>
+Tocá el producto que va, o decí <em>el primero</em>, <em>todos</em> o <em>ninguno</em>.
+</li><li>
+También podés decir algo más del nombre para achicar la lista.
+</li></ol>
+<h6>Corregir lo que dijiste</h6>
+<ol><li>
+Decí, por ejemplo, <em>sacá la yerba</em>, <em>cambiá el nombre</em>, <em>20 segundos</em> o <em>cambiá el mensaje</em>.
+</li><li>
+Para borrar todo decí <em>empezar de nuevo</em>.
+</li></ol>
+<h6>Ponerle un video</h6>
+<ol><li>
+Copiá el enlace de YouTube, pegalo en el campo y tocá <strong>Enviar</strong>.
+</li><li>
+Si hay varios productos, tocá en cuál va.
+</li></ol>
+<h4>Botones y menú ⋮</h4>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Empezar de nuevo</td><td>Pregunta y borra lo que dijiste.</td><td>Con algo cargado y sin guardar</td></tr><tr><td>Seguir</td><td>Pasa al paso que sigue.</td><td>En los productos, los segundos y el mensaje</td></tr><tr><td>Guardar</td><td>Guarda la publicidad en el teléfono.</td><td>En el resumen</td></tr><tr><td>Quitar</td><td>Saca ese producto o combo.</td><td>En cada producto de la lista</td></tr><tr><td>Hablar</td><td>Abre el micrófono para dictar.</td><td>Mientras la armás</td></tr><tr><td>Enviar</td><td>Manda lo que escribiste en el campo.</td><td>Mientras la armás</td></tr><tr><td>Ver en pantalla</td><td>Abre la <a href="#PagePublicidad">Publicidad</a> en pantalla, con todas las activas.</td><td>Al guardar</td></tr><tr><td>Compartir por WhatsApp</td><td>Abre <a href="#PageCompartirPublicidad">Compartir por WhatsApp</a> con la publicidad armada.</td><td>Al guardar</td></tr><tr><td>Modificar</td><td>Abre la publicidad en <a href="#PageDetallePublicidadGrupo">la pantalla de siempre</a>.</td><td>Al guardar</td></tr><tr><td>Hacer otra publicidad</td><td>Empieza una nueva.</td><td>Al guardar</td></tr></tbody></table></div>
+<h4>Problemas y cómo resolverlos</h4>
+<h6>Dice «No encontré» y el nombre del producto</h6>
+<p><strong>Por qué pasa:</strong> el nombre no coincide con ningún producto del teléfono.<br><strong>Cómo se resuelve:</strong> probá con otra parte del nombre o con el código.</p>
+<h6>Dice «No hay productos en el teléfono»</h6>
+<p><strong>Por qué pasa:</strong> todavía no se bajaron los productos.<br><strong>Cómo se resuelve:</strong> sincronizá los productos y volvé a intentar.</p>
+<h6>Dice «Hoy no hay productos en oferta en el teléfono»</h6>
+<p><strong>Por qué pasa:</strong> ninguna oferta del teléfono está vigente hoy.<br><strong>Cómo se resuelve:</strong> nombrá los productos, o actualizá las ofertas si sabés que hay.</p>
+<h6>El micrófono no funciona</h6>
+<p><strong>Por qué pasa:</strong> el teléfono no tiene motor de reconocimiento de voz, el de Google no está activo o no le diste permiso al micrófono.<br><strong>Cómo se resuelve:</strong> dale permiso al micrófono y verificá que la app de Google esté instalada y activa. Mientras tanto, escribí y tocá <strong>Enviar</strong>.</p>
+<h6>Cómo se carga una campaña</h6>
+<p>En <strong>Administrar</strong> cada publicidad muestra el nombre, el mensaje, cuántos productos tiene y cuántos están activos, y si está <strong>Activa</strong> o <strong>Inactiva</strong>, con <strong>Modificar</strong>, <strong>Eliminar</strong>, <strong>Compartir por WhatsApp</strong> y <strong>Resultados</strong>. <strong>Agregar</strong> crea una publicidad.</p>
+<p>En la pantalla <strong>Publicidad</strong>:</p>
+<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy.</td></tr></tbody></table></div>
+<p>Una publicidad nueva se guarda sola al agregarle el primer producto o combo, o con <strong>Guardar</strong>. Si se sale sin hacer nada, no queda una publicidad vacía.</p>
+<p>En la pantalla <strong>Producto de la publicidad</strong>:</p>
+<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Producto</td><td>Obligatorio; se elige del catálogo del teléfono con <strong>Elegir producto</strong>.</td></tr><tr><td>Tiempo</td><td>Segundos que se muestra el producto; si queda vacío o en cero se usan 10. Sólo se controla cuando <strong>Ver el producto</strong> está encendido.</td></tr><tr><td>Ver el producto</td><td>Interruptor; muestra la tarjeta del producto.</td></tr><tr><td>Ver el video</td><td>Interruptor; reproduce el video.</td></tr><tr><td>Producto activo</td><td>Interruptor; apagado, el producto no rota y al compartir arranca sin marcar.</td></tr><tr><td>Dirección del video</td><td>Obligatoria y válida de YouTube —<strong>youtu.be</strong>, <strong>watch</strong>, <strong>embed</strong>, <strong>shorts</strong> o <strong>live</strong>— cuando <strong>Ver el video</strong> está encendido. <strong>Copiar nombre del producto</strong> copia el nombre para buscar el video en YouTube.</td></tr><tr><td>Observación</td><td>Texto libre opcional; se muestra junto al producto y va en el texto de WhatsApp.</td></tr></tbody></table></div>
+<p>Con <strong>Ver el producto</strong> y <strong>Ver el video</strong> apagados, la aplicación avisa <em>"No se va a mostrar porque tiene apagados Ver el producto y Ver el video. ¿Querés guardarlo como inactivo?"</em>.</p>
+<p><strong>Eliminar</strong> una publicidad pide confirmación y borra también sus productos, sus envíos y los pedidos registrados de su página.</p>
+<h4>Ver también</h4>
+<ul><li>
+<a href="#PageAbmPublicidad">Administrar publicidad</a>.
+</li><li>
+<a href="#PageDetallePublicidadGrupo">Publicidad</a>.
 </li></ul>
 </article>
 <article id="PageAbmPublicidad"><h3>Publicidades</h3>
@@ -7661,12 +7804,14 @@ Sin datos de la empresa en el teléfono no hay encabezado ni pregunta.
 </li></ul>
 </article>
 <article id="PageModoInicio"><h3>Modo de Inicio</h3>
-<p class="resumen">Elegís con qué módulo arranca la aplicación: Pedidos, Cobranza, Repartidor, Colector o Consultor de Precios.</p>
+<p class="resumen">Elegís con qué módulo arranca la aplicación: Pedidos, Cobranza, Repartidor, Colector, Consultor de Precios o Publicidad.</p>
 <h4>Para qué sirve</h4>
 <p>El tablero se abre directamente en el módulo elegido. La lista abre marcando el que tenés guardado. Gestión ya no está en la lista: si el teléfono lo tenía guardado, al abrir la aplicación pasa a Pedidos. Al guardar avisa <em>Se guardo con exito el módulo de inicio</em>.</p>
 <h4>Cómo llegás</h4>
 <ul><li>
 En <a href="#PageConfiguracionOpcionesSistema">Opciones de Sistema</a>, con <strong>Modo de Inicio</strong>.
+</li><li>
+En <a href="#PageOpcionesApi">Opciones (API)</a>, con <strong>Modo de Inicio</strong> (en API).
 </li></ul>
 <h4>Qué ves en la pantalla</h4>
 <figure><a href="capturas/PageModoInicio-01.png"><img src="capturas/PageModoInicio-01.png" alt="Modo de Inicio" loading="lazy"></a><figcaption>Modo de Inicio</figcaption></figure>
@@ -7789,7 +7934,7 @@ En <a href="#PageConfiguraciones">Configuraciones</a>, con el mosaico <strong>Op
 </li></ul>
 </article>
 <article id="PageOpcionesApi"><h3>Opciones (API)</h3>
-<p class="resumen">En API, las opciones del teléfono: permisos del vendedor, carga de datos en pantalla, gastos del reparto, forma de pago de la empresa, datos básicos y tus datos.</p>
+<p class="resumen">En API, las opciones del teléfono: permisos del vendedor, carga de datos en pantalla, gastos del reparto, forma de pago de la empresa, datos básicos, tus datos y modo de inicio.</p>
 <h4>Para qué sirve</h4>
 <p>En API casi todo se configura desde el sistema; acá quedan las opciones propias del teléfono.</p>
 <h4>Cómo llegás</h4>
@@ -7810,9 +7955,11 @@ En <a href="#PageConfiguraciones">Configuraciones</a>, con el mosaico <strong>Op
 <strong>Datos básicos:</strong> ver depósitos, sectores, sucursales, listas de precios y ubicaciones.
 </li><li>
 <strong>Mis datos y empresa:</strong> los datos que salen en los reportes.
+</li><li>
+<strong>Modo de Inicio:</strong> el módulo con el que arranca la aplicación.
 </li></ol>
 <h4>Botones y menú ⋮</h4>
-<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Permisos y Accesos</td><td>Abre <a href="#PagePermisosVendedoresApi">Permisos y accesos</a>: lo que el vendedor puede ver y hacer.</td><td>Siempre</td></tr><tr><td>Configuraciones Carga Datos</td><td>Abre <a href="#PageConfiguracionCargaDatos">Carga de datos</a>: cargar todos los clientes y productos en las grillas.</td><td>Siempre</td></tr><tr><td>Gastos en el reporte del reparto</td><td>Abre <a href="#PageGastosReporteReparto">Gastos en el reparto</a>.</td><td>Siempre</td></tr><tr><td>Forma de pago de la empresa</td><td>Abre <a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a>: obligar a elegirla al cargar los pagos de un cobro.</td><td>Siempre</td></tr><tr><td>Datos básicos</td><td>Abre <a href="#PageVisualizarDatosBasicos">Datos básicos</a>.</td><td>Siempre</td></tr><tr><td>Mis datos y empresa</td><td>Abre <a href="#PageMisDatosEmpresa">Mis datos y empresa</a>: datos para los reportes.</td><td>Siempre</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Opción</th><th>Qué hace</th><th>Cuándo aparece</th></tr></thead><tbody><tr><td>Permisos y Accesos</td><td>Abre <a href="#PagePermisosVendedoresApi">Permisos y accesos</a>: lo que el vendedor puede ver y hacer.</td><td>Siempre</td></tr><tr><td>Configuraciones Carga Datos</td><td>Abre <a href="#PageConfiguracionCargaDatos">Carga de datos</a>: cargar todos los clientes y productos en las grillas.</td><td>Siempre</td></tr><tr><td>Gastos en el reporte del reparto</td><td>Abre <a href="#PageGastosReporteReparto">Gastos en el reparto</a>.</td><td>Siempre</td></tr><tr><td>Forma de pago de la empresa</td><td>Abre <a href="#PageFormaPagoEmpresaObligatoria">Forma de pago de la empresa</a>: obligar a elegirla al cargar los pagos de un cobro.</td><td>Siempre</td></tr><tr><td>Datos básicos</td><td>Abre <a href="#PageVisualizarDatosBasicos">Datos básicos</a>.</td><td>Siempre</td></tr><tr><td>Mis datos y empresa</td><td>Abre <a href="#PageMisDatosEmpresa">Mis datos y empresa</a>: datos para los reportes.</td><td>Siempre</td></tr><tr><td>Modo de Inicio</td><td>Abre <a href="#PageModoInicio">Modo de Inicio</a>: el módulo con el que arranca la aplicación.</td><td>Siempre</td></tr></tbody></table></div>
 <h4>Problemas y cómo resolverlos</h4>
 <h6>No encuentro una opción que veía con la planilla</h6>
 <p><strong>Por qué pasa:</strong> en API esa configuración viene del sistema con tu usuario.<br><strong>Cómo se resuelve:</strong> pedile al administrador que la cambie en el sistema y validá el usuario de nuevo.</p>
@@ -9570,7 +9717,7 @@ Desde la ayuda de cualquier pantalla, menú ⋮ → <strong>Índice de la ayuda<
 </article>
 </section>
 </main>
-<footer>Generado de la ayuda del teléfono de Alma Móvil 4.24 el 17/12/2026.</footer>
+<footer>Generado de la ayuda del teléfono de Alma Móvil 4.25 el 19/12/2026.</footer>
 <script>
 (function(){
   var caja=document.getElementById('buscar');

@@ -1,13 +1,16 @@
 {
-  "versionCode": 424,
-  "versionName": "4.24",
-  "fecha": "2026-12-17",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.24/AlmaMovil-4.24.apk",
-  "sha256": "0642592076a0c79e69a492d32deca8d4e593c29d85c62aba4f85e7b9c8655175",
+  "versionCode": 425,
+  "versionName": "4.25",
+  "fecha": "2026-12-19",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.25/AlmaMovil-4.25.apk",
+  "sha256": "e64d749ab6d7031c8c894362ba2fc69ad991ba70773e044a7ed078256d0095ef",
   "novedades": [
-    "El aviso de vencimiento del abono aparece una sola vez por día",
-    "Ayuda del asistente más precisa al buscar cómo hacer un pedido",
-    "Ayuda de la descarga de la actualización mejorada"
+    "Publicidad asistida: armá una publicidad hablando o escribiendo",
+    "Publicidades con imágenes de alta calidad, cinco modelos y fotos en los combos",
+    "Publicidad configurable: fondo, letra, tamaños y monedas una por una",
+    "Cotizaciones del Servidor, del Banco Central o a mano para las publicidades",
+    "Modo de inicio en Opciones de Api",
+    "Modificar combo del carrito ya no da error al abrir"
   ],
   "minimaVersionCode": 410
 }
