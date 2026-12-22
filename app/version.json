@@ -1,16 +1,15 @@
 {
-  "versionCode": 425,
-  "versionName": "4.25",
-  "fecha": "2026-12-19",
-  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.25/AlmaMovil-4.25.apk",
-  "sha256": "e64d749ab6d7031c8c894362ba2fc69ad991ba70773e044a7ed078256d0095ef",
+  "versionCode": 426,
+  "versionName": "4.26",
+  "fecha": "2026-12-22",
+  "url": "https://github.com/LuisSalvarezza/almamovil-versiones/releases/download/v4.26/AlmaMovil-4.26.apk",
+  "sha256": "60be550533447ebbc3e3b0aad432904cfd438a752c0ef41f6df932aa91b9cc39",
   "novedades": [
-    "Publicidad asistida: armá una publicidad hablando o escribiendo",
-    "Publicidades con imágenes de alta calidad, cinco modelos y fotos en los combos",
-    "Publicidad configurable: fondo, letra, tamaños y monedas una por una",
-    "Cotizaciones del Servidor, del Banco Central o a mano para las publicidades",
-    "Modo de inicio en Opciones de Api",
-    "Modificar combo del carrito ya no da error al abrir"
+    "Reparto: el motivo del rechazo se elige de una lista, con Otro y Sin motivo",
+    "Reparto: las ventas no entregadas también llevan su motivo de la lista",
+    "Reparto: el importe a cobrar va primero en el detalle que recibe la empresa",
+    "Reparto en modalidad API: después de enviar se pueden seguir marcando y enviando las ventas pendientes",
+    "Reparto en modalidad API: al enviar, avisa cuántas ventas no entregadas no se mandan y cuántas quedan sin marcar"
   ],
   "minimaVersionCode": 410
 }

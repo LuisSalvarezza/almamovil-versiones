@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manual de Alma Móvil 4.25</title>
+<title>Manual de Alma Móvil 4.26</title>
 <style>
 :root{--fondo:#f4f5f8;--tarjeta:#fff;--texto:#1f2430;--suave:#5b6275;--marca:#4a506b;--borde:#dde0e8;--acento:#c62828}
 *{box-sizing:border-box}
@@ -54,7 +54,7 @@ footer{text-align:center;color:var(--suave);font-size:.85rem;padding:20px}
   a{color:inherit;text-decoration:none}
 }
 </style></head><body>
-<header><h1>Manual de Alma Móvil <span class="version">versión 4.25 · 19/12/2026</span></h1>
+<header><h1>Manual de Alma Móvil <span class="version">versión 4.26 · 22/12/2026</span></h1>
 <a class="pdf" href="Manual_AlmaMovil.pdf" download>Descargar PDF</a>
 <input id="buscar" type="search" placeholder="Buscar en todo el manual" aria-label="Buscar en todo el manual"></header>
 <main>
@@ -342,7 +342,7 @@ Colector o Colector de Datos.
 </li><li>
 Consultor: al elegir el módulo <strong>Consultor</strong> en Módulos, el tablero muestra <strong>Consultor</strong> (abre el consultor de precios) y <strong>Opciones</strong> (sus opciones), y abajo un resumen con la lista de precios, si se ve el botón de escanear y si se muestran los precios en reales y en dólares (Sí en verde, No en rojo). Si el equipo arranca en modo Consultor —equipo de mostrador—, al iniciar se abre directamente el consultor una vez; al volver queda el tablero del Consultor.
 </li><li>
-Publicidad: al elegir el módulo <strong>Publicidad</strong> en Módulos, el tablero muestra <strong>Publicidad</strong> (abre la pantalla de visualización) y <strong>Administrar</strong> (las publicidades), con el resumen de publicidades cargadas y productos en rotación debajo.
+Publicidad: al elegir el módulo <strong>Publicidad</strong> en Módulos, el tablero muestra <strong>Publicidad</strong> (abre la pantalla de visualización) y <strong>Administrar</strong> (las publicidades) y, debajo, <strong>Publicidad asistida</strong> (armar una publicidad hablando o escribiendo), <strong>Asistente</strong> y <strong>Configuraciones</strong> (cómo se ven las publicidades), con el resumen de publicidades cargadas y productos en rotación abajo.
 </li><li>
 Sincronización y actualización, cuando estén visibles en el sistema configurado.
 </li></ul>
@@ -528,7 +528,7 @@ Abajo, <strong>Publicidades cargadas</strong> y <strong>En rotación</strong>.
 <h6>Dónde está y cómo se entra</h6>
 <p><strong>Dónde:</strong> Menú principal → Reparto/Cobranzas → <strong>Módulos</strong> → <strong>Publicidad</strong>; o en el tablero del Consultor de Precios, mosaico <strong>Publicidad</strong>.</p>
 <ol><li>
-Elegí <strong>Publicidad</strong> en <strong>Módulos</strong>: el tablero queda en el panel de Publicidad, con <strong>Publicidad</strong> (abre la visualización) y <strong>Administrar</strong> (las publicidades), y debajo el resumen <strong>Publicidades cargadas</strong> y <strong>En rotación</strong> (los productos que rota el kiosco).
+Elegí <strong>Publicidad</strong> en <strong>Módulos</strong>: el tablero queda en el panel de Publicidad, con <strong>Publicidad</strong> (abre la visualización) y <strong>Administrar</strong> (las publicidades); debajo, <strong>Publicidad asistida</strong>, <strong>Asistente</strong> y <strong>Configuraciones</strong>, y abajo el resumen <strong>Publicidades cargadas</strong> y <strong>En rotación</strong> (los productos que rota el kiosco).
 </li><li>
 Tocá <strong>Administrar</strong> y creá una publicidad con <strong>Agregar</strong>.
 </li><li>
@@ -3873,11 +3873,12 @@ En <a href="#PageRepartoIA">Reparto asistido</a>, al marcar una entrega: se abre
 <ol><li>
 <strong>Resumen de la venta:</strong> el cliente, la <strong>Venta N.º</strong>, el total, el estado (<strong>Pendiente</strong> o <strong>Entregada</strong>) y la dirección.
 </li><li>
-<strong>Datos de entrega:</strong> <strong>Venta entregada</strong>, <strong>Tiempo de entrega</strong> (10, 20, 30, 60 o +70 minutos) y <strong>Observación</strong> (<em>Detalle, quién recibió, aclaraciones...</em>).
+<strong>Datos de entrega:</strong> <strong>Venta entregada</strong>, <strong>Motivo de la no entrega</strong> (sólo con <strong>Venta entregada</strong> apagado), <strong>Tiempo de entrega</strong> (10, 20, 30, 60 o +70 minutos) y <strong>Observación</strong> (<em>Detalle, quién recibió, aclaraciones...</em>).
 </li><li>
-<strong>¿Hubo diferencias con el pedido?:</strong> al prenderlo, cada producto con <strong>Pedido</strong>, <strong>Entregado</strong> (editable), <strong>Bonif. %</strong> y <strong>Motivo (opcional)</strong>. Los distintos al pedido quedan marcados.
+<strong>¿Hubo diferencias con el pedido?:</strong> al prenderlo, cada producto con <strong>Pedido</strong> y <strong>Entregado</strong> (editable). Los distintos al pedido quedan marcados y muestran <strong>Motivo (elegí de la lista)</strong>.
+<br>Los motivos de la lista son: <strong>Fecha de vencimiento corta</strong>, <strong>Local cerrado</strong>, <strong>No pagó</strong>, <strong>Mercadería defectuosa</strong>, <strong>Faltante</strong>, <strong>Error de carga del vendedor</strong> y <strong>Otro</strong>. Con <strong>Otro</strong> aparece un campo para escribir qué pasó. Si elegiste uno por error, elegí <strong>Sin motivo</strong> (la primera opción) para dejarlo sin motivo.
 </li><li>
-<strong>Productos agregados en la entrega (no facturados)</strong> y <strong>Agregar producto no facturado</strong>.
+<strong>Productos agregados en la entrega (no facturados)</strong>, cada uno con su cantidad, <strong>Bonif. %</strong> y <strong>Motivo (opcional)</strong> escrito, y <strong>Agregar producto no facturado</strong>.
 </li><li>
 <strong>Cobro de la entrega:</strong> <strong>Facturado</strong>, <strong>No entregado</strong>, <strong>Agregado</strong> y <strong>A cobrar</strong>.
 </li><li>
@@ -3892,11 +3893,19 @@ Si querés, escribí la <strong>Observación</strong>.
 </li><li>
 Tocá <strong>Guardar entrega</strong>: avisa <em>La entrega se guardó con éxito.</em> y la tarjeta pasa a <strong>Entregado</strong>.
 </li></ol>
+<h6>La venta no se pudo entregar</h6>
+<ol><li>
+Dejá <strong>Venta entregada</strong> apagado.
+</li><li>
+En <strong>Motivo de la no entrega</strong> elegí qué pasó. Si no está en la lista, elegí <strong>Otro</strong> y escribilo en la <strong>Observación</strong>.
+</li><li>
+Tocá <strong>Guardar entrega</strong>.
+</li></ol>
 <h6>Cargar diferencias con el pedido</h6>
 <ol><li>
 Prendé <strong>¿Hubo diferencias con el pedido?</strong>.
 </li><li>
-En cada producto que no se entregó entero, poné en <strong>Entregado</strong> lo que quedó (0 si lo rechazó) y, si querés, el <strong>Motivo</strong>.
+En cada producto que no se entregó entero, poné en <strong>Entregado</strong> lo que quedó (0 si lo rechazó) y elegí el <strong>Motivo</strong> de la lista. Si no está, elegí <strong>Otro</strong> y escribí qué pasó.
 </li><li>
 Si te pidieron algo que no estaba facturado, tocá <strong>Agregar producto no facturado</strong> y elegilo.
 </li><li>
@@ -3914,11 +3923,11 @@ Revisá <strong>A cobrar</strong> y tocá <strong>Guardar entrega</strong>.
 <h6>Un producto agregado no cambia lo que hay que cobrar</h6>
 <p><strong>Por qué pasa:</strong> ese producto no tiene precio en la lista de la venta; al lado lo avisa <em>no se suma al cobro</em>.<br><strong>Cómo se resuelve:</strong> queda registrado en la entrega, pero el importe lo tenés que acordar aparte.</p>
 <h6>Marcar entrega y diferencias con el pedido</h6>
-<p>Desde el listado del reparto, <strong>Entrega</strong> abre <strong>Marcar entrega</strong> (<code>PageMarcarPedidoEntregado</code>) con el resumen de la venta —cliente, número, total y estado <strong>Pendiente</strong> o <strong>Entregada</strong>— y los <strong>Datos de entrega</strong>: <strong>Venta entregada</strong>, <strong>Tiempo de entrega</strong> y <strong>Observación</strong>.</p>
-<p>Al activar <strong>¿Hubo diferencias con el pedido?</strong> aparece cada producto de la venta con <strong>Pedido</strong> y <strong>Entregado</strong> (editable) y un <strong>Motivo (opcional)</strong>; el que tiene una cantidad distinta a la pedida queda con el borde marcado. Debajo, <strong>Productos agregados en la entrega (no facturados)</strong> y el botón <strong>Agregar producto no facturado</strong>. Desde 3.97 las dos listas ocupan sólo lo que muestran —antes dejaban bloques en blanco— y las cantidades se ven igual en <strong>Pedido</strong> y <strong>Entregado</strong>, sin ceros de más: hasta 4 decimales en los productos pesables y hasta 2 en el resto. Al escribir se acepta coma o punto; un texto que no es número deja la cantidad anterior.</p>
+<p>Desde el listado del reparto, <strong>Entrega</strong> abre <strong>Marcar entrega</strong> (<code>PageMarcarPedidoEntregado</code>) con el resumen de la venta —cliente, número, total y estado <strong>Pendiente</strong> o <strong>Entregada</strong>— y los <strong>Datos de entrega</strong>: <strong>Venta entregada</strong>, <strong>Motivo de la no entrega</strong> (sólo con <strong>Venta entregada</strong> apagado), <strong>Tiempo de entrega</strong> y <strong>Observación</strong>.</p>
+<p>Al activar <strong>¿Hubo diferencias con el pedido?</strong> aparece cada producto de la venta con <strong>Pedido</strong> y <strong>Entregado</strong> (editable); el que tiene una cantidad distinta a la pedida queda con el borde marcado y muestra <strong>Motivo (elegí de la lista)</strong> (desde la 4.26): <em>Fecha de vencimiento corta</em>, <em>Local cerrado</em>, <em>No pagó</em>, <em>Mercadería defectuosa</em>, <em>Faltante</em>, <em>Error de carga del vendedor</em> u <em>Otro</em>, que habilita un campo para escribir qué pasó. <strong>Sin motivo</strong>, la primera opción, deshace una elección. Debajo, <strong>Productos agregados en la entrega (no facturados)</strong> y el botón <strong>Agregar producto no facturado</strong>. Desde 3.97 las dos listas ocupan sólo lo que muestran —antes dejaban bloques en blanco— y las cantidades se ven igual en <strong>Pedido</strong> y <strong>Entregado</strong>, sin ceros de más: hasta 4 decimales en los productos pesables y hasta 2 en el resto. Al escribir se acepta coma o punto; un texto que no es número deja la cantidad anterior.</p>
 <p>El bloque <strong>Cobro de la entrega</strong> muestra <strong>Facturado</strong>, <strong>No entregado</strong>, <strong>Agregado</strong> y <strong>A cobrar</strong>.</p>
 <p><strong>Guardar entrega</strong> la registra en el teléfono, junto con la última ubicación conocida, y avisa <em>La entrega se guardó con éxito.</em> Después de guardar, el botón de la venta pasa a <strong>Entregado</strong> en verde. Se manda con <strong>Enviar cambios del reparto</strong>. <strong>Cancelar</strong> sale sin guardar.</p>
-<p>Una venta en $0 no se puede marcar, y un reparto que ya se envió tampoco se puede modificar: avisa <em>Este reparto no puede ser modificado ya que se envio al servidor.</em></p>
+<p>Una venta en $0 no se puede marcar. Después de enviar el reparto: en modalidad API se siguen marcando las ventas que el servidor no confirmó (desde la 4.26), y una ya confirmada avisa <em>Esta venta ya se confirmó en el servidor y no se puede marcar la entrega desde el reparto</em>; en las otras modalidades el reparto queda cerrado y avisa <em>Este reparto no puede ser modificado ya que se envió al servidor.</em></p>
 <h6>El cliente rechazó mercadería o devolvió productos</h6>
 <p>No hay una opción llamada "devolución": se registra como una diferencia en la entrega.</p>
 <ol><li>
@@ -3926,20 +3935,20 @@ En la venta, tocá <strong>Entrega</strong>.
 </li><li>
 Activá <strong>¿Hubo diferencias con el pedido?</strong>.
 </li><li>
-En cada producto que no se entregó entero, poné en <strong>Entregado</strong> la cantidad que quedó y, si querés, el <strong>Motivo</strong>. Si lo rechazó todo, poné 0.
+En cada producto que no se entregó entero, poné en <strong>Entregado</strong> la cantidad que quedó y elegí el <strong>Motivo</strong> de la lista (con <strong>Otro</strong>, escribí qué pasó). Si lo rechazó todo, poné 0.
 </li><li>
 Tocá <strong>Guardar entrega</strong>.
 <br>La aplicación lo marca sola como <strong>reducido</strong> (entregó menos) o <strong>rechazado</strong> (entregó 0). <strong>A cobrar</strong> baja en lo no entregado, la tarjeta muestra <em>A cobrar por la entrega</em> y el reporte del reparto lo indica. Para un rechazo total no hay un botón único: hay que poner 0 en cada producto.
 </li></ol>
 <h6>El cliente no estaba o no se pudo entregar</h6>
-<p>No hay un motivo de "no entregado": la venta queda pendiente.</p>
+<p>La venta queda pendiente, con su motivo.</p>
 <ol><li>
 En la venta, tocá <strong>Entrega</strong>.
 </li><li>
-Dejá <strong>Venta entregada</strong> apagado y escribí lo que pasó en <strong>Observación</strong>.
+Dejá <strong>Venta entregada</strong> apagado y elegí el <strong>Motivo de la no entrega</strong> (por ejemplo <em>Local cerrado</em>). Si no está en la lista, elegí <strong>Otro</strong> y escribilo en <strong>Observación</strong>, que también sirve para aclarar.
 </li><li>
 Tocá <strong>Guardar entrega</strong>: avisa <em>La venta quedó marcada como pendiente.</em>
-<br>En modalidad API, al <strong>Enviar cambios del reparto</strong> esa venta no se confirma y se avisa cuántos pedidos sin entregar quedan pendientes en el sistema; la observación de esa venta no llega al servidor. Después de enviar el reparto ya no se puede marcar la entrega de las pendientes.
+<br>En modalidad API, al <strong>Enviar cambios del reparto</strong> esa venta no se manda: el servidor todavía no recibe las no entregadas, así que el motivo queda sólo en el teléfono y el envío avisa cuántas son, para avisarle a la administración. Desde la 4.26, si después la entregás, marcala y volvé a enviar: se mandan sólo las nuevas.
 </li></ol>
 <h4>Ver también</h4>
 <ul><li>
@@ -3987,11 +3996,11 @@ Botones de la tarjeta: <strong>Entrega</strong> (o <strong>Entregado</strong>), 
 <br>Hasta enviar los cambios, todo queda en el teléfono. El botón <strong>Cerrar reparto</strong> del pie no envía nada: sólo saca el reparto de la pantalla.
 </li></ol>
 <h6>Marcar entrega y diferencias con el pedido</h6>
-<p>Desde el listado del reparto, <strong>Entrega</strong> abre <strong>Marcar entrega</strong> (<code>PageMarcarPedidoEntregado</code>) con el resumen de la venta —cliente, número, total y estado <strong>Pendiente</strong> o <strong>Entregada</strong>— y los <strong>Datos de entrega</strong>: <strong>Venta entregada</strong>, <strong>Tiempo de entrega</strong> y <strong>Observación</strong>.</p>
-<p>Al activar <strong>¿Hubo diferencias con el pedido?</strong> aparece cada producto de la venta con <strong>Pedido</strong> y <strong>Entregado</strong> (editable) y un <strong>Motivo (opcional)</strong>; el que tiene una cantidad distinta a la pedida queda con el borde marcado. Debajo, <strong>Productos agregados en la entrega (no facturados)</strong> y el botón <strong>Agregar producto no facturado</strong>. Desde 3.97 las dos listas ocupan sólo lo que muestran —antes dejaban bloques en blanco— y las cantidades se ven igual en <strong>Pedido</strong> y <strong>Entregado</strong>, sin ceros de más: hasta 4 decimales en los productos pesables y hasta 2 en el resto. Al escribir se acepta coma o punto; un texto que no es número deja la cantidad anterior.</p>
+<p>Desde el listado del reparto, <strong>Entrega</strong> abre <strong>Marcar entrega</strong> (<code>PageMarcarPedidoEntregado</code>) con el resumen de la venta —cliente, número, total y estado <strong>Pendiente</strong> o <strong>Entregada</strong>— y los <strong>Datos de entrega</strong>: <strong>Venta entregada</strong>, <strong>Motivo de la no entrega</strong> (sólo con <strong>Venta entregada</strong> apagado), <strong>Tiempo de entrega</strong> y <strong>Observación</strong>.</p>
+<p>Al activar <strong>¿Hubo diferencias con el pedido?</strong> aparece cada producto de la venta con <strong>Pedido</strong> y <strong>Entregado</strong> (editable); el que tiene una cantidad distinta a la pedida queda con el borde marcado y muestra <strong>Motivo (elegí de la lista)</strong> (desde la 4.26): <em>Fecha de vencimiento corta</em>, <em>Local cerrado</em>, <em>No pagó</em>, <em>Mercadería defectuosa</em>, <em>Faltante</em>, <em>Error de carga del vendedor</em> u <em>Otro</em>, que habilita un campo para escribir qué pasó. <strong>Sin motivo</strong>, la primera opción, deshace una elección. Debajo, <strong>Productos agregados en la entrega (no facturados)</strong> y el botón <strong>Agregar producto no facturado</strong>. Desde 3.97 las dos listas ocupan sólo lo que muestran —antes dejaban bloques en blanco— y las cantidades se ven igual en <strong>Pedido</strong> y <strong>Entregado</strong>, sin ceros de más: hasta 4 decimales en los productos pesables y hasta 2 en el resto. Al escribir se acepta coma o punto; un texto que no es número deja la cantidad anterior.</p>
 <p>El bloque <strong>Cobro de la entrega</strong> muestra <strong>Facturado</strong>, <strong>No entregado</strong>, <strong>Agregado</strong> y <strong>A cobrar</strong>.</p>
 <p><strong>Guardar entrega</strong> la registra en el teléfono, junto con la última ubicación conocida, y avisa <em>La entrega se guardó con éxito.</em> Después de guardar, el botón de la venta pasa a <strong>Entregado</strong> en verde. Se manda con <strong>Enviar cambios del reparto</strong>. <strong>Cancelar</strong> sale sin guardar.</p>
-<p>Una venta en $0 no se puede marcar, y un reparto que ya se envió tampoco se puede modificar: avisa <em>Este reparto no puede ser modificado ya que se envio al servidor.</em></p>
+<p>Una venta en $0 no se puede marcar. Después de enviar el reparto: en modalidad API se siguen marcando las ventas que el servidor no confirmó (desde la 4.26), y una ya confirmada avisa <em>Esta venta ya se confirmó en el servidor y no se puede marcar la entrega desde el reparto</em>; en las otras modalidades el reparto queda cerrado y avisa <em>Este reparto no puede ser modificado ya que se envió al servidor.</em></p>
 <h6>Cobro de una venta del reparto</h6>
 <ol><li>
 En la tarjeta de la venta, tocá <strong>Cobro</strong>.
@@ -4020,7 +4029,8 @@ Con todas las entregas y cobros cargados, menú <strong>⋮</strong> → <strong
 </li><li>
 Se mandan primero los clientes, después los cobros y al final el reparto.
 </li><li>
-Avisa <em>Envío finalizado</em> (o <em>Envío finalizado con advertencias</em>, con lo que quedó pendiente) y vuelve al tablero. En modalidad API informa cuántas entregas confirmó el servidor.
+Avisa <em>Envío finalizado</em> (o <em>Envío finalizado con advertencias</em>, con lo que quedó pendiente) y vuelve al tablero. En modalidad API informa cuántas entregas confirmó el servidor y, desde la 4.26, cuántas ventas no entregadas no se mandaron y cuántas quedaron sin marcar.
+<br>En modalidad API el reparto enviado no queda cerrado (desde la 4.26): las ventas pendientes se pueden marcar y cobrar después y se mandan con otro envío; las confirmadas por el servidor ya no se corrigen desde el teléfono.
 <br>El botón <strong>Cerrar reparto</strong> del pie sólo saca el reparto de la pantalla: no envía nada ni lo borra. <strong>Eliminar reparto</strong> lo borra del teléfono después de confirmar.
 </li></ol>
 <h4>Botones y menú ⋮</h4>
@@ -4043,8 +4053,12 @@ En modalidad API, verificá que el usuario tenga permiso para ver repartos: sin 
 </li></ol>
 <h6>Dice «Esta venta figura en $0 pesos, no se puede marcar la entrega»</h6>
 <p><strong>Por qué pasa:</strong> la venta tiene total cero.<br><strong>Cómo se resuelve:</strong> consultá con quien armó el reparto; esa venta no se marca desde el teléfono.</p>
-<h6>Dice «Este reparto no puede ser modificado ya que se envio al servidor»</h6>
-<p><strong>Por qué pasa:</strong> ya mandaste los cambios de ese reparto.<br><strong>Cómo se resuelve:</strong> lo que falte se corrige en el sistema central; en el teléfono el reparto queda para consulta.</p>
+<h6>Dice «Este reparto no puede ser modificado ya que se envió al servidor»</h6>
+<p><strong>Por qué pasa:</strong> ya mandaste los cambios de ese reparto y tu empresa no trabaja con la API, así que el reparto se mandó entero.<br><strong>Cómo se resuelve:</strong> lo que falte se corrige en el sistema central; en el teléfono el reparto queda para consulta.</p>
+<h6>Dice «Esta venta ya se confirmó en el servidor…»</h6>
+<p><strong>Por qué pasa:</strong> con la API, después de enviar el reparto podés seguir marcando y cobrando las ventas que el servidor todavía no confirmó, pero no las confirmadas: el servidor no acepta corregirlas.<br><strong>Cómo se resuelve:</strong> si hay que corregir esa entrega, avisale a la administración para que lo haga en el sistema central.</p>
+<h6>Al enviar dice que ventas no entregadas «no se mandan al servidor»</h6>
+<p><strong>Por qué pasa:</strong> el servidor todavía no recibe las ventas no entregadas: el motivo queda sólo en el teléfono.<br><strong>Cómo se resuelve:</strong> avisale a la administración qué ventas no entregaste y por qué. Si después entregás una venta que quedó sin marcar, marcala y volvé a tocar <strong>Enviar cambios del reparto</strong>: se mandan sólo las nuevas.</p>
 <h6>Dice «Venta ya cobrada» o «Cliente ya cobrado»</h6>
 <p><strong>Por qué pasa:</strong> la venta (o un cobro anterior del cliente sin venta asignada) ya tiene una cobranza vinculada.<br><strong>Cómo se resuelve:</strong> si hay que corregirla, buscá ese cobro en <strong>Cobranzas</strong>.</p>
 <h6>Dice «Este cliente no está geolocalizado»</h6>
@@ -4135,7 +4149,7 @@ Se abre <strong>Marcar entrega</strong> con la venta y los datos ya cargados; si
 </li><li>
 Revisá y tocá <strong>Guardar entrega</strong>.
 </li><li>
-Si el cliente no estaba o rechazó la mercadería, decilo así («no estaba», «rechazó»): te pide el <strong>Motivo del rechazo</strong> (por ejemplo <em>mercadería defectuosa</em>, <em>faltante</em> u <em>otro</em>).
+Si el cliente no estaba o rechazó la mercadería, decilo así («no estaba», «rechazó»): te pide el <strong>Motivo del rechazo</strong> de la misma lista que <strong>Marcar entrega</strong> (por ejemplo <em>Mercadería defectuosa</em>, <em>Faltante</em> u <em>Otro</em>, que te pide escribirlo).
 </li></ol>
 <h6>Avisar que cobraste</h6>
 <ol><li>
@@ -4164,7 +4178,7 @@ Se abre el cobro de esa venta con el importe puesto: revisalo y guardalo ahí.
 </li><li>
 <strong>Elegir una venta:</strong> por nombre o código del cliente, número de venta o comprobante; si hay varias, las muestra para tocar.
 </li><li>
-<strong>Marcar una venta:</strong> "entregué a Panadería Central" abre <strong>Marcar entrega</strong> precargada; "no estaba", "local cerrado", "no pagó" o "rechazó la mercadería" abren la entrega como no realizada con el motivo y la fecha en la observación; "faltó la yerba" o "no entregué 2 yerba" preparan el renglón reducido o rechazado. El repartidor revisa y toca <strong>Guardar entrega</strong>.
+<strong>Marcar una venta:</strong> "entregué a Panadería Central" abre <strong>Marcar entrega</strong> precargada; "no estaba", "local cerrado", "no pagó" o "rechazó la mercadería" abren la entrega como no realizada con el motivo elegido en la lista y la fecha y hora en la observación; "faltó la yerba" o "no entregué 2 yerba" preparan el renglón reducido o rechazado. El repartidor revisa y toca <strong>Guardar entrega</strong>.
 </li><li>
 <strong>Cobros:</strong> "cobré 5.000 a Panadería Central", "cobrale a..." o "cobré la venta 9002" abren <strong>Cobrar</strong> con la venta y el importe de la entrega; el cobro se confirma en <strong>Finalizar cobro</strong>. Respeta los mismos bloqueos de venta ya cobrada o cobro pendiente.
 </li><li>
@@ -5952,7 +5966,7 @@ En <a href="#PageConsultorPrecios">Consultor de Precios</a>, con <strong>Publici
 <h6>Cómo se carga una campaña</h6>
 <p>En <strong>Administrar</strong> cada publicidad muestra el nombre, el mensaje, cuántos productos tiene y cuántos están activos, y si está <strong>Activa</strong> o <strong>Inactiva</strong>, con <strong>Modificar</strong>, <strong>Eliminar</strong>, <strong>Compartir por WhatsApp</strong> y <strong>Resultados</strong>. <strong>Agregar</strong> crea una publicidad.</p>
 <p>En la pantalla <strong>Publicidad</strong>:</p>
-<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy.</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Modelo</td><td>El de <strong>Configuraciones</strong> o, sólo para esta publicidad, otro de los cinco.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>, su duración y, en API, cómo está su imagen; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy. En API y con productos cargados, <strong>Actualizar imágenes</strong> vuelve a bajar sus imágenes de alta calidad.</td></tr></tbody></table></div>
 <p>Una publicidad nueva se guarda sola al agregarle el primer producto o combo, o con <strong>Guardar</strong>. Si se sale sin hacer nada, no queda una publicidad vacía.</p>
 <p>En la pantalla <strong>Producto de la publicidad</strong>:</p>
 <div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Producto</td><td>Obligatorio; se elige del catálogo del teléfono con <strong>Elegir producto</strong>.</td></tr><tr><td>Tiempo</td><td>Segundos que se muestra el producto; si queda vacío o en cero se usan 10. Sólo se controla cuando <strong>Ver el producto</strong> está encendido.</td></tr><tr><td>Ver el producto</td><td>Interruptor; muestra la tarjeta del producto.</td></tr><tr><td>Ver el video</td><td>Interruptor; reproduce el video.</td></tr><tr><td>Producto activo</td><td>Interruptor; apagado, el producto no rota y al compartir arranca sin marcar.</td></tr><tr><td>Dirección del video</td><td>Obligatoria y válida de YouTube —<strong>youtu.be</strong>, <strong>watch</strong>, <strong>embed</strong>, <strong>shorts</strong> o <strong>live</strong>— cuando <strong>Ver el video</strong> está encendido. <strong>Copiar nombre del producto</strong> copia el nombre para buscar el video en YouTube.</td></tr><tr><td>Observación</td><td>Texto libre opcional; se muestra junto al producto y va en el texto de WhatsApp.</td></tr></tbody></table></div>
@@ -6084,7 +6098,7 @@ Si hay varios productos, tocá en cuál va.
 <h6>Cómo se carga una campaña</h6>
 <p>En <strong>Administrar</strong> cada publicidad muestra el nombre, el mensaje, cuántos productos tiene y cuántos están activos, y si está <strong>Activa</strong> o <strong>Inactiva</strong>, con <strong>Modificar</strong>, <strong>Eliminar</strong>, <strong>Compartir por WhatsApp</strong> y <strong>Resultados</strong>. <strong>Agregar</strong> crea una publicidad.</p>
 <p>En la pantalla <strong>Publicidad</strong>:</p>
-<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy.</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Modelo</td><td>El de <strong>Configuraciones</strong> o, sólo para esta publicidad, otro de los cinco.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>, su duración y, en API, cómo está su imagen; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy. En API y con productos cargados, <strong>Actualizar imágenes</strong> vuelve a bajar sus imágenes de alta calidad.</td></tr></tbody></table></div>
 <p>Una publicidad nueva se guarda sola al agregarle el primer producto o combo, o con <strong>Guardar</strong>. Si se sale sin hacer nada, no queda una publicidad vacía.</p>
 <p>En la pantalla <strong>Producto de la publicidad</strong>:</p>
 <div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Producto</td><td>Obligatorio; se elige del catálogo del teléfono con <strong>Elegir producto</strong>.</td></tr><tr><td>Tiempo</td><td>Segundos que se muestra el producto; si queda vacío o en cero se usan 10. Sólo se controla cuando <strong>Ver el producto</strong> está encendido.</td></tr><tr><td>Ver el producto</td><td>Interruptor; muestra la tarjeta del producto.</td></tr><tr><td>Ver el video</td><td>Interruptor; reproduce el video.</td></tr><tr><td>Producto activo</td><td>Interruptor; apagado, el producto no rota y al compartir arranca sin marcar.</td></tr><tr><td>Dirección del video</td><td>Obligatoria y válida de YouTube —<strong>youtu.be</strong>, <strong>watch</strong>, <strong>embed</strong>, <strong>shorts</strong> o <strong>live</strong>— cuando <strong>Ver el video</strong> está encendido. <strong>Copiar nombre del producto</strong> copia el nombre para buscar el video en YouTube.</td></tr><tr><td>Observación</td><td>Texto libre opcional; se muestra junto al producto y va en el texto de WhatsApp.</td></tr></tbody></table></div>
@@ -6130,7 +6144,7 @@ En <a href="#PagePublicidad">Publicidad</a>, con <strong>Administrar</strong>.
 <h6>Cómo se carga una campaña</h6>
 <p>En <strong>Administrar</strong> cada publicidad muestra el nombre, el mensaje, cuántos productos tiene y cuántos están activos, y si está <strong>Activa</strong> o <strong>Inactiva</strong>, con <strong>Modificar</strong>, <strong>Eliminar</strong>, <strong>Compartir por WhatsApp</strong> y <strong>Resultados</strong>. <strong>Agregar</strong> crea una publicidad.</p>
 <p>En la pantalla <strong>Publicidad</strong>:</p>
-<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy.</td></tr></tbody></table></div>
+<div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Nombre</td><td>Obligatorio; si falta, avisa <em>"Poné un nombre a la publicidad."</em></td></tr><tr><td>Mensaje para WhatsApp</td><td>Opcional; va primero en el texto que acompaña a las imágenes.</td></tr><tr><td>Modelo</td><td>El de <strong>Configuraciones</strong> o, sólo para esta publicidad, otro de los cinco.</td></tr><tr><td>Publicidad activa</td><td>Interruptor; apagada, el kiosco no muestra ninguno de sus productos.</td></tr><tr><td>Productos</td><td>Cada uno con <strong>Modificar</strong>, <strong>Eliminar</strong> y <strong>Ver</strong>, su duración y, en API, cómo está su imagen; <strong>Agregar producto</strong> suma otro. <strong>Agregar productos en oferta</strong> suma de una vez los que tienen una oferta que vale hoy con la sucursal y el sector del vendedor, y <strong>Agregar combo</strong> suma un combo que se vende hoy. En API y con productos cargados, <strong>Actualizar imágenes</strong> vuelve a bajar sus imágenes de alta calidad.</td></tr></tbody></table></div>
 <p>Una publicidad nueva se guarda sola al agregarle el primer producto o combo, o con <strong>Guardar</strong>. Si se sale sin hacer nada, no queda una publicidad vacía.</p>
 <p>En la pantalla <strong>Producto de la publicidad</strong>:</p>
 <div class="tabla"><table><thead><tr><th>Dato</th><th>Regla</th></tr></thead><tbody><tr><td>Producto</td><td>Obligatorio; se elige del catálogo del teléfono con <strong>Elegir producto</strong>.</td></tr><tr><td>Tiempo</td><td>Segundos que se muestra el producto; si queda vacío o en cero se usan 10. Sólo se controla cuando <strong>Ver el producto</strong> está encendido.</td></tr><tr><td>Ver el producto</td><td>Interruptor; muestra la tarjeta del producto.</td></tr><tr><td>Ver el video</td><td>Interruptor; reproduce el video.</td></tr><tr><td>Producto activo</td><td>Interruptor; apagado, el producto no rota y al compartir arranca sin marcar.</td></tr><tr><td>Dirección del video</td><td>Obligatoria y válida de YouTube —<strong>youtu.be</strong>, <strong>watch</strong>, <strong>embed</strong>, <strong>shorts</strong> o <strong>live</strong>— cuando <strong>Ver el video</strong> está encendido. <strong>Copiar nombre del producto</strong> copia el nombre para buscar el video en YouTube.</td></tr><tr><td>Observación</td><td>Texto libre opcional; se muestra junto al producto y va en el texto de WhatsApp.</td></tr></tbody></table></div>
@@ -9717,7 +9731,7 @@ Desde la ayuda de cualquier pantalla, menú ⋮ → <strong>Índice de la ayuda<
 </article>
 </section>
 </main>
-<footer>Generado de la ayuda del teléfono de Alma Móvil 4.25 el 19/12/2026.</footer>
+<footer>Generado de la ayuda del teléfono de Alma Móvil 4.26 el 22/12/2026.</footer>
 <script>
 (function(){
   var caja=document.getElementById('buscar');
